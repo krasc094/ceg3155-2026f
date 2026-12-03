@@ -1,0 +1,1228 @@
+$date
+  Wed Dec  2 20:18:46 2026
+$end
+$version
+  GHDL v0
+$end
+$timescale
+  1 fs
+$end
+$scope module standard $end
+$upscope $end
+$scope module textio $end
+$upscope $end
+$scope module std_logic_1164 $end
+$upscope $end
+$scope module tb_binarycounter $end
+$var reg 1 ! clock_tb $end
+$var reg 1 " resetlow_tb $end
+$var reg 1 # enable_tb $end
+$var reg 16 $ count_tb[15:0] $end
+$var reg 1 % sim_end $end
+$scope module dut $end
+$var reg 1 & i_clock $end
+$var reg 1 ' i_enable $end
+$var reg 1 ( i_resetlow $end
+$var reg 16 ) o_count[15:0] $end
+$var reg 16 * int_count[15:0] $end
+$var reg 16 + int_t[15:0] $end
+$scope module t_i(15) $end
+$upscope $end
+$scope module t_i(14) $end
+$upscope $end
+$scope module t_i(13) $end
+$upscope $end
+$scope module t_i(12) $end
+$upscope $end
+$scope module t_i(11) $end
+$upscope $end
+$scope module t_i(10) $end
+$upscope $end
+$scope module t_i(9) $end
+$upscope $end
+$scope module t_i(8) $end
+$upscope $end
+$scope module t_i(7) $end
+$upscope $end
+$scope module t_i(6) $end
+$upscope $end
+$scope module t_i(5) $end
+$upscope $end
+$scope module t_i(4) $end
+$upscope $end
+$scope module t_i(3) $end
+$upscope $end
+$scope module t_i(2) $end
+$upscope $end
+$scope module t_i(1) $end
+$upscope $end
+$scope module bits(15) $end
+$scope module bit $end
+$var reg 1 , i_t $end
+$var reg 1 - i_clock $end
+$var reg 1 . o_q $end
+$var reg 1 / o_qbar $end
+$var reg 1 0 int_q $end
+$upscope $end
+$upscope $end
+$scope module bits(14) $end
+$scope module bit $end
+$var reg 1 1 i_t $end
+$var reg 1 2 i_clock $end
+$var reg 1 3 o_q $end
+$var reg 1 4 o_qbar $end
+$var reg 1 5 int_q $end
+$upscope $end
+$upscope $end
+$scope module bits(13) $end
+$scope module bit $end
+$var reg 1 6 i_t $end
+$var reg 1 7 i_clock $end
+$var reg 1 8 o_q $end
+$var reg 1 9 o_qbar $end
+$var reg 1 : int_q $end
+$upscope $end
+$upscope $end
+$scope module bits(12) $end
+$scope module bit $end
+$var reg 1 ; i_t $end
+$var reg 1 < i_clock $end
+$var reg 1 = o_q $end
+$var reg 1 > o_qbar $end
+$var reg 1 ? int_q $end
+$upscope $end
+$upscope $end
+$scope module bits(11) $end
+$scope module bit $end
+$var reg 1 @ i_t $end
+$var reg 1 A i_clock $end
+$var reg 1 B o_q $end
+$var reg 1 C o_qbar $end
+$var reg 1 D int_q $end
+$upscope $end
+$upscope $end
+$scope module bits(10) $end
+$scope module bit $end
+$var reg 1 E i_t $end
+$var reg 1 F i_clock $end
+$var reg 1 G o_q $end
+$var reg 1 H o_qbar $end
+$var reg 1 I int_q $end
+$upscope $end
+$upscope $end
+$scope module bits(9) $end
+$scope module bit $end
+$var reg 1 J i_t $end
+$var reg 1 K i_clock $end
+$var reg 1 L o_q $end
+$var reg 1 M o_qbar $end
+$var reg 1 N int_q $end
+$upscope $end
+$upscope $end
+$scope module bits(8) $end
+$scope module bit $end
+$var reg 1 O i_t $end
+$var reg 1 P i_clock $end
+$var reg 1 Q o_q $end
+$var reg 1 R o_qbar $end
+$var reg 1 S int_q $end
+$upscope $end
+$upscope $end
+$scope module bits(7) $end
+$scope module bit $end
+$var reg 1 T i_t $end
+$var reg 1 U i_clock $end
+$var reg 1 V o_q $end
+$var reg 1 W o_qbar $end
+$var reg 1 X int_q $end
+$upscope $end
+$upscope $end
+$scope module bits(6) $end
+$scope module bit $end
+$var reg 1 Y i_t $end
+$var reg 1 Z i_clock $end
+$var reg 1 [ o_q $end
+$var reg 1 \ o_qbar $end
+$var reg 1 ] int_q $end
+$upscope $end
+$upscope $end
+$scope module bits(5) $end
+$scope module bit $end
+$var reg 1 ^ i_t $end
+$var reg 1 _ i_clock $end
+$var reg 1 ` o_q $end
+$var reg 1 a o_qbar $end
+$var reg 1 b int_q $end
+$upscope $end
+$upscope $end
+$scope module bits(4) $end
+$scope module bit $end
+$var reg 1 c i_t $end
+$var reg 1 d i_clock $end
+$var reg 1 e o_q $end
+$var reg 1 f o_qbar $end
+$var reg 1 g int_q $end
+$upscope $end
+$upscope $end
+$scope module bits(3) $end
+$scope module bit $end
+$var reg 1 h i_t $end
+$var reg 1 i i_clock $end
+$var reg 1 j o_q $end
+$var reg 1 k o_qbar $end
+$var reg 1 l int_q $end
+$upscope $end
+$upscope $end
+$scope module bits(2) $end
+$scope module bit $end
+$var reg 1 m i_t $end
+$var reg 1 n i_clock $end
+$var reg 1 o o_q $end
+$var reg 1 p o_qbar $end
+$var reg 1 q int_q $end
+$upscope $end
+$upscope $end
+$scope module bits(1) $end
+$scope module bit $end
+$var reg 1 r i_t $end
+$var reg 1 s i_clock $end
+$var reg 1 t o_q $end
+$var reg 1 u o_qbar $end
+$var reg 1 v int_q $end
+$upscope $end
+$upscope $end
+$scope module bits(0) $end
+$scope module bit $end
+$var reg 1 w i_t $end
+$var reg 1 x i_clock $end
+$var reg 1 y o_q $end
+$var reg 1 z o_qbar $end
+$var reg 1 { int_q $end
+$upscope $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+1!
+1"
+0#
+b0000000000000000 $
+0%
+1&
+0'
+1(
+b0000000000000000 )
+b0000000000000000 *
+b0000000000000000 +
+0,
+1-
+0.
+1/
+00
+01
+12
+03
+14
+05
+06
+17
+08
+19
+0:
+0;
+1<
+0=
+1>
+0?
+0@
+1A
+0B
+1C
+0D
+0E
+1F
+0G
+1H
+0I
+0J
+1K
+0L
+1M
+0N
+0O
+1P
+0Q
+1R
+0S
+0T
+1U
+0V
+1W
+0X
+0Y
+1Z
+0[
+1\
+0]
+0^
+1_
+0`
+1a
+0b
+0c
+1d
+0e
+1f
+0g
+0h
+1i
+0j
+1k
+0l
+0m
+1n
+0o
+1p
+0q
+0r
+1s
+0t
+1u
+0v
+0w
+1x
+0y
+1z
+0{
+#5000000
+0!
+1#
+0&
+1'
+b0000000000000001 +
+0-
+02
+07
+0<
+0A
+0F
+0K
+0P
+0U
+0Z
+0_
+0d
+0i
+0n
+0s
+1w
+0x
+#10000000
+1!
+b0000000000000001 $
+1&
+b0000000000000001 )
+b0000000000000001 *
+b0000000000000011 +
+1-
+12
+17
+1<
+1A
+1F
+1K
+1P
+1U
+1Z
+1_
+1d
+1i
+1n
+1r
+1s
+1x
+1y
+0z
+1{
+#15000000
+0!
+0&
+0-
+02
+07
+0<
+0A
+0F
+0K
+0P
+0U
+0Z
+0_
+0d
+0i
+0n
+0s
+0x
+#20000000
+1!
+b0000000000000010 $
+1&
+b0000000000000010 )
+b0000000000000010 *
+b0000000000000001 +
+1-
+12
+17
+1<
+1A
+1F
+1K
+1P
+1U
+1Z
+1_
+1d
+1i
+0m
+1n
+0r
+1s
+1t
+0u
+1v
+1x
+0y
+1z
+0{
+#25000000
+0!
+0&
+0-
+02
+07
+0<
+0A
+0F
+0K
+0P
+0U
+0Z
+0_
+0d
+0i
+0n
+0s
+0x
+#30000000
+1!
+b0000000000000011 $
+1&
+b0000000000000011 )
+b0000000000000011 *
+b0000000000000111 +
+1-
+12
+17
+1<
+1A
+1F
+1K
+1P
+1U
+1Z
+1_
+1d
+1i
+1m
+1n
+1r
+1s
+1x
+1y
+0z
+1{
+#35000000
+0!
+0&
+0-
+02
+07
+0<
+0A
+0F
+0K
+0P
+0U
+0Z
+0_
+0d
+0i
+0n
+0s
+0x
+#40000000
+1!
+b0000000000000100 $
+1&
+b0000000000000100 )
+b0000000000000100 *
+b0000000000000001 +
+1-
+12
+17
+1<
+1A
+1F
+1K
+1P
+1U
+1Z
+1_
+1d
+0h
+1i
+0m
+1n
+1o
+0p
+1q
+0r
+1s
+0t
+1u
+0v
+1x
+0y
+1z
+0{
+#45000000
+0!
+0&
+0-
+02
+07
+0<
+0A
+0F
+0K
+0P
+0U
+0Z
+0_
+0d
+0i
+0n
+0s
+0x
+#50000000
+1!
+b0000000000000101 $
+1&
+b0000000000000101 )
+b0000000000000101 *
+b0000000000000011 +
+1-
+12
+17
+1<
+1A
+1F
+1K
+1P
+1U
+1Z
+1_
+1d
+1i
+1n
+1r
+1s
+1x
+1y
+0z
+1{
+#55000000
+0!
+0&
+0-
+02
+07
+0<
+0A
+0F
+0K
+0P
+0U
+0Z
+0_
+0d
+0i
+0n
+0s
+0x
+#60000000
+1!
+b0000000000000110 $
+1&
+b0000000000000110 )
+b0000000000000110 *
+b0000000000000001 +
+1-
+12
+17
+1<
+1A
+1F
+1K
+1P
+1U
+1Z
+1_
+1d
+0h
+1i
+0m
+1n
+0r
+1s
+1t
+0u
+1v
+1x
+0y
+1z
+0{
+#65000000
+0!
+0&
+0-
+02
+07
+0<
+0A
+0F
+0K
+0P
+0U
+0Z
+0_
+0d
+0i
+0n
+0s
+0x
+#70000000
+1!
+b0000000000000111 $
+1&
+b0000000000000111 )
+b0000000000000111 *
+b0000000000001111 +
+1-
+12
+17
+1<
+1A
+1F
+1K
+1P
+1U
+1Z
+1_
+1d
+1h
+1i
+1m
+1n
+1r
+1s
+1x
+1y
+0z
+1{
+#75000000
+0!
+0&
+0-
+02
+07
+0<
+0A
+0F
+0K
+0P
+0U
+0Z
+0_
+0d
+0i
+0n
+0s
+0x
+#80000000
+1!
+b0000000000001000 $
+1&
+b0000000000001000 )
+b0000000000001000 *
+b0000000000000001 +
+1-
+12
+17
+1<
+1A
+1F
+1K
+1P
+1U
+1Z
+1_
+0c
+1d
+0h
+1i
+1j
+0k
+1l
+0m
+1n
+0o
+1p
+0q
+0r
+1s
+0t
+1u
+0v
+1x
+0y
+1z
+0{
+#85000000
+0!
+0&
+0-
+02
+07
+0<
+0A
+0F
+0K
+0P
+0U
+0Z
+0_
+0d
+0i
+0n
+0s
+0x
+#90000000
+1!
+b0000000000001001 $
+1&
+b0000000000001001 )
+b0000000000001001 *
+b0000000000000011 +
+1-
+12
+17
+1<
+1A
+1F
+1K
+1P
+1U
+1Z
+1_
+1d
+1i
+1n
+1r
+1s
+1x
+1y
+0z
+1{
+#95000000
+0!
+0&
+0-
+02
+07
+0<
+0A
+0F
+0K
+0P
+0U
+0Z
+0_
+0d
+0i
+0n
+0s
+0x
+#100000000
+1!
+b0000000000001010 $
+1&
+b0000000000001010 )
+b0000000000001010 *
+b0000000000000001 +
+1-
+12
+17
+1<
+1A
+1F
+1K
+1P
+1U
+1Z
+1_
+1d
+1i
+0m
+1n
+0r
+1s
+1t
+0u
+1v
+1x
+0y
+1z
+0{
+#105000000
+0!
+0&
+0-
+02
+07
+0<
+0A
+0F
+0K
+0P
+0U
+0Z
+0_
+0d
+0i
+0n
+0s
+0x
+#110000000
+1!
+b0000000000001011 $
+1&
+b0000000000001011 )
+b0000000000001011 *
+b0000000000000111 +
+1-
+12
+17
+1<
+1A
+1F
+1K
+1P
+1U
+1Z
+1_
+1d
+1i
+1m
+1n
+1r
+1s
+1x
+1y
+0z
+1{
+#115000000
+0!
+0&
+0-
+02
+07
+0<
+0A
+0F
+0K
+0P
+0U
+0Z
+0_
+0d
+0i
+0n
+0s
+0x
+#120000000
+1!
+b0000000000001100 $
+1&
+b0000000000001100 )
+b0000000000001100 *
+b0000000000000001 +
+1-
+12
+17
+1<
+1A
+1F
+1K
+1P
+1U
+1Z
+1_
+0c
+1d
+0h
+1i
+0m
+1n
+1o
+0p
+1q
+0r
+1s
+0t
+1u
+0v
+1x
+0y
+1z
+0{
+#125000000
+0!
+0&
+0-
+02
+07
+0<
+0A
+0F
+0K
+0P
+0U
+0Z
+0_
+0d
+0i
+0n
+0s
+0x
+#130000000
+1!
+b0000000000001101 $
+1&
+b0000000000001101 )
+b0000000000001101 *
+b0000000000000011 +
+1-
+12
+17
+1<
+1A
+1F
+1K
+1P
+1U
+1Z
+1_
+1d
+1i
+1n
+1r
+1s
+1x
+1y
+0z
+1{
+#135000000
+0!
+0&
+0-
+02
+07
+0<
+0A
+0F
+0K
+0P
+0U
+0Z
+0_
+0d
+0i
+0n
+0s
+0x
+#140000000
+1!
+b0000000000001110 $
+1&
+b0000000000001110 )
+b0000000000001110 *
+b0000000000000001 +
+1-
+12
+17
+1<
+1A
+1F
+1K
+1P
+1U
+1Z
+1_
+0c
+1d
+0h
+1i
+0m
+1n
+0r
+1s
+1t
+0u
+1v
+1x
+0y
+1z
+0{
+#145000000
+0!
+0&
+0-
+02
+07
+0<
+0A
+0F
+0K
+0P
+0U
+0Z
+0_
+0d
+0i
+0n
+0s
+0x
+#150000000
+1!
+b0000000000001111 $
+1&
+b0000000000001111 )
+b0000000000001111 *
+b0000000000011111 +
+1-
+12
+17
+1<
+1A
+1F
+1K
+1P
+1U
+1Z
+1_
+1c
+1d
+1h
+1i
+1m
+1n
+1r
+1s
+1x
+1y
+0z
+1{
+#155000000
+0!
+0&
+0-
+02
+07
+0<
+0A
+0F
+0K
+0P
+0U
+0Z
+0_
+0d
+0i
+0n
+0s
+0x
+#160000000
+1!
+b0000000000010000 $
+1&
+b0000000000010000 )
+b0000000000010000 *
+b0000000000000001 +
+1-
+12
+17
+1<
+1A
+1F
+1K
+1P
+1U
+1Z
+0^
+1_
+0c
+1d
+1e
+0f
+1g
+0h
+1i
+0j
+1k
+0l
+0m
+1n
+0o
+1p
+0q
+0r
+1s
+0t
+1u
+0v
+1x
+0y
+1z
+0{
+#165000000
+0!
+0&
+0-
+02
+07
+0<
+0A
+0F
+0K
+0P
+0U
+0Z
+0_
+0d
+0i
+0n
+0s
+0x
+#170000000
+1!
+0"
+0#
+b0000000000000000 $
+1%
+1&
+0'
+0(
+b0000000000000000 )
+b0000000000010001 *
+b0000000000010000 +
+1-
+12
+17
+1<
+1A
+1F
+1K
+1P
+1U
+1Z
+1_
+1c
+1d
+1i
+1n
+1s
+0w
+1x
+1y
+0z
+1{
+#175000000
+0!
+1#
+0&
+1'
+b0000000000010001 +
+0-
+02
+07
+0<
+0A
+0F
+0K
+0P
+0U
+0Z
+0_
+0d
+0i
+0n
+0s
+1w
+0x
+#180000000
+#335000000
+#340000000
+0#
+0'
+b0000000000010000 +
+0w
+#345000000
+1#
+1'
+b0000000000010001 +
+1w
+#505000000
+#510000000
+0#
+0'
+b0000000000010000 +
+0w
+#515000000
+1#
+1'
+b0000000000010001 +
+1w
+#675000000
+#680000000
+0#
+0'
+b0000000000010000 +
+0w
+#685000000
+1#
+1'
+b0000000000010001 +
+1w
+#845000000
+#850000000
+0#
+0'
+b0000000000010000 +
+0w
+#855000000
+1#
+1'
+b0000000000010001 +
+1w

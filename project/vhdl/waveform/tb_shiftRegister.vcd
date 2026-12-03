@@ -1,0 +1,623 @@
+$date
+  Wed Dec  2 20:18:46 2026
+$end
+$version
+  GHDL v0
+$end
+$timescale
+  1 fs
+$end
+$scope module standard $end
+$upscope $end
+$scope module textio $end
+$upscope $end
+$scope module std_logic_1164 $end
+$upscope $end
+$scope module tb_shiftregister $end
+$var reg 1 ! clock_tb $end
+$var reg 1 " resetlow_tb $end
+$var reg 4 # d_tb[3:0] $end
+$var reg 4 $ o_tb[3:0] $end
+$var reg 1 % load_tb $end
+$var reg 1 & shiftl_tb $end
+$var reg 1 ' shiftr_tb $end
+$var reg 1 ( shiftextension_tb $end
+$var reg 1 ) sim_end $end
+$scope module dut $end
+$var reg 1 * i_clock $end
+$var reg 1 + i_resetlow $end
+$var reg 1 , i_load $end
+$var reg 1 - i_shiftl $end
+$var reg 1 . i_shiftr $end
+$var reg 1 / i_shiftextension $end
+$var reg 4 0 i_d[3:0] $end
+$var reg 4 1 o_q[3:0] $end
+$var reg 4 2 int_d[3:0] $end
+$var reg 4 3 int_q[3:0] $end
+$var reg 2 4 int_sel[1:0] $end
+$scope module muxes(2) $end
+$scope module mux_i $end
+$var reg 1 5 a $end
+$var reg 1 6 b $end
+$var reg 1 7 c $end
+$var reg 1 8 d $end
+$var reg 2 9 sel[1:0] $end
+$var reg 1 : o $end
+$upscope $end
+$upscope $end
+$scope module muxes(1) $end
+$scope module mux_i $end
+$var reg 1 ; a $end
+$var reg 1 < b $end
+$var reg 1 = c $end
+$var reg 1 > d $end
+$var reg 2 ? sel[1:0] $end
+$var reg 1 @ o $end
+$upscope $end
+$upscope $end
+$scope module mux_lsb $end
+$var reg 1 A a $end
+$var reg 1 B b $end
+$var reg 1 C c $end
+$var reg 1 D d $end
+$var reg 2 E sel[1:0] $end
+$var reg 1 F o $end
+$upscope $end
+$scope module mux_msb $end
+$var reg 1 G a $end
+$var reg 1 H b $end
+$var reg 1 I c $end
+$var reg 1 J d $end
+$var reg 2 K sel[1:0] $end
+$var reg 1 L o $end
+$upscope $end
+$scope module bits(3) $end
+$scope module b_i $end
+$var reg 1 M i_resetbar $end
+$var reg 1 N i_d $end
+$var reg 1 O i_enable $end
+$var reg 1 P i_clock $end
+$var reg 1 Q o_q $end
+$var reg 1 R o_qbar $end
+$var reg 1 S int_q $end
+$upscope $end
+$upscope $end
+$scope module bits(2) $end
+$scope module b_i $end
+$var reg 1 T i_resetbar $end
+$var reg 1 U i_d $end
+$var reg 1 V i_enable $end
+$var reg 1 W i_clock $end
+$var reg 1 X o_q $end
+$var reg 1 Y o_qbar $end
+$var reg 1 Z int_q $end
+$upscope $end
+$upscope $end
+$scope module bits(1) $end
+$scope module b_i $end
+$var reg 1 [ i_resetbar $end
+$var reg 1 \ i_d $end
+$var reg 1 ] i_enable $end
+$var reg 1 ^ i_clock $end
+$var reg 1 _ o_q $end
+$var reg 1 ` o_qbar $end
+$var reg 1 a int_q $end
+$upscope $end
+$upscope $end
+$scope module bits(0) $end
+$scope module b_i $end
+$var reg 1 b i_resetbar $end
+$var reg 1 c i_d $end
+$var reg 1 d i_enable $end
+$var reg 1 e i_clock $end
+$var reg 1 f o_q $end
+$var reg 1 g o_qbar $end
+$var reg 1 h int_q $end
+$upscope $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+1!
+1"
+b0000 #
+bUUUU $
+0%
+0&
+0'
+0(
+0)
+1*
+1+
+0,
+0-
+0.
+0/
+b0000 0
+bUUUU 1
+bUUUU 2
+bUUUU 3
+b00 4
+U5
+U6
+U7
+08
+b00 9
+U:
+U;
+U<
+U=
+0>
+b00 ?
+U@
+UA
+UB
+0C
+0D
+b00 E
+UF
+UG
+0H
+UI
+0J
+b00 K
+UL
+1M
+UN
+1O
+1P
+UQ
+UR
+US
+1T
+UU
+1V
+1W
+UX
+UY
+UZ
+1[
+U\
+1]
+1^
+U_
+U`
+Ua
+1b
+Uc
+1d
+1e
+Uf
+Ug
+Uh
+#10000000
+0!
+b0010 #
+1%
+0*
+1,
+b0010 0
+b0010 2
+b11 4
+b11 9
+0:
+1>
+b11 ?
+1@
+b11 E
+0F
+b11 K
+0L
+0N
+0P
+0U
+0W
+1\
+0^
+0c
+0e
+#20000000
+1!
+b0010 $
+1*
+b0010 1
+b0010 3
+05
+06
+17
+1;
+0<
+0=
+0A
+1B
+0G
+0I
+1P
+0Q
+1R
+0S
+1W
+0X
+1Y
+0Z
+1^
+1_
+0`
+1a
+1e
+0f
+1g
+0h
+#30000000
+0!
+0%
+1&
+1(
+0*
+0,
+1-
+1/
+b0101 2
+b10 4
+b10 9
+1:
+b10 ?
+0@
+1C
+b10 E
+1F
+1H
+b10 K
+0P
+1U
+0W
+0\
+0^
+1c
+0e
+#40000000
+1!
+b0101 $
+1*
+b0101 1
+b1011 2
+b0101 3
+15
+07
+0:
+0;
+1<
+1=
+1@
+1A
+0B
+1I
+1L
+1N
+1P
+0U
+1W
+1X
+0Y
+1Z
+1\
+1^
+0_
+1`
+0a
+1e
+1f
+0g
+1h
+#50000000
+0!
+0(
+0*
+0/
+b1010 2
+0C
+0F
+0H
+0P
+0W
+0^
+0c
+0e
+#60000000
+1!
+b1010 $
+1*
+b1010 1
+b0100 2
+b1010 3
+05
+16
+17
+1:
+1;
+0<
+0=
+0@
+0A
+1B
+1G
+0I
+0L
+0N
+1P
+1Q
+0R
+1S
+1U
+1W
+0X
+1Y
+0Z
+0\
+1^
+1_
+0`
+1a
+1e
+0f
+1g
+0h
+#70000000
+0!
+0"
+b0000 $
+0&
+0*
+0+
+0-
+b0000 1
+b0000 2
+b0000 3
+b00 4
+06
+07
+b00 9
+0:
+0;
+b00 ?
+0@
+0B
+b00 E
+0G
+b00 K
+0L
+0M
+0N
+0P
+0Q
+1R
+0S
+0T
+0U
+0W
+0[
+0\
+0^
+0_
+1`
+0a
+0b
+0e
+#80000000
+1!
+1*
+1P
+1W
+1^
+1e
+#90000000
+0!
+1"
+b1111 #
+1%
+0*
+1+
+1,
+b1111 0
+b1111 2
+b11 4
+18
+b11 9
+1:
+b11 ?
+1@
+1D
+b11 E
+1F
+1J
+b11 K
+1L
+1M
+1N
+0P
+1T
+1U
+0W
+1[
+1\
+0^
+1b
+1c
+0e
+#100000000
+1!
+b1111 $
+1*
+b1111 1
+b1111 3
+15
+16
+17
+1;
+1<
+1=
+1A
+1B
+1G
+1I
+1P
+1Q
+0R
+1S
+1W
+1X
+0Y
+1Z
+1^
+1_
+0`
+1a
+1e
+1f
+0g
+1h
+#110000000
+0!
+0%
+1'
+0*
+0,
+1.
+b0111 2
+b01 4
+b01 9
+b01 ?
+b01 E
+b01 K
+0L
+0N
+0P
+0W
+0^
+0e
+#120000000
+1!
+b0111 $
+1*
+b0111 1
+b0011 2
+b0111 3
+06
+0:
+0G
+1P
+0Q
+1R
+0S
+0U
+1W
+1^
+1e
+#130000000
+0!
+0*
+0P
+0W
+0^
+0e
+#140000000
+1!
+b0011 $
+1*
+b0011 1
+b0001 2
+b0011 3
+05
+0<
+0@
+0I
+1P
+1W
+0X
+1Y
+0Z
+0\
+1^
+1e
+#150000000
+0!
+1(
+0*
+1/
+b1001 2
+1C
+1H
+1L
+1N
+0P
+0W
+0^
+0e
+#160000000
+1!
+b1001 $
+1*
+b1001 1
+b1100 2
+b1001 3
+16
+07
+1:
+0;
+0B
+0F
+1G
+1P
+1Q
+0R
+1S
+1U
+1W
+1^
+0_
+1`
+0a
+0c
+1e
+#170000000
+0!
+0'
+0(
+0*
+0.
+0/
+b1001 2
+b00 4
+b00 9
+0:
+b00 ?
+0C
+b00 E
+1F
+0H
+b00 K
+1L
+1N
+0P
+0U
+0W
+0^
+1c
+0e
+#180000000
+1!
+1*
+1P
+1W
+1^
+1e
+#190000000
+0!
+1)
+0*
+0P
+0W
+0^
+0e
+#200000000

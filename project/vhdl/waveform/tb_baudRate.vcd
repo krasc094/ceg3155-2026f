@@ -1,0 +1,3081 @@
+$date
+  Wed Dec  2 20:18:46 2026
+$end
+$version
+  GHDL v0
+$end
+$timescale
+  1 fs
+$end
+$scope module standard $end
+$upscope $end
+$scope module textio $end
+$upscope $end
+$scope module std_logic_1164 $end
+$upscope $end
+$scope module tb_baudrate $end
+$var reg 1 ! tb_clock $end
+$var reg 3 " tb_sel[2:0] $end
+$var reg 1 # tb_resetbar $end
+$var reg 1 $ tb_baud8 $end
+$var reg 1 % tb_baud $end
+$var reg 1 & sim_end $end
+$scope module dut $end
+$var reg 1 ' i_clk_100mhz $end
+$var reg 3 ( i_sel[2:0] $end
+$var reg 1 ) o_bclk $end
+$var reg 1 * o_bclkx8 $end
+$var reg 15 + int_divisor[14:0] $end
+$var reg 15 , int_count8[14:0] $end
+$var reg 4 - int_count[3:0] $end
+$var reg 1 . int_resetcount8 $end
+$var reg 1 / int_bclk8 $end
+$var reg 1 0 int_bclk $end
+$scope module m $end
+$var reg 15 1 i_1[14:0] $end
+$var reg 15 2 i_2[14:0] $end
+$var reg 15 3 i_3[14:0] $end
+$var reg 15 4 i_4[14:0] $end
+$var reg 15 5 i_5[14:0] $end
+$var reg 15 6 i_6[14:0] $end
+$var reg 15 7 i_7[14:0] $end
+$var reg 15 8 i_8[14:0] $end
+$var reg 3 9 sel[2:0] $end
+$var reg 15 : o[14:0] $end
+$scope module b_i(14) $end
+$upscope $end
+$scope module b_i(13) $end
+$upscope $end
+$scope module b_i(12) $end
+$upscope $end
+$scope module b_i(11) $end
+$upscope $end
+$scope module b_i(10) $end
+$upscope $end
+$scope module b_i(9) $end
+$upscope $end
+$scope module b_i(8) $end
+$upscope $end
+$scope module b_i(7) $end
+$upscope $end
+$scope module b_i(6) $end
+$upscope $end
+$scope module b_i(5) $end
+$upscope $end
+$scope module b_i(4) $end
+$upscope $end
+$scope module b_i(3) $end
+$upscope $end
+$scope module b_i(2) $end
+$upscope $end
+$scope module b_i(1) $end
+$upscope $end
+$scope module b_i(0) $end
+$upscope $end
+$upscope $end
+$scope module count8 $end
+$var reg 1 ; i_clock $end
+$var reg 1 < i_enable $end
+$var reg 1 = i_resetlow $end
+$var reg 15 > o_count[14:0] $end
+$var reg 15 ? int_count[14:0] $end
+$var reg 15 @ int_t[14:0] $end
+$scope module t_i(14) $end
+$upscope $end
+$scope module t_i(13) $end
+$upscope $end
+$scope module t_i(12) $end
+$upscope $end
+$scope module t_i(11) $end
+$upscope $end
+$scope module t_i(10) $end
+$upscope $end
+$scope module t_i(9) $end
+$upscope $end
+$scope module t_i(8) $end
+$upscope $end
+$scope module t_i(7) $end
+$upscope $end
+$scope module t_i(6) $end
+$upscope $end
+$scope module t_i(5) $end
+$upscope $end
+$scope module t_i(4) $end
+$upscope $end
+$scope module t_i(3) $end
+$upscope $end
+$scope module t_i(2) $end
+$upscope $end
+$scope module t_i(1) $end
+$upscope $end
+$scope module bits(14) $end
+$scope module bit $end
+$var reg 1 A i_t $end
+$var reg 1 B i_clock $end
+$var reg 1 C o_q $end
+$var reg 1 D o_qbar $end
+$var reg 1 E int_q $end
+$upscope $end
+$upscope $end
+$scope module bits(13) $end
+$scope module bit $end
+$var reg 1 F i_t $end
+$var reg 1 G i_clock $end
+$var reg 1 H o_q $end
+$var reg 1 I o_qbar $end
+$var reg 1 J int_q $end
+$upscope $end
+$upscope $end
+$scope module bits(12) $end
+$scope module bit $end
+$var reg 1 K i_t $end
+$var reg 1 L i_clock $end
+$var reg 1 M o_q $end
+$var reg 1 N o_qbar $end
+$var reg 1 O int_q $end
+$upscope $end
+$upscope $end
+$scope module bits(11) $end
+$scope module bit $end
+$var reg 1 P i_t $end
+$var reg 1 Q i_clock $end
+$var reg 1 R o_q $end
+$var reg 1 S o_qbar $end
+$var reg 1 T int_q $end
+$upscope $end
+$upscope $end
+$scope module bits(10) $end
+$scope module bit $end
+$var reg 1 U i_t $end
+$var reg 1 V i_clock $end
+$var reg 1 W o_q $end
+$var reg 1 X o_qbar $end
+$var reg 1 Y int_q $end
+$upscope $end
+$upscope $end
+$scope module bits(9) $end
+$scope module bit $end
+$var reg 1 Z i_t $end
+$var reg 1 [ i_clock $end
+$var reg 1 \ o_q $end
+$var reg 1 ] o_qbar $end
+$var reg 1 ^ int_q $end
+$upscope $end
+$upscope $end
+$scope module bits(8) $end
+$scope module bit $end
+$var reg 1 _ i_t $end
+$var reg 1 ` i_clock $end
+$var reg 1 a o_q $end
+$var reg 1 b o_qbar $end
+$var reg 1 c int_q $end
+$upscope $end
+$upscope $end
+$scope module bits(7) $end
+$scope module bit $end
+$var reg 1 d i_t $end
+$var reg 1 e i_clock $end
+$var reg 1 f o_q $end
+$var reg 1 g o_qbar $end
+$var reg 1 h int_q $end
+$upscope $end
+$upscope $end
+$scope module bits(6) $end
+$scope module bit $end
+$var reg 1 i i_t $end
+$var reg 1 j i_clock $end
+$var reg 1 k o_q $end
+$var reg 1 l o_qbar $end
+$var reg 1 m int_q $end
+$upscope $end
+$upscope $end
+$scope module bits(5) $end
+$scope module bit $end
+$var reg 1 n i_t $end
+$var reg 1 o i_clock $end
+$var reg 1 p o_q $end
+$var reg 1 q o_qbar $end
+$var reg 1 r int_q $end
+$upscope $end
+$upscope $end
+$scope module bits(4) $end
+$scope module bit $end
+$var reg 1 s i_t $end
+$var reg 1 t i_clock $end
+$var reg 1 u o_q $end
+$var reg 1 v o_qbar $end
+$var reg 1 w int_q $end
+$upscope $end
+$upscope $end
+$scope module bits(3) $end
+$scope module bit $end
+$var reg 1 x i_t $end
+$var reg 1 y i_clock $end
+$var reg 1 z o_q $end
+$var reg 1 { o_qbar $end
+$var reg 1 | int_q $end
+$upscope $end
+$upscope $end
+$scope module bits(2) $end
+$scope module bit $end
+$var reg 1 } i_t $end
+$var reg 1 !" i_clock $end
+$var reg 1 "" o_q $end
+$var reg 1 #" o_qbar $end
+$var reg 1 $" int_q $end
+$upscope $end
+$upscope $end
+$scope module bits(1) $end
+$scope module bit $end
+$var reg 1 %" i_t $end
+$var reg 1 &" i_clock $end
+$var reg 1 '" o_q $end
+$var reg 1 (" o_qbar $end
+$var reg 1 )" int_q $end
+$upscope $end
+$upscope $end
+$scope module bits(0) $end
+$scope module bit $end
+$var reg 1 *" i_t $end
+$var reg 1 +" i_clock $end
+$var reg 1 ," o_q $end
+$var reg 1 -" o_qbar $end
+$var reg 1 ." int_q $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope module comp8 $end
+$var reg 15 /" i_a[14:0] $end
+$var reg 15 0" i_b[14:0] $end
+$var reg 1 1" o_gt $end
+$var reg 1 2" o_lt $end
+$var reg 1 3" o_gteq $end
+$var reg 16 4" gt[15:0] $end
+$var reg 16 5" lt[15:0] $end
+$scope module c_i(14) $end
+$scope module comp_i $end
+$var reg 1 6" i_gtprevious $end
+$var reg 1 7" i_ltprevious $end
+$var reg 1 8" i_ai $end
+$var reg 1 9" i_bi $end
+$var reg 1 :" o_gt $end
+$var reg 1 ;" o_lt $end
+$var reg 1 <" int_gt1 $end
+$var reg 1 =" int_gt2 $end
+$var reg 1 >" int_lt1 $end
+$var reg 1 ?" int_lt2 $end
+$var reg 1 @" int_gt $end
+$var reg 1 A" int_lt $end
+$upscope $end
+$upscope $end
+$scope module c_i(13) $end
+$scope module comp_i $end
+$var reg 1 B" i_gtprevious $end
+$var reg 1 C" i_ltprevious $end
+$var reg 1 D" i_ai $end
+$var reg 1 E" i_bi $end
+$var reg 1 F" o_gt $end
+$var reg 1 G" o_lt $end
+$var reg 1 H" int_gt1 $end
+$var reg 1 I" int_gt2 $end
+$var reg 1 J" int_lt1 $end
+$var reg 1 K" int_lt2 $end
+$var reg 1 L" int_gt $end
+$var reg 1 M" int_lt $end
+$upscope $end
+$upscope $end
+$scope module c_i(12) $end
+$scope module comp_i $end
+$var reg 1 N" i_gtprevious $end
+$var reg 1 O" i_ltprevious $end
+$var reg 1 P" i_ai $end
+$var reg 1 Q" i_bi $end
+$var reg 1 R" o_gt $end
+$var reg 1 S" o_lt $end
+$var reg 1 T" int_gt1 $end
+$var reg 1 U" int_gt2 $end
+$var reg 1 V" int_lt1 $end
+$var reg 1 W" int_lt2 $end
+$var reg 1 X" int_gt $end
+$var reg 1 Y" int_lt $end
+$upscope $end
+$upscope $end
+$scope module c_i(11) $end
+$scope module comp_i $end
+$var reg 1 Z" i_gtprevious $end
+$var reg 1 [" i_ltprevious $end
+$var reg 1 \" i_ai $end
+$var reg 1 ]" i_bi $end
+$var reg 1 ^" o_gt $end
+$var reg 1 _" o_lt $end
+$var reg 1 `" int_gt1 $end
+$var reg 1 a" int_gt2 $end
+$var reg 1 b" int_lt1 $end
+$var reg 1 c" int_lt2 $end
+$var reg 1 d" int_gt $end
+$var reg 1 e" int_lt $end
+$upscope $end
+$upscope $end
+$scope module c_i(10) $end
+$scope module comp_i $end
+$var reg 1 f" i_gtprevious $end
+$var reg 1 g" i_ltprevious $end
+$var reg 1 h" i_ai $end
+$var reg 1 i" i_bi $end
+$var reg 1 j" o_gt $end
+$var reg 1 k" o_lt $end
+$var reg 1 l" int_gt1 $end
+$var reg 1 m" int_gt2 $end
+$var reg 1 n" int_lt1 $end
+$var reg 1 o" int_lt2 $end
+$var reg 1 p" int_gt $end
+$var reg 1 q" int_lt $end
+$upscope $end
+$upscope $end
+$scope module c_i(9) $end
+$scope module comp_i $end
+$var reg 1 r" i_gtprevious $end
+$var reg 1 s" i_ltprevious $end
+$var reg 1 t" i_ai $end
+$var reg 1 u" i_bi $end
+$var reg 1 v" o_gt $end
+$var reg 1 w" o_lt $end
+$var reg 1 x" int_gt1 $end
+$var reg 1 y" int_gt2 $end
+$var reg 1 z" int_lt1 $end
+$var reg 1 {" int_lt2 $end
+$var reg 1 |" int_gt $end
+$var reg 1 }" int_lt $end
+$upscope $end
+$upscope $end
+$scope module c_i(8) $end
+$scope module comp_i $end
+$var reg 1 !# i_gtprevious $end
+$var reg 1 "# i_ltprevious $end
+$var reg 1 ## i_ai $end
+$var reg 1 $# i_bi $end
+$var reg 1 %# o_gt $end
+$var reg 1 &# o_lt $end
+$var reg 1 '# int_gt1 $end
+$var reg 1 (# int_gt2 $end
+$var reg 1 )# int_lt1 $end
+$var reg 1 *# int_lt2 $end
+$var reg 1 +# int_gt $end
+$var reg 1 ,# int_lt $end
+$upscope $end
+$upscope $end
+$scope module c_i(7) $end
+$scope module comp_i $end
+$var reg 1 -# i_gtprevious $end
+$var reg 1 .# i_ltprevious $end
+$var reg 1 /# i_ai $end
+$var reg 1 0# i_bi $end
+$var reg 1 1# o_gt $end
+$var reg 1 2# o_lt $end
+$var reg 1 3# int_gt1 $end
+$var reg 1 4# int_gt2 $end
+$var reg 1 5# int_lt1 $end
+$var reg 1 6# int_lt2 $end
+$var reg 1 7# int_gt $end
+$var reg 1 8# int_lt $end
+$upscope $end
+$upscope $end
+$scope module c_i(6) $end
+$scope module comp_i $end
+$var reg 1 9# i_gtprevious $end
+$var reg 1 :# i_ltprevious $end
+$var reg 1 ;# i_ai $end
+$var reg 1 <# i_bi $end
+$var reg 1 =# o_gt $end
+$var reg 1 ># o_lt $end
+$var reg 1 ?# int_gt1 $end
+$var reg 1 @# int_gt2 $end
+$var reg 1 A# int_lt1 $end
+$var reg 1 B# int_lt2 $end
+$var reg 1 C# int_gt $end
+$var reg 1 D# int_lt $end
+$upscope $end
+$upscope $end
+$scope module c_i(5) $end
+$scope module comp_i $end
+$var reg 1 E# i_gtprevious $end
+$var reg 1 F# i_ltprevious $end
+$var reg 1 G# i_ai $end
+$var reg 1 H# i_bi $end
+$var reg 1 I# o_gt $end
+$var reg 1 J# o_lt $end
+$var reg 1 K# int_gt1 $end
+$var reg 1 L# int_gt2 $end
+$var reg 1 M# int_lt1 $end
+$var reg 1 N# int_lt2 $end
+$var reg 1 O# int_gt $end
+$var reg 1 P# int_lt $end
+$upscope $end
+$upscope $end
+$scope module c_i(4) $end
+$scope module comp_i $end
+$var reg 1 Q# i_gtprevious $end
+$var reg 1 R# i_ltprevious $end
+$var reg 1 S# i_ai $end
+$var reg 1 T# i_bi $end
+$var reg 1 U# o_gt $end
+$var reg 1 V# o_lt $end
+$var reg 1 W# int_gt1 $end
+$var reg 1 X# int_gt2 $end
+$var reg 1 Y# int_lt1 $end
+$var reg 1 Z# int_lt2 $end
+$var reg 1 [# int_gt $end
+$var reg 1 \# int_lt $end
+$upscope $end
+$upscope $end
+$scope module c_i(3) $end
+$scope module comp_i $end
+$var reg 1 ]# i_gtprevious $end
+$var reg 1 ^# i_ltprevious $end
+$var reg 1 _# i_ai $end
+$var reg 1 `# i_bi $end
+$var reg 1 a# o_gt $end
+$var reg 1 b# o_lt $end
+$var reg 1 c# int_gt1 $end
+$var reg 1 d# int_gt2 $end
+$var reg 1 e# int_lt1 $end
+$var reg 1 f# int_lt2 $end
+$var reg 1 g# int_gt $end
+$var reg 1 h# int_lt $end
+$upscope $end
+$upscope $end
+$scope module c_i(2) $end
+$scope module comp_i $end
+$var reg 1 i# i_gtprevious $end
+$var reg 1 j# i_ltprevious $end
+$var reg 1 k# i_ai $end
+$var reg 1 l# i_bi $end
+$var reg 1 m# o_gt $end
+$var reg 1 n# o_lt $end
+$var reg 1 o# int_gt1 $end
+$var reg 1 p# int_gt2 $end
+$var reg 1 q# int_lt1 $end
+$var reg 1 r# int_lt2 $end
+$var reg 1 s# int_gt $end
+$var reg 1 t# int_lt $end
+$upscope $end
+$upscope $end
+$scope module c_i(1) $end
+$scope module comp_i $end
+$var reg 1 u# i_gtprevious $end
+$var reg 1 v# i_ltprevious $end
+$var reg 1 w# i_ai $end
+$var reg 1 x# i_bi $end
+$var reg 1 y# o_gt $end
+$var reg 1 z# o_lt $end
+$var reg 1 {# int_gt1 $end
+$var reg 1 |# int_gt2 $end
+$var reg 1 }# int_lt1 $end
+$var reg 1 !$ int_lt2 $end
+$var reg 1 "$ int_gt $end
+$var reg 1 #$ int_lt $end
+$upscope $end
+$upscope $end
+$scope module c_i(0) $end
+$scope module comp_i $end
+$var reg 1 $$ i_gtprevious $end
+$var reg 1 %$ i_ltprevious $end
+$var reg 1 &$ i_ai $end
+$var reg 1 '$ i_bi $end
+$var reg 1 ($ o_gt $end
+$var reg 1 )$ o_lt $end
+$var reg 1 *$ int_gt1 $end
+$var reg 1 +$ int_gt2 $end
+$var reg 1 ,$ int_lt1 $end
+$var reg 1 -$ int_lt2 $end
+$var reg 1 .$ int_gt $end
+$var reg 1 /$ int_lt $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope module bclk $end
+$var reg 1 0$ i_t $end
+$var reg 1 1$ i_clock $end
+$var reg 1 2$ o_q $end
+$var reg 1 3$ o_qbar $end
+$var reg 1 4$ int_q $end
+$upscope $end
+$scope module count $end
+$var reg 1 5$ i_clock $end
+$var reg 1 6$ i_enable $end
+$var reg 1 7$ i_resetlow $end
+$var reg 4 8$ o_count[3:0] $end
+$var reg 4 9$ int_count[3:0] $end
+$var reg 4 :$ int_t[3:0] $end
+$scope module t_i(3) $end
+$upscope $end
+$scope module t_i(2) $end
+$upscope $end
+$scope module t_i(1) $end
+$upscope $end
+$scope module bits(3) $end
+$scope module bit $end
+$var reg 1 ;$ i_t $end
+$var reg 1 <$ i_clock $end
+$var reg 1 =$ o_q $end
+$var reg 1 >$ o_qbar $end
+$var reg 1 ?$ int_q $end
+$upscope $end
+$upscope $end
+$scope module bits(2) $end
+$scope module bit $end
+$var reg 1 @$ i_t $end
+$var reg 1 A$ i_clock $end
+$var reg 1 B$ o_q $end
+$var reg 1 C$ o_qbar $end
+$var reg 1 D$ int_q $end
+$upscope $end
+$upscope $end
+$scope module bits(1) $end
+$scope module bit $end
+$var reg 1 E$ i_t $end
+$var reg 1 F$ i_clock $end
+$var reg 1 G$ o_q $end
+$var reg 1 H$ o_qbar $end
+$var reg 1 I$ int_q $end
+$upscope $end
+$upscope $end
+$scope module bits(0) $end
+$scope module bit $end
+$var reg 1 J$ i_t $end
+$var reg 1 K$ i_clock $end
+$var reg 1 L$ o_q $end
+$var reg 1 M$ o_qbar $end
+$var reg 1 N$ int_q $end
+$upscope $end
+$upscope $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+1!
+b000 "
+0#
+0$
+0%
+0&
+1'
+b000 (
+0)
+0*
+b000000010100011 +
+b000000000000000 ,
+b0000 -
+0.
+0/
+00
+b000000010100011 1
+b000000101000101 2
+b000001010001011 3
+b000010100010110 4
+b000101000101100 5
+b001010001011000 6
+b010100010110001 7
+b101000101100001 8
+b000 9
+b000000010100011 :
+1;
+1<
+0=
+b000000000000000 >
+b000000000000001 ?
+b000000000000001 @
+0A
+1B
+0C
+1D
+0E
+0F
+1G
+0H
+1I
+0J
+0K
+1L
+0M
+1N
+0O
+0P
+1Q
+0R
+1S
+0T
+0U
+1V
+0W
+1X
+0Y
+0Z
+1[
+0\
+1]
+0^
+0_
+1`
+0a
+1b
+0c
+0d
+1e
+0f
+1g
+0h
+0i
+1j
+0k
+1l
+0m
+0n
+1o
+0p
+1q
+0r
+0s
+1t
+0u
+1v
+0w
+0x
+1y
+0z
+1{
+0|
+0}
+1!"
+0""
+1#"
+0$"
+0%"
+1&"
+0'"
+1("
+0)"
+1*"
+1+"
+1,"
+0-"
+1."
+b000000000000000 /"
+b000000010100011 0"
+01"
+12"
+03"
+b0000000000000000 4"
+b0000000011111111 5"
+06"
+07"
+08"
+09"
+0:"
+0;"
+0<"
+0="
+0>"
+0?"
+0@"
+0A"
+0B"
+0C"
+0D"
+0E"
+0F"
+0G"
+0H"
+0I"
+0J"
+0K"
+0L"
+0M"
+0N"
+0O"
+0P"
+0Q"
+0R"
+0S"
+0T"
+0U"
+0V"
+0W"
+0X"
+0Y"
+0Z"
+0["
+0\"
+0]"
+0^"
+0_"
+0`"
+0a"
+0b"
+0c"
+0d"
+0e"
+0f"
+0g"
+0h"
+0i"
+0j"
+0k"
+0l"
+0m"
+0n"
+0o"
+0p"
+0q"
+0r"
+0s"
+0t"
+0u"
+0v"
+0w"
+0x"
+0y"
+0z"
+0{"
+0|"
+0}"
+0!#
+0"#
+0##
+0$#
+0%#
+0&#
+0'#
+0(#
+0)#
+0*#
+0+#
+0,#
+0-#
+0.#
+0/#
+10#
+01#
+12#
+03#
+04#
+15#
+06#
+07#
+18#
+09#
+1:#
+0;#
+0<#
+0=#
+1>#
+0?#
+0@#
+0A#
+1B#
+0C#
+1D#
+0E#
+1F#
+0G#
+1H#
+0I#
+1J#
+0K#
+0L#
+0M#
+1N#
+0O#
+1P#
+0Q#
+1R#
+0S#
+0T#
+0U#
+1V#
+0W#
+0X#
+0Y#
+1Z#
+0[#
+1\#
+0]#
+1^#
+0_#
+0`#
+0a#
+1b#
+0c#
+0d#
+0e#
+1f#
+0g#
+1h#
+0i#
+1j#
+0k#
+0l#
+0m#
+1n#
+0o#
+0p#
+0q#
+1r#
+0s#
+1t#
+0u#
+1v#
+0w#
+1x#
+0y#
+1z#
+0{#
+0|#
+0}#
+1!$
+0"$
+1#$
+0$$
+1%$
+0&$
+1'$
+0($
+1)$
+0*$
+0+$
+0,$
+1-$
+0.$
+1/$
+00$
+11$
+02$
+13$
+04$
+05$
+16$
+07$
+b0000 8$
+b0000 9$
+b0001 :$
+0;$
+0<$
+0=$
+1>$
+0?$
+0@$
+0A$
+0B$
+1C$
+0D$
+0E$
+0F$
+0G$
+1H$
+0I$
+1J$
+0K$
+0L$
+1M$
+0N$
+#10000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#20000000
+1!
+1'
+1;
+b000000000000000 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+0,"
+1-"
+0."
+11$
+#30000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#40000000
+1!
+1'
+1;
+b000000000000001 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+1,"
+0-"
+1."
+11$
+#50000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#60000000
+1!
+1'
+1;
+b000000000000000 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+0,"
+1-"
+0."
+11$
+#70000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#80000000
+1!
+1'
+1;
+b000000000000001 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+1,"
+0-"
+1."
+11$
+#90000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#100000000
+1!
+1'
+1;
+b000000000000000 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+0,"
+1-"
+0."
+11$
+#110000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#120000000
+1!
+1'
+1;
+b000000000000001 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+1,"
+0-"
+1."
+11$
+#130000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#140000000
+1!
+1'
+1;
+b000000000000000 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+0,"
+1-"
+0."
+11$
+#150000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#160000000
+1!
+1'
+1;
+b000000000000001 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+1,"
+0-"
+1."
+11$
+#170000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#180000000
+1!
+1'
+1;
+b000000000000000 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+0,"
+1-"
+0."
+11$
+#190000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#200000000
+1!
+1'
+1;
+b000000000000001 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+1,"
+0-"
+1."
+11$
+#210000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#220000000
+1!
+1'
+1;
+b000000000000000 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+0,"
+1-"
+0."
+11$
+#230000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#240000000
+1!
+1'
+1;
+b000000000000001 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+1,"
+0-"
+1."
+11$
+#250000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#260000000
+1!
+1'
+1;
+b000000000000000 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+0,"
+1-"
+0."
+11$
+#270000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#280000000
+1!
+1'
+1;
+b000000000000001 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+1,"
+0-"
+1."
+11$
+#290000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#300000000
+1!
+1'
+1;
+b000000000000000 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+0,"
+1-"
+0."
+11$
+#310000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#320000000
+1!
+1'
+1;
+b000000000000001 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+1,"
+0-"
+1."
+11$
+#330000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#340000000
+1!
+1'
+1;
+b000000000000000 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+0,"
+1-"
+0."
+11$
+#350000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#360000000
+1!
+1'
+1;
+b000000000000001 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+1,"
+0-"
+1."
+11$
+#370000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#380000000
+1!
+1'
+1;
+b000000000000000 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+0,"
+1-"
+0."
+11$
+#390000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#400000000
+1!
+1'
+1;
+b000000000000001 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+1,"
+0-"
+1."
+11$
+#410000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#420000000
+1!
+1'
+1;
+b000000000000000 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+0,"
+1-"
+0."
+11$
+#430000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#440000000
+1!
+1'
+1;
+b000000000000001 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+1,"
+0-"
+1."
+11$
+#450000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#460000000
+1!
+1'
+1;
+b000000000000000 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+0,"
+1-"
+0."
+11$
+#470000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#480000000
+1!
+1'
+1;
+b000000000000001 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+1,"
+0-"
+1."
+11$
+#490000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#500000000
+1!
+1'
+1;
+b000000000000000 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+0,"
+1-"
+0."
+11$
+#510000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#520000000
+1!
+1'
+1;
+b000000000000001 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+1,"
+0-"
+1."
+11$
+#530000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#540000000
+1!
+1'
+1;
+b000000000000000 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+0,"
+1-"
+0."
+11$
+#550000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#560000000
+1!
+1'
+1;
+b000000000000001 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+1,"
+0-"
+1."
+11$
+#570000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#580000000
+1!
+1'
+1;
+b000000000000000 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+0,"
+1-"
+0."
+11$
+#590000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#600000000
+1!
+1'
+1;
+b000000000000001 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+1,"
+0-"
+1."
+11$
+#610000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#620000000
+1!
+1'
+1;
+b000000000000000 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+0,"
+1-"
+0."
+11$
+#630000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#640000000
+1!
+1'
+1;
+b000000000000001 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+1,"
+0-"
+1."
+11$
+#650000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#660000000
+1!
+1'
+1;
+b000000000000000 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+0,"
+1-"
+0."
+11$
+#670000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#680000000
+1!
+1'
+1;
+b000000000000001 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+1,"
+0-"
+1."
+11$
+#690000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#700000000
+1!
+1'
+1;
+b000000000000000 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+0,"
+1-"
+0."
+11$
+#710000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#720000000
+1!
+1'
+1;
+b000000000000001 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+1,"
+0-"
+1."
+11$
+#730000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#740000000
+1!
+1'
+1;
+b000000000000000 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+0,"
+1-"
+0."
+11$
+#750000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#760000000
+1!
+1'
+1;
+b000000000000001 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+1,"
+0-"
+1."
+11$
+#770000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#780000000
+1!
+1'
+1;
+b000000000000000 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+0,"
+1-"
+0."
+11$
+#790000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#800000000
+1!
+1'
+1;
+b000000000000001 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+1,"
+0-"
+1."
+11$
+#810000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#820000000
+1!
+1'
+1;
+b000000000000000 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+0,"
+1-"
+0."
+11$
+#830000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#840000000
+1!
+1'
+1;
+b000000000000001 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+1,"
+0-"
+1."
+11$
+#850000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#860000000
+1!
+1'
+1;
+b000000000000000 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+0,"
+1-"
+0."
+11$
+#870000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#880000000
+1!
+1'
+1;
+b000000000000001 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+1,"
+0-"
+1."
+11$
+#890000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#900000000
+1!
+1'
+1;
+b000000000000000 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+0,"
+1-"
+0."
+11$
+#910000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#920000000
+1!
+1'
+1;
+b000000000000001 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+1,"
+0-"
+1."
+11$
+#930000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#940000000
+1!
+1'
+1;
+b000000000000000 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+0,"
+1-"
+0."
+11$
+#950000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#960000000
+1!
+1'
+1;
+b000000000000001 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+1,"
+0-"
+1."
+11$
+#970000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#980000000
+1!
+1'
+1;
+b000000000000000 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+0,"
+1-"
+0."
+11$
+#990000000
+0!
+0'
+0;
+0B
+0G
+0L
+0Q
+0V
+0[
+0`
+0e
+0j
+0o
+0t
+0y
+0!"
+0&"
+0+"
+01$
+#1000000000
+1!
+1'
+1;
+b000000000000001 ?
+1B
+1G
+1L
+1Q
+1V
+1[
+1`
+1e
+1j
+1o
+1t
+1y
+1!"
+1&"
+1+"
+1,"
+0-"
+1."
+11$
