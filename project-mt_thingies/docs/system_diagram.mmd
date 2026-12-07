@@ -1,0 +1,12 @@
+flowchart TB
+    IN(["SSCS, SW1, SW2"]) --> TL["Traffic light<br/>Lab 3, 1 Hz"]
+    TL --> LED["LED16, LED17<br/>7-segment display"]
+    TL -->|"MSTL, SSTL"| MSG["Message sender<br/>uart_msg"]
+    MSG -->|"write, data, idle"| MUX["TX mux<br/>sender or echo"]
+    RXD(["RxD"]) --> RX["UART RX<br/>uart_rx"]
+    RX -->|"RDR, RDRF"| MUX
+    MUX -->|"byte"| TX["UART TX<br/>uart_tx"]
+    TX --> TXD(["TxD"])
+    TX -->|"TDRE"| MSG
+    BAUD["Baud generator<br/>SEL = 000"] -->|"tick1"| TX
+    BAUD -->|"tick8"| RX

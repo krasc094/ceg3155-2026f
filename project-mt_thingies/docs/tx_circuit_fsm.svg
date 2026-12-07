@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" font-family="Arial, Helvetica, sans-serif" font-size="14">
+<defs>
+<style>
+.w { fill: none; stroke: black; stroke-width: 1.4; }
+.b { fill: none; stroke: black; stroke-width: 3; }
+.g { fill: white; stroke: black; stroke-width: 1.4; }
+.bx { fill: #f3f4f8; stroke: black; stroke-width: 1.4; }
+.net { font-size: 16px; fill: #1f4fbf; font-style: italic; }
+.io { font-weight: bold; font-size: 17px; }
+.ttl { font-weight: bold; font-size: 18px; }
+.sub { font-size: 14px; fill: #555; }
+.pin { font-size: 14px; }
+.eq { font-size: 16px; }
+</style>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#000"/></marker>
+</defs>
+<rect width="880" height="440" fill="white"/>
+<text x="10" y="65" class="io" text-anchor="start">TDRE</text>
+<polyline points="90,60 150,60" class="w"/>
+<polygon points="150,45 150,75 176,60" class="g"/>
+<circle cx="180" cy="60" r="4" class="g"/>
+<polyline points="184,60 300,60" class="w"/>
+<text x="192" y="50" class="net" text-anchor="start"><tspan text-decoration="overline">TDRE</tspan></text>
+<path d="M300,30 H320 A30,30 0 0 1 320,90 H300 Z" class="g"/>
+<rect x="590" y="35" width="110" height="110" class="bx"/>
+<text x="645.0" y="27" class="ttl" text-anchor="middle">enARdFF_2 (y₀)</text>
+<text x="598" y="65" class="pin" text-anchor="start">D</text>
+<text x="598" y="95" class="pin" text-anchor="start">en</text>
+<polyline points="590,113 600,120 590,127" class="w"/>
+<text x="604" y="125" class="pin" text-anchor="start">clk</text>
+<text x="692" y="65" class="pin" text-anchor="end">Q</text>
+<text x="692" y="125" class="pin" text-anchor="end">Q&#772;</text>
+<polyline points="550,90 590,90" class="w" marker-end="url(#ar)"/>
+<text x="546" y="95" class="net" text-anchor="end">tick1</text>
+<polyline points="550,120 590,120" class="w" marker-end="url(#ar)"/>
+<text x="546" y="125" class="net" text-anchor="end">GClock</text>
+<polyline points="350,60 590,60" class="w" marker-end="url(#ar)"/>
+<text x="450" y="52" class="net" text-anchor="start">Y₀</text>
+<text x="10" y="235" class="io" text-anchor="start">C (count = 8)</text>
+<polyline points="125,230 150,230" class="w"/>
+<polygon points="150,215 150,245 176,230" class="g"/>
+<circle cx="180" cy="230" r="4" class="g"/>
+<polyline points="184,230 300,230" class="w"/>
+<text x="205" y="222" class="net" text-anchor="start">C&#772;</text>
+<path d="M300,185 H320 A30,30 0 0 1 320,245 H300 Z" class="g"/>
+<polyline points="350,215 380,215 380,215 428,215" class="w"/>
+<path d="M420,200 Q440,230 420,260 Q470,260 495,230 Q470,200 420,200 Z" class="g"/>
+<rect x="590" y="205" width="110" height="110" class="bx"/>
+<text x="645.0" y="197" class="ttl" text-anchor="middle">enARdFF_2 (y₁)</text>
+<text x="598" y="235" class="pin" text-anchor="start">D</text>
+<text x="598" y="265" class="pin" text-anchor="start">en</text>
+<polyline points="590,283 600,290 590,297" class="w"/>
+<text x="604" y="295" class="pin" text-anchor="start">clk</text>
+<text x="692" y="235" class="pin" text-anchor="end">Q</text>
+<text x="692" y="295" class="pin" text-anchor="end">Q&#772;</text>
+<polyline points="550,260 590,260" class="w" marker-end="url(#ar)"/>
+<text x="546" y="265" class="net" text-anchor="end">tick1</text>
+<polyline points="550,290 590,290" class="w" marker-end="url(#ar)"/>
+<text x="546" y="295" class="net" text-anchor="end">GClock</text>
+<polyline points="495,230 590,230" class="w" marker-end="url(#ar)"/>
+<text x="535" y="222" class="net" text-anchor="start">Y₁</text>
+<polyline points="700,60 860,60" class="w" marker-end="url(#ar)"/>
+<text x="860" y="50" class="io" text-anchor="end">y₀</text>
+<polyline points="700,230 860,230" class="w" marker-end="url(#ar)"/>
+<text x="860" y="220" class="io" text-anchor="end">y₁</text>
+<polyline points="700,120 715,120 715,150 270,150 270,78 300,78" class="w"/>
+<text x="282" y="143" class="net" text-anchor="start">y&#772;₀</text>
+<circle cx="735" cy="230" r="4" fill="black"/>
+<polyline points="735,230 735,175 280,175 280,200 300,200" class="w"/>
+<text x="330" y="169" class="net" text-anchor="start">y₁</text>
+<circle cx="780" cy="60" r="4" fill="black"/>
+<polyline points="780,60 780,335 400,335 400,245 428,245" class="w"/>
+<text x="410" y="328" class="net" text-anchor="start">y₀</text>
+<polyline points="700,290 725,290 725,355 250,355 250,42 300,42" class="w"/>
+<text x="232" y="120" class="net" text-anchor="end">y&#772;₁</text>
+<text x="440" y="395" class="eq" text-anchor="middle">Y₁ = y₀ + y₁·C&#772;&#160;&#160;&#160;&#160;&#160;Y₀ = y&#772;₁·y&#772;₀·<tspan text-decoration="overline">TDRE</tspan></text>
+<text x="440" y="422" class="eq" text-anchor="middle">loadTSR = setTDRE = y₀·tick1&#160;&#160;&#160;shift = cntEn = y₁·tick1&#160;&#160;&#160;cntClr = y&#772;₁&#160;&#160;&#160;send = y₁</text>
+</svg>

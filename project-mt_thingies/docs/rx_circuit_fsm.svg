@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 425" width="880" height="425" font-family="Arial, Helvetica, sans-serif" font-size="14">
+<defs>
+<style>
+.w { fill: none; stroke: black; stroke-width: 1.4; }
+.b { fill: none; stroke: black; stroke-width: 3; }
+.g { fill: white; stroke: black; stroke-width: 1.4; }
+.bx { fill: #f3f4f8; stroke: black; stroke-width: 1.4; }
+.net { font-size: 16px; fill: #1f4fbf; font-style: italic; }
+.io { font-weight: bold; font-size: 17px; }
+.ttl { font-weight: bold; font-size: 18px; }
+.sub { font-size: 14px; fill: #555; }
+.pin { font-size: 14px; }
+.eq { font-size: 16px; }
+</style>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#000"/></marker>
+</defs>
+<rect width="880" height="425" fill="white"/>
+<text x="10" y="60" class="io" text-anchor="start">Z (ct2 = 0)</text>
+<polyline points="135,55 200,55" class="w"/>
+<text x="10" y="90" class="io" text-anchor="start">R (RxD)</text>
+<polyline points="135,85 200,85" class="w"/>
+<text x="10" y="155" class="io" text-anchor="start">stop (ct2 = 9)</text>
+<text x="10" y="205" class="io" text-anchor="start">S (ct1 = 7)</text>
+<path d="M200,40 H220 A30,30 0 0 1 220,100 H200 Z" class="g"/>
+<polyline points="250,70 270,70 270,100 298,100" class="w"/>
+<polyline points="135,150 280,150 280,130 298,130" class="w"/>
+<path d="M290,85 Q310,115 290,145 Q340,145 365,115 Q340,85 290,85 Z" class="g"/>
+<polyline points="365,115 390,115 390,145 410,145" class="w"/>
+<polyline points="135,200 395,200 395,175 410,175" class="w"/>
+<path d="M410,130 H430 A30,30 0 0 1 430,190 H410 Z" class="g"/>
+<circle cx="464" cy="160" r="4" class="g"/>
+<text x="476" y="150" class="net" text-anchor="start">E&#772;</text>
+<circle cx="160" cy="85" r="4" fill="black"/>
+<polyline points="160,85 160,300 175,300" class="w"/>
+<polygon points="175,285 175,315 201,300" class="g"/>
+<circle cx="205" cy="300" r="4" class="g"/>
+<polyline points="209,300 308,300" class="w"/>
+<text x="230" y="292" class="net" text-anchor="start">R&#772;</text>
+<path d="M300,285 Q320,315 300,345 Q350,345 375,315 Q350,285 300,285 Z" class="g"/>
+<polyline points="468,160 495,160 495,215 520,215" class="w"/>
+<polyline points="375,315 500,315 500,245 520,245" class="w"/>
+<path d="M520,200 H540 A30,30 0 0 1 540,260 H520 Z" class="g"/>
+<rect x="660" y="205" width="110" height="110" class="bx"/>
+<text x="715.0" y="197" class="ttl" text-anchor="middle">enARdFF_2</text>
+<text x="668" y="235" class="pin" text-anchor="start">D</text>
+<text x="668" y="265" class="pin" text-anchor="start">en</text>
+<polyline points="660,283 670,290 660,297" class="w"/>
+<text x="674" y="295" class="pin" text-anchor="start">clk</text>
+<text x="762" y="235" class="pin" text-anchor="end">Q</text>
+<text x="762" y="295" class="pin" text-anchor="end">Q&#772;</text>
+<polyline points="620,260 660,260" class="w" marker-end="url(#ar)"/>
+<text x="616" y="265" class="net" text-anchor="end">tick</text>
+<polyline points="620,290 660,290" class="w" marker-end="url(#ar)"/>
+<text x="616" y="295" class="net" text-anchor="end">GClock</text>
+<polyline points="570,230 660,230" class="w" marker-end="url(#ar)"/>
+<text x="600" y="222" class="net" text-anchor="start">Y₀</text>
+<polyline points="770,230 850,230" class="w" marker-end="url(#ar)"/>
+<text x="852" y="222" class="io" text-anchor="end">y₀</text>
+<text x="870" y="252" class="sub" text-anchor="end">(o_state)</text>
+<circle cx="790" cy="230" r="4" fill="black"/>
+<polyline points="790,230 790,370 260,370 260,330 308,330" class="w"/>
+<text x="800" y="300" class="net" text-anchor="start">y₀</text>
+<polyline points="715.0,315 715,340" class="w"/>
+<text x="715" y="357" class="net" text-anchor="middle">resetBar</text>
+<text x="440" y="405" class="eq" text-anchor="middle">Y₀ = E&#772;·(R&#772; + y₀)&#160;&#160;&#160;&#160;&#160;E&#772; = NOT( S·(stop + Z·R) )</text>
+</svg>

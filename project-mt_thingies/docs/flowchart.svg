@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="330" viewBox="0 0 680 330" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#000"/></marker></defs>
+<rect width="680" height="330" fill="#fff"/>
+<g fill="#fff" stroke="#000" stroke-width="1.2">
+<rect x="190" y="12" width="120" height="34" rx="17"/>
+<polygon points="250,90 340,130 250,170 160,130"/>
+<polygon points="500,90 590,130 500,170 410,130"/>
+<rect x="140" y="210" width="220" height="40" rx="4"/>
+<rect x="400" y="210" width="200" height="40" rx="4"/>
+</g>
+<g fill="none" stroke="#000" stroke-width="1.2">
+<line x1="250" y1="46" x2="250" y2="88" marker-end="url(#a)"/>
+<line x1="250" y1="170" x2="250" y2="208" marker-end="url(#a)"/>
+<line x1="340" y1="130" x2="408" y2="130" marker-end="url(#a)"/>
+<line x1="500" y1="170" x2="500" y2="208" marker-end="url(#a)"/>
+<path d="M590 130 L640 130 L640 68 L250 68"/>
+<path d="M250 250 L250 290 L40 290 L40 130 L158 130" marker-end="url(#a)"/>
+<path d="M500 250 L500 290 L250 290"/>
+</g>
+<g font-size="14" text-anchor="middle" fill="#000">
+<text x="250" y="34">Reset</text>
+<text x="250" y="126">Light state</text>
+<text x="250" y="142">changed?</text>
+<text x="500" y="126">Byte received</text>
+<text x="500" y="142">on RxD?</text>
+<text x="250" y="235">Send its 6-byte message</text>
+<text x="500" y="235">Echo it on TxD</text>
+</g>
+<g font-size="12" fill="#000">
+<text x="258" y="192">yes</text>
+<text x="508" y="192">yes</text>
+<text x="362" y="122">no</text>
+<text x="604" y="122">no</text>
+</g>
+</svg>

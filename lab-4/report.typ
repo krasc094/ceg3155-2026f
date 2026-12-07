@@ -148,7 +148,6 @@ This way, only two states are needed, and the remaining steps of the method are 
 
 The goal of the FSM design is simple. As long as there is no start bit (1 $->$ 0 transition), the FSM stays in an idle state called Waiting. Otherwise, it goes into Reading. A counter is then used until the stop bit, after which the FSM switches back to the Waiting state.
 
-
 == State Diagram
 
 #fig("images/state_diagram.svg", [State diagram], width: 75%)
@@ -284,7 +283,7 @@ The `GClock` period in the simulations is 10 ns and the testbench `KbClock` has 
 
 == Keyboard Controller Simulation
 
-#fig("images/sim_toplevel.png", [`tb_lab4_topLevel`, three frames (`16`, `1C`, `45`). In each frame `int_displayin` fills one bit per edge while `int_count` goes 0 to 9, `int_tobcd` loads the scan code when `int_countdone` is 1, and `bcd1`/`bcd2` show 0 6, 1 2 and 0 5.])
+#fig("images/sim_toplevel.png", [`tb_lab4_topLevel`, three frames. `code_tb` shows the scan code being sent (`16`, `1C`, `45`). In each frame `int_displayin` fills one bit per edge while `int_count` goes 0 to 9, and `int_tobcd` loads the same scan code when `int_countdone` is 1.])
 
 Testbench output:
 
@@ -331,7 +330,7 @@ The testbenches below were used for verification. The waveforms were compared wi
   caption: [Expected and simulated outputs],
 )
 
-The lab demo was compeleted during the lab session and it produced the right outputs.
+The live demonstration was not successful: the bitstream was generated and uploaded to the board, but nothing was shown on the LEDs. The simulation results show that the design is functionally correct, so the issue comes from the hardware implementation.
 
 = Discussion
 

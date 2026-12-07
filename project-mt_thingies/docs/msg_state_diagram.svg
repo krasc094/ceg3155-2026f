@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="320" viewBox="0 0 680 320" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#000"/></marker></defs>
+<rect width="680" height="320" fill="#fff"/>
+<g fill="none" stroke="#000" stroke-width="1.2">
+<circle cx="130" cy="150" r="44"/><circle cx="340" cy="150" r="44"/><circle cx="550" cy="150" r="44"/>
+<path d="M115 109 C95 55, 165 55, 145 109" marker-end="url(#a)"/>
+<path d="M325 109 C305 55, 375 55, 355 109" marker-end="url(#a)"/>
+<line x1="174" y1="150" x2="294" y2="150" marker-end="url(#a)"/>
+<line x1="383" y1="138" x2="505" y2="138" marker-end="url(#a)"/>
+<line x1="507" y1="162" x2="386" y2="162" marker-end="url(#a)"/>
+<path d="M550 194 L550 240 L130 240 L130 196" marker-end="url(#a)"/>
+</g>
+<g font-size="15" text-anchor="middle" fill="#000">
+<text x="130" y="146" font-weight="bold">Idle</text><text x="130" y="166">00</text>
+<text x="340" y="146" font-weight="bold">Wait</text><text x="340" y="166">01</text>
+<text x="550" y="146" font-weight="bold">Write</text><text x="550" y="166">10</text>
+</g>
+<g font-size="13" text-anchor="middle" fill="#000">
+<text x="130" y="48">change = 0</text>
+<text x="340" y="48">TDRE = 0</text>
+<text x="235" y="140">change = 1</text>
+<text x="444" y="128">TDRE = 1</text>
+<text x="444" y="180">last = 0</text>
+<text x="340" y="260">last = 1</text>
+<text x="340" y="300">last: idx = 5,  write = 1 in Write,  transitions on GClock</text>
+</g>
+</svg>
