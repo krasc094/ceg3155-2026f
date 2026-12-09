@@ -2,18 +2,16 @@ library ieee;
 use ieee.std_logic_1164.all;
 
 entity project_uart is
-
 port (
   i_clock, i_resetBar : std_logic;
   io_Data : inout std_logic_vector (7 downto 0);
+  i_select : in std_logic;
   i_address : in std_logic_vector(1 downto 0);
   i_writeMode : in std_logic;
 
   i_RxD : in std_logic;
-
-  o_TxD : out std_logic
+  o_TxD, o_IRQ : out std_logic
 );
-
 end entity;
 
 architecture structural of project_uart is
@@ -89,6 +87,7 @@ architecture structural of project_uart is
 
   signal int_resetBar : std_logic := '1';
   signal int_baud, int_baud8 : std_logic := '0';
+
 begin 
   baud: baudRate100Mhz
     port map(

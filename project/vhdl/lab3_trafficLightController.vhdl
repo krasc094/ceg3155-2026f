@@ -1,7 +1,7 @@
 library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 
-entity trafficLightController is
+entity lab3_trafficLightController is
     port (
         GClock : in  std_logic;
         GReset : in  std_logic;
@@ -13,11 +13,13 @@ entity trafficLightController is
         SSTL   : out std_logic_vector(2 downto 0);
 
         BCD1   : out std_logic_vector(3 downto 0);
-        BCD2   : out std_logic_vector(3 downto 0)
-    );
-end entity trafficLightController;
+        BCD2   : out std_logic_vector(3 downto 0);
 
-architecture structural of trafficLightController is
+        o_state : out std_logic_vector(3 downto 0)
+    );
+end entity lab3_trafficLightController;
+
+architecture structural of lab3_trafficLightController is
 
     -- Yellow light set time (5 seconds and 3 seconds)
     constant MT  : std_logic_vector(3 downto 0) := "0101";
@@ -82,6 +84,7 @@ architecture structural of trafficLightController is
 
     -- Internal active counter value
     signal activeCount : std_logic_vector(3 downto 0);
+    signal int_state : std_logic_vector(3 downto 0);
 
 begin
 
@@ -130,6 +133,8 @@ begin
     Y2_in <= (y1 and g) or (y2 and (not g));
     Y3_in <= (y2 and g) or (y3 and (not g));
 
+    int_state <= ( 3 => y3, 2 => y2, 1 => y1, 0 => y0 );
+    o_state <= int_state;
 
     MSTL(2) <= y0;             -- Green
     MSTL(1) <= y1;             -- Yellow

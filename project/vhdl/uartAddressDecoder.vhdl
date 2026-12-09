@@ -15,7 +15,7 @@ entity uartAddressDecoder is
   i_scsrIn : in std_logic_vector(7 downto 0);
   i_sccrIn : in std_logic_vector(7 downto 0);
   o_sccrOut : out std_logic_vector(7 downto 0);
-  o_sccrLoad : std_logic
+  o_sccrLoad : out std_logic
 );
 end entity;
 

@@ -5,8 +5,8 @@ entity uart_Tx is
   port (
     i_clock, i_resetBar : in std_logic;
     i_tick1 : in std_logic;
-    i_write : in std_logic;
-    i_data : in std_logic_vector(7 downto 0);
+    i_writeTdr : in std_logic;
+    i_tdrIn : in std_logic_vector(7 downto 0);
     o_txd : out std_logic;
     o_tdre : out std_logic
   );
@@ -46,57 +46,56 @@ architecture structural of uart_Tx is
   end component;
 
   signal tdr : std_logic_vector(7 downto 0);
-  signal tsr, tsr_d : std_logic_vector(9 downto 0);
-  signal count : std_logic_vector(3 downto 0);
-  signal tdrFull, tdre : std_logic;
+  signal int_tsrOut, int_tsrIn : std_logic_vector(9 downto 0);
+  signal int_count : std_logic_vector(3 downto 0);
+  signal tdrFull, int_tdre : std_logic;
   signal fullEnable : std_logic;
   signal tsrEnable : std_logic;
   signal int_countIsDivisbleBy8 : std_logic;
-  signal loadTSR, shift, setTDRE, cntEn, cntClr, send : std_logic;
+  signal int_loadTSR, int_shiftTSR, int_tdreOut, int_countEnable, int_countClear, int_send : std_logic;
 begin
   tdr_bits : for i in 7 downto 0 generate
     tdr_ff : enARdFF_2
       port map (
         i_resetBar => i_resetBar,
-        i_d => i_data(i),
-        i_enable => i_write,
+        i_d => i_tdrIn(i),
+        i_enable => i_writeTdr,
         i_clock => i_clock,
         o_q => tdr(i),
         o_qBar => open
       );
   end generate;
 
-  fullEnable <= i_write or setTDRE;
+  fullEnable <= i_writeTdr or int_tdreOut;
 
   full_ff : enARdFF_2
     port map (
       i_resetBar => i_resetBar,
-      i_d => i_write,
+      i_d => i_writeTdr,
       i_enable => fullEnable,
       i_clock => i_clock,
       o_q => tdrFull,
-      o_qBar => tdre
+      o_qBar => int_tdre
     );
 
-  tsr_d(0) <= (not loadTSR) and tsr(1);
+  int_tsrIn(0) <= (not int_loadTSR) and int_tsrOut(1);
 
   tsr_mid : for i in 1 to 8 generate
-    tsr_d(i) <= (loadTSR and tdr(i-1)) or ((not loadTSR) and tsr(i+1));
+    int_tsrIn(i) <= (int_loadTSR and tdr(i-1)) or ((not int_loadTSR) and int_tsrOut(i+1));
   end generate;
 
-  tsr_d(9) <= '1';
+  int_tsrIn(9) <= '1';
 
-  tsrEnable <= loadTSR or shift;
+  tsrEnable <= int_loadTSR or int_shiftTSR;
 
   tsr_bits : for i in 9 downto 0 generate
     tsr_ff : enARdFF_2
       port map (
         i_resetBar => i_resetBar,
-        i_d => tsr_d(i),
+        i_d => int_tsrIn(i),
         i_enable => tsrEnable,
         i_clock => i_clock,
-        o_q => tsr(i),
-        o_qBar => open
+        o_q => int_tsrOut(i)
       );
   end generate;
 
@@ -105,28 +104,28 @@ begin
     port map (
       i_clock => i_clock,
       i_resetBar => i_resetBar,
-      i_enable => cntEn,
-      i_clear => cntClr,
-      o_count => count
+      i_enable => int_countEnable,
+      i_clear => int_countClear,
+      o_count => int_count
     );
 
-  int_countIsDivisbleBy8 <= count(3);
+  int_countIsDivisbleBy8 <= int_count(3);
 
   fsm : uart_tx_fsm
     port map (
       i_clock => i_clock,
       i_resetBar => i_resetBar,
       i_tick1 => i_tick1,
-      i_tdre => tdre,
+      i_tdre => int_tdre,
       i_c => int_countIsDivisbleBy8,
-      o_loadTSR => loadTSR,
-      o_shift => shift,
-      o_setTDRE => setTDRE,
-      o_cntEn => cntEn,
-      o_cntClr => cntClr,
-      o_send => send
+      o_loadTSR => int_loadTSR,
+      o_shift => int_shiftTSR,
+      o_setTDRE => int_tdreOut,
+      o_cntEn => int_countEnable,
+      o_cntClr => int_countClear,
+      o_send => int_send
     );
 
-  o_txd <= (not send) or tsr(0);
-  o_tdre <= tdre;
+  o_txd <= (not int_send) or int_tsrOut(0);
+  o_tdre <= int_tdre;
 end architecture;

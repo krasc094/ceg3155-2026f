@@ -4,6 +4,9 @@ entity project_topLevel is
   port(
     GClock : in std_logic;
     GReset : in std_logic;
+    KbClock : in std_logic;
+    KbInfo : in std_logic;
+   
     SSCS : in std_logic;
     SW1 : in std_logic_vector(3 downto 0);
     SW2 : in std_logic_vector(3 downto 0);
@@ -12,13 +15,13 @@ entity project_topLevel is
     TxD : out std_logic;
     MSTL: out std_logic_vector(2 downto 0);
     SSTL: out std_logic_vector(2 downto 0);
-
     BCD1: out std_logic_vector(3 downto 0);
     BCD2: out std_logic_vector(3 downto 0)
   );
 end project_topLevel;
 
 architecture structural of project_topLevel is
+
   component shiftRegisterSerial is
     generic ( bit_width : integer := 4);
     port (
@@ -26,18 +29,47 @@ architecture structural of project_topLevel is
       i_shift : in std_logic;
       i_d : in std_logic;
       o_d : out std_logic_vector(bit_width-1 downto 0)
+    );
+  end component;
+
+  component lab3_trafficLightController is
+    port (
+      GClock : in  std_logic;
+      GReset : in  std_logic;
+      SSCS   : in  std_logic;
+      MSC    : in  std_logic_vector(3 downto 0);
+      SSC    : in  std_logic_vector(3 downto 0);
+      MSTL   : out std_logic_vector(2 downto 0);
+      SSTL   : out std_logic_vector(2 downto 0);
+      BCD1   : out std_logic_vector(3 downto 0);
+      BCD2   : out std_logic_vector(3 downto 0);
+      o_state : out std_logic_vector(3 downto 0)
+    );
+  end component;
+
+component lab4_keyboard is
+  port (
+    GClock : in std_logic; 
+    GReset: in std_logic; 
+    KbClock: in std_logic; 
+    KbInfo: in std_logic; 
+
+    BCD1 : out std_logic_vector(3 downto 0);
+    BCD2 : out std_logic_vector(3 downto 0)
   );
 end component;
 
-  component register_nBit is
-    generic ( bit_width : integer := 32 );
-    port (
-      i_clock, i_resetLow : in std_logic;
-      i_load : in std_logic;
+  component project_uart is
+  port (
+    i_clock, i_resetBar : std_logic;
+    io_Data : inout std_logic_vector (7 downto 0);
+    i_select : in std_logic;
+    i_address : in std_logic_vector(1 downto 0);
+    i_writeMode : in std_logic;
 
-      i_d : in std_logic_vector(bit_width-1 downto 0);
-      o_d : out std_logic_vector(bit_width-1 downto 0)
-    );
+    i_RxD : in std_logic;
+    o_TxD, o_IRQ : out std_logic
+  );
   end component;
 
   component clockDiv_100mhz is
@@ -50,110 +82,57 @@ end component;
     );
   end component;
 
-  component baudRate100Mhz is
-    port(
-      i_clk_100Mhz : in std_logic;
-      i_sel : in std_logic_vector(2 downto 0);
-      
-      o_BClk : out std_logic;
-      o_BClkx8 : out std_logic
-    );
-  end component;
+  signal int_clock : std_logic := '0';
+  signal int_trafficLightState : std_logic_vector(3 downto 0) := (others => '0');
+  signal int_scancode : std_logic_vector(7 downto 0) := (others => '0');
 
-  component project_uartRx is
-    port (
-      i_baud8, i_resetBar : in std_logic;
-      i_RxD : in std_logic;
-      i_scsrData : in std_logic_vector(7 downto 0);
+  signal int_uartBus : std_logic_vector(7 downto 0) := (others => '0');
+  signal int_uartSelect, int_uartRW : std_logic;
+  signal int_uartAddress : std_logic_vector (1 downto 0) := (others => '0');
+  signal int_uartIRQ : std_logic;
 
-      o_rdrData : out std_logic_vector(7 downto 0);
-      o_rdrfSet, o_oeSet, o_feSet : out std_logic
-    );
-  end component;
-  
-  component project_uartTx is
-    port(
-      i_baud, i_resetBar : in std_logic;
-      i_tdreRead : std_logic;
-      i_tdrDataIn : in std_logic_vector(7 downto 0);
-      i_tdrLoad : in std_logic;
-      o_TxD : out std_logic;
-      o_tdreSet : out std_logic
-    );
-end component;
-
-  signal int_clock: std_logic := '0';
-  signal int_resetBar : std_logic := '1';
-  signal int_baud, int_baud8 : std_logic := '0';
-
-  signal int_loadSccr : std_logic := '0';
-  signal int_sccrIn, int_sccrOut : std_logic_vector(7 downto 0) := (others => '0');
-
-  signal int_loadTdr : std_logic := '0';
-  signal int_tdrIn, int_rdrOut : std_logic_vector(7 downto 0) := (others => '0');
-
- 
-  signal int_loadScsr : std_logic := '0';
-  signal int_scsrIn, int_scsrOut : std_logic_vector(7 downto 0);
-  -- todo: write aliases   
 begin
--- RSR: shtRegisterSerial
-  
   clkDiv : clockDiv_100mhz
     port map (
     i_clk_100mhz => GClock,
     o_clk_25Mhz => int_clock
   );
 
-  baud: baudRate100Mhz
-   port map(
-      i_clk_100Mhz => GClock,
-      i_sel => int_sccrOut(2 downto 0),
-      o_BClk => int_baud,
-      o_BClkx8 => int_baud8
-  );
-
-  rx: project_uartRx
+  lab3: lab3_trafficLightController
     port map(
-      i_baud8 => int_baud8,
+      GClock => int_clock,
+      GReset => GReset,
+      SSCS => SSCS,
+      MSC => SW1,
+      SSC => SW2,
+      MSTL => MSTL,
+      SSTL => SSTL,
+      BCD1 => BCD1,
+      BCD2 => BCD2,
+      o_state => int_trafficLightState
+  );
+
+  lab4: lab4_keyboard
+    port map(
+      GClock => int_clock,
+      GReset => GReset,
+      KbClock => KbClock,
+      KbInfo => KbInfo,
+      BCD1 => int_scancode(3 downto 0),
+      BCD2 => int_scancode(7 downto 4)
+  );
+
+  uart: project_uart
+    port map(
+      i_clock => int_clock,
       i_resetBar => GReset,
+      io_Data => int_uartBus,
+      i_select => int_uartSelect,
+      i_address => int_uartBus,
+      i_writeMode => int_uartRW,
       i_RxD => RxD,
-      i_scsrData => int_scsrOut,
-      o_rdrData => int_rdrOut,
-      o_rdrfSet => int_sccrIn(6),
-      o_oeSet => int_sccrIn(1),
-      o_feSet => int_sccrIn(0)
-  );  
-
-  tx: project_uartTx
-   port map(
-      i_baud => int_baud,
-      i_resetBar => GReset,
-      i_tdreRead => int_scsrOut(7),
-      i_tdrDataIn => int_tdrIn,
-      i_tdrLoad => int_loadTdr,
       o_TxD => TxD,
-      o_tdreSet => int_sccrIn(7)
-  );
-
-  sccr: register_nBit
-  generic map ( bit_width => 8 )
-  port map (
-    i_d => int_sccrIn,
-    i_load  => int_loadSccr,
-    i_resetLow => GReset,
-    i_clock => int_baud8,
-    o_d => int_sccrOut
-  );
-
-  scsr: register_nBit
-  generic map ( bit_width => 8 )
-  port map (
-    i_d => int_scsrIn,
-    i_load  => int_loadScsr,
-    i_resetLow => GReset,
-    i_clock => int_baud8,
-    o_d => int_scsrOut
+      o_IRQ => int_uartIRQ
   );
 
 

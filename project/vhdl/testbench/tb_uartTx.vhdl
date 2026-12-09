@@ -101,7 +101,6 @@ begin
 
     wait for clock_period;
 
-
     wait for clock_period;
     sim_end <= true;
     wait;

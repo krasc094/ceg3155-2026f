@@ -13,5 +13,4 @@ architecture rtl of enable_nBit is begin
   en: for i in i_d'range generate
     o_d(i) <= i_d(i) and i_enable;
   end generate;
-
 end architecture;
