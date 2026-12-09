@@ -61,15 +61,27 @@ end component;
 
   component project_uart is
   port (
-    i_clock, i_resetBar : std_logic;
+    i_clock, i_resetBar : in std_logic;
     io_Data : inout std_logic_vector (7 downto 0);
     i_select : in std_logic;
     i_address : in std_logic_vector(1 downto 0);
-    i_writeMode : in std_logic;
+    i_readWrite : in std_logic;
 
     i_RxD : in std_logic;
     o_TxD, o_IRQ : out std_logic
   );
+  end component;
+
+  component project_uart_control is
+    port (
+      i_clock, i_resetLow : in std_logic;
+      i_trafficLightState : in std_logic_vector(3 downto 0);
+      i_IRQ : in std_logic;
+      io_data : inout std_logic_vector(7 downto 0);
+      o_address : out std_logic_vector(1 downto 0);
+      o_readWrite : out std_logic;
+      o_select : out std_logic
+    );
   end component;
 
   component clockDiv_100mhz is
@@ -86,7 +98,7 @@ end component;
   signal int_trafficLightState : std_logic_vector(3 downto 0) := (others => '0');
   signal int_scancode : std_logic_vector(7 downto 0) := (others => '0');
 
-  signal int_uartBus : std_logic_vector(7 downto 0) := (others => '0');
+  signal int_uartBusData : std_logic_vector(7 downto 0) := (others => '0');
   signal int_uartSelect, int_uartRW : std_logic;
   signal int_uartAddress : std_logic_vector (1 downto 0) := (others => '0');
   signal int_uartIRQ : std_logic;
@@ -126,14 +138,24 @@ begin
     port map(
       i_clock => int_clock,
       i_resetBar => GReset,
-      io_Data => int_uartBus,
+      io_Data => int_uartBusData,
       i_select => int_uartSelect,
-      i_address => int_uartBus,
-      i_writeMode => int_uartRW,
+      i_address => int_uartAddress,
+      i_readWrite => int_uartRW,
       i_RxD => RxD,
       o_TxD => TxD,
       o_IRQ => int_uartIRQ
   );
 
-
+  uartControl: project_uart_control
+    port map(
+      i_clock => int_clock,
+      i_resetLow => GReset,
+      i_trafficLightState => int_trafficLightState,
+      i_IRQ => int_uartIRQ,
+      io_data => int_uartBusData,
+      o_address => int_uartAddress,
+      o_readWrite => int_uartRW,
+      o_select => int_uartSelect
+  );
 end architecture structural;

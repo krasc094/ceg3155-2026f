@@ -3,11 +3,11 @@ use ieee.std_logic_1164.all;
 
 entity project_uart is
 port (
-  i_clock, i_resetBar : std_logic;
-  io_Data : inout std_logic_vector (7 downto 0);
+  i_clock, i_resetBar : in std_logic;
+  io_data : inout std_logic_vector (7 downto 0);
   i_select : in std_logic;
   i_address : in std_logic_vector(1 downto 0);
-  i_writeMode : in std_logic;
+  i_readWrite : in std_logic;
 
   i_RxD : in std_logic;
   o_TxD, o_IRQ : out std_logic
@@ -50,7 +50,7 @@ architecture structural of project_uart is
   component uartAddressDecoder is
     port (
       data : inout std_logic_vector(7 downto 0);
-      i_address : in std_logic_vector(2 downto 0);
+      i_address : in std_logic_vector(1 downto 0);
       i_readWrite : in std_logic;
 
       i_rdrIn : in std_logic_vector(7 downto 0);
@@ -78,6 +78,7 @@ architecture structural of project_uart is
 
   signal int_sccrLoad : std_logic := '0';
   signal int_sccrIn, int_sccrOut : std_logic_vector(7 downto 0) := (others => '0');
+  signal int_data : std_logic_vector(7 downto 0) := (others => '0');
 
   signal int_tdrLoad : std_logic := '0';
   signal int_tdrIn, int_rdrOut : std_logic_vector(7 downto 0) := (others => '0');
@@ -87,6 +88,8 @@ architecture structural of project_uart is
 
   signal int_resetBar : std_logic := '1';
   signal int_baud, int_baud8 : std_logic := '0';
+
+  signal int_tdreSet, int_rdrfSet, int_oeSet, int_feSet : std_logic;
 
 begin 
   baud: baudRate100Mhz
@@ -104,10 +107,18 @@ begin
       i_RxD => i_RxD,
       i_scsrData => int_scsrOut,
       o_rdrData => int_rdrOut,
-      o_rdrfSet => int_sccrIn(6),
-      o_oeSet => int_sccrIn(1),
-      o_feSet => int_sccrIn(0)
+      o_rdrfSet => int_rdrfSet,
+      o_oeSet => int_oeSet,
+      o_feSet => int_feSet
   );  
+
+  int_scsrIn <= (
+    7 => int_tdreSet,
+    6 => int_rdrfSet,
+    1 => int_oeSet,
+    0 => int_feSet,
+    others => '0'
+  );
 
   tx: project_uartTx
     port map(
@@ -117,7 +128,7 @@ begin
       i_tdrDataIn => int_tdrIn,
       i_tdrLoad => int_tdrLoad,
       o_TxD => o_TxD,
-      o_tdreSet => int_sccrIn(7)
+      o_tdreSet => int_tdreSet
   );
 
   sccr: register_nBit
@@ -140,11 +151,14 @@ begin
     o_d => int_scsrOut
   );
 
+  int_scsrLoad <= '1';
+
+  io_data <= int_data;
   addrDec: uartAddressDecoder
     port map(
-      data => io_Data,
+      data => int_data,
       i_address => i_address,
-      i_readWrite => i_writeMode,
+      i_readWrite => i_readWrite,
       i_rdrIn => int_rdrOut,
       o_tdrLoad => int_tdrLoad,
       o_tdrOut => int_tdrIn,

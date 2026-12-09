@@ -41,6 +41,16 @@ end component;
     );
   end component;
 
+  component comparator_nbit is
+    generic (bit_width : integer := 4);
+    port (
+      i_a, i_b : in  std_logic_vector(bit_width-1 downto 0);
+      o_gt     : out std_logic;
+      o_lt     : out std_logic;   
+      o_gteq   : out std_logic    
+    );
+  end component;
+
   component comparator4 is
     port (
       i_a, i_b : in  std_logic_vector(3 downto 0);
@@ -120,7 +130,8 @@ counter1 : counter4
     o_count => int_count
   );
 
-isCountDone: comparator4
+isCountDone: comparator_nBit
+  generic map (bit_width => 4)
   port map(
     i_a => int_count,
     i_b => "1001",
@@ -154,8 +165,8 @@ isDataBit: comparator4
   );
 
 displayReg: shiftRegister
- generic map( bit_width => 8 )
- port map(
+  generic map( bit_width => 8 )
+  port map(
     i_clock => int_filteredClock,
     i_resetLow => int_resetLow,
     i_load => int_loadDisplay,

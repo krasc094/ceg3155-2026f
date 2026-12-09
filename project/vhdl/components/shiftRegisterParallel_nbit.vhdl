@@ -20,19 +20,19 @@ library ieee;
 use ieee.std_logic_1164.all;
 
 entity shiftRegister is
-  generic ( n : integer := 4 );
+  generic ( bit_width : integer := 4 );
   port ( 
   i_clock, i_resetLow : in std_logic;
   i_load, i_shiftL, i_shiftR : in std_logic;
   i_shiftExtension : in std_logic;
 
-  i_d : in std_logic_vector(n-1 downto 0);
-  o_q : out std_logic_vector(n-1 downto 0)
+  i_d : in std_logic_vector(bit_width-1 downto 0);
+  o_q : out std_logic_vector(bit_width-1 downto 0)
 );
 end shiftRegister;
 
 architecture structural of shiftRegister is  
-  signal int_d, int_q: std_logic_vector(n-1 downto 0) := (others => '0');
+  signal int_d, int_q: std_logic_vector(bit_width-1 downto 0) := (others => '0');
   signal int_sel : std_logic_vector(1 downto 0) := (others => '0');
  
   component enARdFF_2 is
@@ -60,7 +60,7 @@ begin
   int_sel(1) <= i_shiftL or i_load;
   int_sel(0) <= i_shiftR or i_load;
 
-  muxes: for i in n-2 downto 1 generate
+  muxes: for i in bit_width-2 downto 1 generate
   begin
     mux_i : mux4_1bit 
     port map (
@@ -88,15 +88,15 @@ begin
   -- leftmost
   mux_msb: mux4_1bit
   port map (
-    a => int_q(n-1),
+    a => int_q(bit_width-1),
     b => i_shiftExtension,
-    c => int_q(n-2),
-    d => i_d(n-1), 
+    c => int_q(bit_width-2),
+    d => i_d(bit_width-1), 
     sel => int_sel,
-    o => int_d(n-1)
+    o => int_d(bit_width-1)
   );
 
-  bits: for i in n-1 downto 0 generate
+  bits: for i in bit_width-1 downto 0 generate
   begin
     b_i : enARdFF_2
     port map (

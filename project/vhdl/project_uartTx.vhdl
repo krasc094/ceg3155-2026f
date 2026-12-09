@@ -26,14 +26,14 @@ architecture structural of project_uartTx is
   end component;
 
   component shiftRegister is
-    generic ( n : integer := 4 );
+    generic ( bit_width : integer := 4 );
     port ( 
     i_clock, i_resetLow : in std_logic;
     i_load, i_shiftL, i_shiftR : in std_logic;
     i_shiftExtension : in std_logic;
 
-    i_d : in std_logic_vector(n-1 downto 0);
-    o_q : out std_logic_vector(n-1 downto 0)
+    i_d : in std_logic_vector(bit_width-1 downto 0);
+    o_q : out std_logic_vector(bit_width-1 downto 0)
   );
   end component;
 
@@ -94,7 +94,7 @@ int_tsrIn <= (
 );
 
 tsr: shiftRegister
-    generic map ( n => 10 )
+    generic map ( bit_width => 10 )
     port map ( 
       i_clock => i_baud,
       i_resetLow => i_resetBar,

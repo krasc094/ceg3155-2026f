@@ -3,8 +3,9 @@ use ieee.std_logic_1164.all;
 
 entity uartAddressDecoder is
   port (
-  data : inout std_logic_vector(7 downto 0);
-  i_address : in std_logic_vector(2 downto 0);
+  i_data : in std_logic_vector(7 downto 0);
+  o_data : out std_logic_vector(7 downto 0);
+  i_address : in std_logic_vector(1 downto 0);
   i_readWrite : in std_logic;
 
   i_rdrIn : in std_logic_vector(7 downto 0);
@@ -32,7 +33,6 @@ architecture rtl of uartAddressDecoder is
   end component;
 
   component decoder8_1bit is
-    generic (bit_width : integer := 8);
     port (
       sel : in std_logic_vector(2 downto 0);
       o_1, o_2, o_3, o_4, 
@@ -74,13 +74,13 @@ enDec: decoder8_1bit
 muxIn: mux8_nBit
   generic map( bit_width => 8)
   port map(
-    i_1 => data,
+    i_1 => i_data,
     i_2 => i_rdrIn,
-    i_3 => open,
+    i_3 => "00000000",
     i_4 => i_scsrIn,
-    i_5 => data, 
+    i_5 => i_data, 
     i_6 => i_sccrIn,
-    i_7 => data,
+    i_7 => i_data,
     i_8 => i_sccrIn,
     sel => int_sel,
     o => int_from
@@ -93,12 +93,12 @@ decOut: decoder8_nBit
     i_d => int_from,
 
     o_1 => o_tdrOut,
-    o_2 => data,
-    o_3 => data,
-    o_4 => data,
+    o_2 => o_data,
+    o_3 => o_data,
+    o_4 => o_data,
     o_5 => o_sccrOut,
-    o_6 => data,
+    o_6 => o_data,
     o_7 => o_sccrOut,
-    o_8 => data
+    o_8 => o_data
 );
 end architecture;
