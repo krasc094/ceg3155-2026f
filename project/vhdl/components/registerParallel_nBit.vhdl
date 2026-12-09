@@ -31,8 +31,6 @@ architecture rtl of register_nBit is
       i_clock		: IN	STD_LOGIC;
       o_q, o_qBar	: OUT	STD_LOGIC);
   end component;
-
-  signal int_data : std_logic_vector(bit_width-1 downto 0);
 begin
 
   bits: for i in bit_width-1 downto 0 generate begin

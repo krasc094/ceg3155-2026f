@@ -1,0 +1,55 @@
+[*]
+[*] GTKWave Analyzer v3.3.121 (w)1999-2024 BSI
+[*] Wed Dec  9 02:50:23 2026
+[*]
+[dumpfile] "/home/kai/files/dev-school/2026f-ceg3155/project/vhdl/waveform/tb_uartRx.vcd"
+[dumpfile_mtime] "Wed Dec  9 00:15:34 2026"
+[dumpfile_size] 97989
+[savefile] "/home/kai/files/dev-school/2026f-ceg3155/project/vhdl/waveform/tb_uartTx.gtkw"
+[timestart] 563000000
+[size] 1504 915
+[pos] -1 -1
+*-27.713047 1115000000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_uartrx.
+[treeopen] tb_uartrx.dut.
+[sst_width] 241
+[signals_width] 142
+[sst_expanded] 1
+[sst_vpaned_height] 266
+@28
+tb_uartrx.clock_tb
+tb_uartrx.resetlow_tb
+@22
+tb_uartrx.scsr_tb[7:0]
+@28
+tb_uartrx.rdr_tb[7:0]
+[color] 3
+tb_uartrx.rxd_tb
+tb_uartrx.sim_end
+@200
+-
+-FSM
+@28
+tb_uartrx.dut.control.int_state[1:0]
+@200
+-RSR
+@28
+tb_uartrx.dut.rsr.i_d
+tb_uartrx.dut.rsr.i_shift
+tb_uartrx.dut.rsr.o_d[7:0]
+@200
+-RDR
+@22
+tb_uartrx.dut.rdr.i_d[7:0]
+@28
+tb_uartrx.dut.rdr.i_load
+tb_uartrx.dut.rdr.o_d[7:0]
+@200
+-CONTROL
+@28
+tb_uartrx.dut.control.o_loadrdr
+tb_uartrx.dut.control.o_shiftrsr
+tb_uartrx.dut.control.o_oe
+tb_uartrx.dut.control.o_fe
+[pattern_trace] 1
+[pattern_trace] 0

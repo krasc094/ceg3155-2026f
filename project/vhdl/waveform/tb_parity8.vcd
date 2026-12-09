@@ -1,0 +1,76 @@
+$date
+  Wed Dec  9 05:39:03 2026
+$end
+$version
+  GHDL v0
+$end
+$timescale
+  1 fs
+$end
+$scope module standard $end
+$upscope $end
+$scope module textio $end
+$upscope $end
+$scope module std_logic_1164 $end
+$upscope $end
+$scope module tb_parity8 $end
+$var reg 1 ! tb_clock $end
+$var reg 1 " tb_resetlow $end
+$var reg 8 # tb_data[7:0] $end
+$var reg 1 $ tb_useevenparity $end
+$var reg 1 % tb_parity $end
+$var reg 1 & sim_end $end
+$scope module dut $end
+$var reg 8 ' i_d[7:0] $end
+$var reg 1 ( i_useevenparity $end
+$var reg 1 ) o_parity $end
+$var reg 8 * int_d[7:0] $end
+$scope module p_i(7) $end
+$upscope $end
+$scope module p_i(6) $end
+$upscope $end
+$scope module p_i(5) $end
+$upscope $end
+$scope module p_i(4) $end
+$upscope $end
+$scope module p_i(3) $end
+$upscope $end
+$scope module p_i(2) $end
+$upscope $end
+$scope module p_i(1) $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+1!
+1"
+b00000001 #
+1$
+1%
+0&
+b00000001 '
+1(
+1)
+b00000000 *
+#10000000
+0!
+b00000011 #
+0%
+b00000011 '
+0)
+b00000001 *
+#20000000
+1!
+0$
+1%
+0(
+1)
+#30000000
+0!
+#40000000
+1!
+1&
+#50000000
+0!
+#60000000

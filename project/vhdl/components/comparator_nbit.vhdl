@@ -23,8 +23,8 @@ architecture structural of comparator_nBit is
     signal gt, lt: std_logic_vector(bit_width downto 0) := (others => '0');
 begin
 
-  gt(bit_width-1) <= '0';
-  lt(bit_width-1) <= '0';
+  gt(bit_width) <= '0';
+  lt(bit_width) <= '0';
 
   o_gt   <= gt(0);
   o_lt   <= lt(0);
