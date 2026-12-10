@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1130 640" width="1130" height="640" font-family="Arial, Helvetica, sans-serif" font-size="14">
+<defs>
+<style>
+.w { fill: none; stroke: black; stroke-width: 1.4; }
+.b { fill: none; stroke: black; stroke-width: 3; }
+.g { fill: white; stroke: black; stroke-width: 1.4; }
+.bx { fill: #f3f4f8; stroke: black; stroke-width: 1.4; }
+.net { font-size: 16px; fill: #1f4fbf; font-style: italic; }
+.io { font-weight: bold; font-size: 17px; }
+.ttl { font-weight: bold; font-size: 18px; }
+.sub { font-size: 14px; fill: #555; }
+.pin { font-size: 14px; }
+.eq { font-size: 16px; }
+</style>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#000"/></marker>
+</defs>
+<rect width="1130" height="640" fill="white"/>
+<polyline points="100,35 130,35" class="w"/>
+<text x="96" y="40" class="net" text-anchor="end">tdrFull</text>
+<polyline points="100,65 130,65" class="w"/>
+<text x="96" y="70" class="net" text-anchor="end"><tspan text-decoration="overline">setTDRE</tspan></text>
+<path d="M130,20 H150 A30,30 0 0 1 150,80 H130 Z" class="g"/>
+<polyline points="180,50 270,50 270,65 308,65" class="w"/>
+<polyline points="225,35 308,35" class="w"/>
+<text x="229" y="28" class="net" text-anchor="start">tdrLoad</text>
+<path d="M300,20 Q320,50 300,80 Q350,80 375,50 Q350,20 300,20 Z" class="g"/>
+<rect x="450" y="25" width="110" height="110" class="bx"/>
+<text x="505.0" y="17" class="ttl" text-anchor="middle"></text>
+<text x="458" y="55" class="pin" text-anchor="start">D</text>
+<text x="458" y="85" class="pin" text-anchor="start">en</text>
+<polyline points="450,103 460,110 450,117" class="w"/>
+<text x="464" y="115" class="pin" text-anchor="start">clk</text>
+<text x="552" y="55" class="pin" text-anchor="end">Q</text>
+<text x="552" y="115" class="pin" text-anchor="end">Q&#772;</text>
+<polyline points="410,80 450,80" class="w" marker-end="url(#ar)"/>
+<text x="406" y="85" class="net" text-anchor="end">1</text>
+<polyline points="410,110 450,110" class="w" marker-end="url(#ar)"/>
+<text x="406" y="115" class="net" text-anchor="end">GClock</text>
+<polyline points="375,50 410,50 450,50" class="w" marker-end="url(#ar)"/>
+<polyline points="560,50 610,50" class="w" marker-end="url(#ar)"/>
+<text x="614" y="56" class="io" text-anchor="start">tdrFull</text>
+<polyline points="560,110 610,110" class="w" marker-end="url(#ar)"/>
+<text x="614" y="116" class="io" text-anchor="start">TDRE</text>
+<polyline points="100,175 130,175" class="w"/>
+<text x="96" y="180" class="net" text-anchor="end">RDRF</text>
+<polyline points="100,205 130,205" class="w"/>
+<text x="96" y="210" class="net" text-anchor="end"><tspan text-decoration="overline">rdrRead</tspan></text>
+<path d="M130,160 H150 A30,30 0 0 1 150,220 H130 Z" class="g"/>
+<polyline points="180,190 270,190 270,205 308,205" class="w"/>
+<polyline points="225,175 308,175" class="w"/>
+<text x="229" y="168" class="net" text-anchor="start">setRDRF</text>
+<path d="M300,160 Q320,190 300,220 Q350,220 375,190 Q350,160 300,160 Z" class="g"/>
+<rect x="450" y="165" width="110" height="110" class="bx"/>
+<text x="505.0" y="157" class="ttl" text-anchor="middle"></text>
+<text x="458" y="195" class="pin" text-anchor="start">D</text>
+<text x="458" y="225" class="pin" text-anchor="start">en</text>
+<polyline points="450,243 460,250 450,257" class="w"/>
+<text x="464" y="255" class="pin" text-anchor="start">clk</text>
+<text x="552" y="195" class="pin" text-anchor="end">Q</text>
+<text x="552" y="255" class="pin" text-anchor="end">Q&#772;</text>
+<polyline points="410,220 450,220" class="w" marker-end="url(#ar)"/>
+<text x="406" y="225" class="net" text-anchor="end">1</text>
+<polyline points="410,250 450,250" class="w" marker-end="url(#ar)"/>
+<text x="406" y="255" class="net" text-anchor="end">GClock</text>
+<polyline points="375,190 410,190 450,190" class="w" marker-end="url(#ar)"/>
+<polyline points="560,190 610,190" class="w" marker-end="url(#ar)"/>
+<text x="614" y="196" class="io" text-anchor="start">RDRF</text>
+<polyline points="100,315 130,315" class="w"/>
+<text x="96" y="320" class="net" text-anchor="end">OE</text>
+<polyline points="100,345 130,345" class="w"/>
+<text x="96" y="350" class="net" text-anchor="end"><tspan text-decoration="overline">rdrRead</tspan></text>
+<path d="M130,300 H150 A30,30 0 0 1 150,360 H130 Z" class="g"/>
+<polyline points="180,330 270,330 270,345 308,345" class="w"/>
+<polyline points="225,315 308,315" class="w"/>
+<text x="229" y="308" class="net" text-anchor="start">setOE</text>
+<path d="M300,300 Q320,330 300,360 Q350,360 375,330 Q350,300 300,300 Z" class="g"/>
+<rect x="450" y="305" width="110" height="110" class="bx"/>
+<text x="505.0" y="297" class="ttl" text-anchor="middle"></text>
+<text x="458" y="335" class="pin" text-anchor="start">D</text>
+<text x="458" y="365" class="pin" text-anchor="start">en</text>
+<polyline points="450,383 460,390 450,397" class="w"/>
+<text x="464" y="395" class="pin" text-anchor="start">clk</text>
+<text x="552" y="335" class="pin" text-anchor="end">Q</text>
+<text x="552" y="395" class="pin" text-anchor="end">Q&#772;</text>
+<polyline points="410,360 450,360" class="w" marker-end="url(#ar)"/>
+<text x="406" y="365" class="net" text-anchor="end">1</text>
+<polyline points="410,390 450,390" class="w" marker-end="url(#ar)"/>
+<text x="406" y="395" class="net" text-anchor="end">GClock</text>
+<polyline points="375,330 410,330 450,330" class="w" marker-end="url(#ar)"/>
+<polyline points="560,330 610,330" class="w" marker-end="url(#ar)"/>
+<text x="614" y="336" class="io" text-anchor="start">OE</text>
+<polyline points="100,455 130,455" class="w"/>
+<text x="96" y="460" class="net" text-anchor="end">FE</text>
+<polyline points="100,485 130,485" class="w"/>
+<text x="96" y="490" class="net" text-anchor="end"><tspan text-decoration="overline">rdrRead</tspan></text>
+<path d="M130,440 H150 A30,30 0 0 1 150,500 H130 Z" class="g"/>
+<polyline points="180,470 270,470 270,485 308,485" class="w"/>
+<polyline points="225,455 308,455" class="w"/>
+<text x="229" y="448" class="net" text-anchor="start">setFE</text>
+<path d="M300,440 Q320,470 300,500 Q350,500 375,470 Q350,440 300,440 Z" class="g"/>
+<rect x="450" y="445" width="110" height="110" class="bx"/>
+<text x="505.0" y="437" class="ttl" text-anchor="middle"></text>
+<text x="458" y="475" class="pin" text-anchor="start">D</text>
+<text x="458" y="505" class="pin" text-anchor="start">en</text>
+<polyline points="450,523 460,530 450,537" class="w"/>
+<text x="464" y="535" class="pin" text-anchor="start">clk</text>
+<text x="552" y="475" class="pin" text-anchor="end">Q</text>
+<text x="552" y="535" class="pin" text-anchor="end">Q&#772;</text>
+<polyline points="410,500 450,500" class="w" marker-end="url(#ar)"/>
+<text x="406" y="505" class="net" text-anchor="end">1</text>
+<polyline points="410,530 450,530" class="w" marker-end="url(#ar)"/>
+<text x="406" y="535" class="net" text-anchor="end">GClock</text>
+<polyline points="375,470 410,470 450,470" class="w" marker-end="url(#ar)"/>
+<polyline points="560,470 610,470" class="w" marker-end="url(#ar)"/>
+<text x="614" y="476" class="io" text-anchor="start">FE</text>
+<polyline points="765,185 790,185" class="w"/>
+<text x="761" y="190" class="net" text-anchor="end">TIE</text>
+<polyline points="765,215 790,215" class="w"/>
+<text x="761" y="220" class="net" text-anchor="end">TDRE</text>
+<path d="M790,170 H810 A30,30 0 0 1 810,230 H790 Z" class="g"/>
+<polyline points="765,305 798,305" class="w"/>
+<text x="761" y="310" class="net" text-anchor="end">RDRF</text>
+<polyline points="765,335 798,335" class="w"/>
+<text x="761" y="340" class="net" text-anchor="end">OE</text>
+<path d="M790,290 Q810,320 790,350 Q840,350 865,320 Q840,290 790,290 Z" class="g"/>
+<polyline points="865,320 880,320 880,290 898,290" class="w"/>
+<polyline points="765,260 898,260" class="w"/>
+<text x="761" y="265" class="net" text-anchor="end">RIE</text>
+<path d="M898,245 H918 A30,30 0 0 1 918,305 H898 Z" class="g"/>
+<polyline points="840,200 960,200 960,225 978,225" class="w"/>
+<polyline points="948,275 960,275 960,255 978,255" class="w"/>
+<path d="M970,210 Q990,240 970,270 Q1020,270 1045,240 Q1020,210 970,210 Z" class="g"/>
+<polyline points="1045,240 1080,240" class="w" marker-end="url(#ar)"/>
+<text x="920" y="150" class="ttl" text-anchor="middle">IRQ (section 5.5)</text>
+<text x="1084" y="246" class="io" text-anchor="start">IRQ</text>
+<text x="40" y="600" class="eq" text-anchor="start">Decoder: tdrLoad = Select·<tspan text-decoration="overline">A1</tspan>·<tspan text-decoration="overline">A0</tspan>·<tspan text-decoration="overline">R/W</tspan>&#160;&#160;&#160;rdrRead = Select·<tspan text-decoration="overline">A1</tspan>·<tspan text-decoration="overline">A0</tspan>·R/W&#160;&#160;&#160;sccrLoad = Select·A1·<tspan text-decoration="overline">R/W</tspan></text>
+<text x="40" y="625" class="eq" text-anchor="start">SCSR = TDRE, RDRF, 0, 0, 0, 0, OE, FE&#160;&#160;&#160;&#160;All flip-flops: i_clock = GClock, i_resetBar</text>
+</svg>

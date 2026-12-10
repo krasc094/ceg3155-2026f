@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 830" width="980" height="830" font-family="Arial, Helvetica, sans-serif" font-size="14">
+<defs>
+<style>
+.w { fill: none; stroke: black; stroke-width: 1.4; }
+.b { fill: none; stroke: black; stroke-width: 3; }
+.g { fill: white; stroke: black; stroke-width: 1.4; }
+.bx { fill: #f3f4f8; stroke: black; stroke-width: 1.4; }
+.net { font-size: 16px; fill: #1f4fbf; font-style: italic; }
+.io { font-weight: bold; font-size: 17px; }
+.ttl { font-weight: bold; font-size: 18px; }
+.sub { font-size: 14px; fill: #555; }
+.pin { font-size: 14px; }
+.eq { font-size: 16px; }
+</style>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#000"/></marker>
+</defs>
+<rect width="980" height="830" fill="white"/>
+<rect x="200" y="40" width="200" height="70" class="bx"/>
+<text x="300.0" y="68" class="ttl" text-anchor="middle">synchronizer</text>
+<text x="300.0" y="88" class="sub" text-anchor="middle">2 × enARdFF_2</text>
+<polyline points="110,75 200,75" class="w" marker-end="url(#ar)"/>
+<text x="106" y="80" class="io" text-anchor="end">i_RxD</text>
+<polyline points="400,75 640,75 640,180 688,180" class="w" marker-end="url(#ar)"/>
+<text x="450" y="68" class="net" text-anchor="start">R</text>
+<rect x="200" y="160" width="200" height="120" class="bx"/>
+<text x="300.0" y="215" class="ttl" text-anchor="middle">counter3_ld</text>
+<text x="300.0" y="235" class="sub" text-anchor="middle">ct1</text>
+<polyline points="150,185 200,185" class="w" marker-end="url(#ar)"/>
+<text x="208" y="190" class="pin" text-anchor="start">en</text>
+<text x="146" y="190" class="net" text-anchor="end">tick8</text>
+<polyline points="150,220 200,220" class="w" marker-end="url(#ar)"/>
+<text x="208" y="225" class="pin" text-anchor="start">ld</text>
+<text x="146" y="225" class="net" text-anchor="end">ldCt1</text>
+<polyline points="150,255 200,255" class="w" marker-end="url(#ar)"/>
+<text x="208" y="260" class="pin" text-anchor="start">d</text>
+<text x="146" y="260" class="net" text-anchor="end">100</text>
+<polyline points="400,220 440,220" class="b"/>
+<text x="392" y="225" class="pin" text-anchor="end">q</text>
+<line x1="414.0" y1="228" x2="426.0" y2="212" class="w"/>
+<text x="428.0" y="214" class="pin" text-anchor="start">3</text>
+<path d="M440,190 H460 A30,30 0 0 1 460,250 H440 Z" class="g"/>
+<polyline points="490,220 688,220" class="w" marker-end="url(#ar)"/>
+<text x="510" y="212" class="net" text-anchor="start">S (ct1 = 7)</text>
+<rect x="200" y="330" width="200" height="120" class="bx"/>
+<text x="300.0" y="385" class="ttl" text-anchor="middle">counter4_clr</text>
+<text x="300.0" y="405" class="sub" text-anchor="middle">ct2</text>
+<polyline points="150,355 200,355" class="w" marker-end="url(#ar)"/>
+<text x="208" y="360" class="pin" text-anchor="start">en</text>
+<text x="146" y="360" class="net" text-anchor="end">ct2En</text>
+<polyline points="150,420 200,420" class="w" marker-end="url(#ar)"/>
+<text x="208" y="425" class="pin" text-anchor="start">clr</text>
+<text x="146" y="425" class="net" text-anchor="end">clrCt2</text>
+<polyline points="400,390 440,390" class="b"/>
+<text x="392" y="395" class="pin" text-anchor="end">q</text>
+<line x1="412" y1="398" x2="424" y2="382" class="w"/>
+<text x="426" y="384" class="pin" text-anchor="start">4</text>
+<circle cx="440" cy="390" r="4" fill="black"/>
+<polyline points="440,390 440,355 467,355" class="b"/>
+<path d="M455,325 Q475,355 455,385 Q505,385 530,355 Q505,325 455,325 Z" class="g"/>
+<circle cx="534" cy="355" r="4" class="g"/>
+<polyline points="538,355 610,355 610,260 688,260" class="w" marker-end="url(#ar)"/>
+<text x="540" y="378" class="net" text-anchor="start">Z (ct2 = 0)</text>
+<polyline points="440,390 440,450 455,450" class="b"/>
+<rect x="455" y="420" width="140" height="60" class="bx"/>
+<text x="525.0" y="443" class="ttl" text-anchor="middle">comparator</text>
+<text x="525.0" y="463" class="sub" text-anchor="middle">q ≥ 1001</text>
+<polyline points="595,450 630,450 630,300 688,300" class="w" marker-end="url(#ar)"/>
+<text x="638" y="470" class="net" text-anchor="start">stop</text>
+<rect x="690" y="150" width="170" height="300" class="bx"/>
+<text x="775.0" y="300.0" class="ttl" text-anchor="middle"></text>
+<text x="775" y="140" class="ttl" text-anchor="middle">project_uartRx_control</text>
+<text x="698" y="185" class="pin" text-anchor="start">R</text>
+<text x="698" y="225" class="pin" text-anchor="start">S</text>
+<text x="698" y="265" class="pin" text-anchor="start">Z</text>
+<text x="698" y="305" class="pin" text-anchor="start">stop</text>
+<polyline points="730,480 730,450" class="w" marker-end="url(#ar)"/>
+<text x="730" y="442" class="pin" text-anchor="middle">F</text>
+<text x="730" y="498" class="net" text-anchor="middle">i_rdrf</text>
+<polyline points="810,480 810,450" class="w" marker-end="url(#ar)"/>
+<text x="810" y="442" class="pin" text-anchor="middle">tick</text>
+<text x="810" y="498" class="net" text-anchor="middle">tick8</text>
+<polyline points="860,175 890,175" class="w" marker-end="url(#ar)"/>
+<text x="852" y="180" class="pin" text-anchor="end">ldCt1</text>
+<polyline points="860,210 890,210" class="w" marker-end="url(#ar)"/>
+<text x="852" y="215" class="pin" text-anchor="end">clrCt2</text>
+<polyline points="860,245 890,245" class="w" marker-end="url(#ar)"/>
+<text x="852" y="250" class="pin" text-anchor="end">incCt2</text>
+<polyline points="860,280 890,280" class="w" marker-end="url(#ar)"/>
+<text x="852" y="285" class="pin" text-anchor="end">shift</text>
+<polyline points="860,315 890,315" class="w" marker-end="url(#ar)"/>
+<text x="852" y="320" class="pin" text-anchor="end">loadRDR</text>
+<polyline points="860,350 890,350" class="w" marker-end="url(#ar)"/>
+<text x="852" y="355" class="pin" text-anchor="end">setFE</text>
+<polyline points="860,385 890,385" class="w" marker-end="url(#ar)"/>
+<text x="852" y="390" class="pin" text-anchor="end">setOE</text>
+<polyline points="860,420 890,420" class="w" marker-end="url(#ar)"/>
+<text x="852" y="425" class="pin" text-anchor="end">state</text>
+<rect x="160" y="580" width="240" height="90" class="bx"/>
+<text x="280.0" y="625" class="ttl" text-anchor="middle">shiftRegisterSerial</text>
+<text x="280.0" y="645" class="sub" text-anchor="middle">RSR, 8 bits</text>
+<polyline points="110,600 160,600" class="w" marker-end="url(#ar)"/>
+<text x="168" y="605" class="pin" text-anchor="start">d</text>
+<text x="106" y="605" class="net" text-anchor="end">R</text>
+<polyline points="110,645 160,645" class="w" marker-end="url(#ar)"/>
+<text x="168" y="650" class="pin" text-anchor="start">shift</text>
+<text x="106" y="650" class="net" text-anchor="end">tick8·shift</text>
+<polyline points="400,625 480,625" class="b"/>
+<line x1="434" y1="633" x2="446" y2="617" class="w"/>
+<text x="448" y="619" class="pin" text-anchor="start">8</text>
+<text x="392" y="630" class="pin" text-anchor="end">q</text>
+<polyline points="470,618 480,625 470,632" class="w"/>
+<rect x="480" y="580" width="200" height="90" class="bx"/>
+<text x="580.0" y="625" class="ttl" text-anchor="middle">register_nBit</text>
+<text x="580.0" y="645" class="sub" text-anchor="middle">RDR</text>
+<text x="488" y="630" class="pin" text-anchor="start">d</text>
+<polyline points="580,550 580,580" class="w" marker-end="url(#ar)"/>
+<text x="580" y="544" class="net" text-anchor="middle">tick8·loadRDR</text>
+<polyline points="580,670 580,715" class="b" marker-end="url(#ar)"/>
+<line x1="574" y1="700" x2="586" y2="684" class="w"/>
+<text x="588" y="686" class="pin" text-anchor="start">8</text>
+<text x="580" y="735" class="io" text-anchor="middle">o_rdr</text>
+<text x="720" y="600" class="eq" text-anchor="start">o_setRDRF = tick8·loadRDR</text>
+<text x="720" y="630" class="eq" text-anchor="start">o_setOE = tick8·setOE</text>
+<text x="720" y="660" class="eq" text-anchor="start">o_setFE = tick8·setFE</text>
+<text x="720" y="690" class="sub" text-anchor="start">(the flags are in SCSR, project_uart)</text>
+<text x="40" y="790" class="eq" text-anchor="start">ct2En = tick8·(incCt2 + clrCt2)</text>
+<text x="40" y="815" class="eq" text-anchor="start">All flip-flops: i_clock = GClock, i_resetBar</text>
+</svg>

@@ -16,17 +16,17 @@
 </defs>
 <rect width="1000" height="640" fill="white"/>
 <rect x="200" y="40" width="200" height="90" class="bx"/>
-<text x="300.0" y="80" class="ttl" text-anchor="middle">register (TDR)</text>
-<text x="300.0" y="100" class="sub" text-anchor="middle">8 × enARdFF_2</text>
+<text x="300.0" y="80" class="ttl" text-anchor="middle">register_nBit</text>
+<text x="300.0" y="100" class="sub" text-anchor="middle">TDR</text>
 <polyline points="110,65 200,65" class="b"/>
 <line x1="149" y1="73" x2="161" y2="57" class="w"/>
 <text x="163" y="59" class="pin" text-anchor="start">8</text>
-<text x="106" y="70" class="io" text-anchor="end">i_data</text>
+<text x="106" y="70" class="io" text-anchor="end">i_tdrData</text>
 <text x="208" y="70" class="pin" text-anchor="start">d</text>
 <polyline points="190,58 200,65 190,72" class="w"/>
 <polyline points="150,105 200,105" class="w" marker-end="url(#ar)"/>
-<text x="208" y="110" class="pin" text-anchor="start">en</text>
-<text x="146" y="110" class="net" text-anchor="end">i_write</text>
+<text x="208" y="110" class="pin" text-anchor="start">load</text>
+<text x="146" y="110" class="net" text-anchor="end">i_tdrLoad</text>
 <polyline points="400,85 518,85" class="b"/>
 <text x="392" y="90" class="pin" text-anchor="end">q</text>
 <line x1="454" y1="93" x2="466" y2="77" class="w"/>
@@ -52,21 +52,8 @@
 <path d="M840,70 Q860,100 840,130 Q890,130 915,100 Q890,70 840,70 Z" class="g"/>
 <polyline points="915,100 950,100" class="w" marker-end="url(#ar)"/>
 <text x="955" y="106" class="io" text-anchor="start">TxD</text>
-<rect x="200" y="230" width="200" height="90" class="bx"/>
-<text x="300.0" y="270" class="ttl" text-anchor="middle">enARdFF_2</text>
-<text x="300.0" y="290" class="sub" text-anchor="middle">TDR full</text>
-<polyline points="150,250 200,250" class="w" marker-end="url(#ar)"/>
-<text x="208" y="255" class="pin" text-anchor="start">d</text>
-<text x="146" y="255" class="net" text-anchor="end">i_write</text>
-<polyline points="150,300 200,300" class="w" marker-end="url(#ar)"/>
-<text x="208" y="305" class="pin" text-anchor="start">en</text>
-<text x="146" y="305" class="net" text-anchor="end">i_write + setTDRE</text>
-<text x="392" y="280" class="pin" text-anchor="end">Q&#772;</text>
-<polyline points="400,275 608,275" class="w" marker-end="url(#ar)"/>
-<text x="430" y="268" class="net" text-anchor="start">TDRE</text>
-<circle cx="500" cy="275" r="4" fill="black"/>
-<polyline points="500,275 500,222" class="w" marker-end="url(#ar)"/>
-<text x="500" y="212" class="io" text-anchor="middle">o_tdre</text>
+<polyline points="430,275 608,275" class="w" marker-end="url(#ar)"/>
+<text x="426" y="281" class="net" text-anchor="end">i_tdre (SCSR)</text>
 <rect x="200" y="400" width="200" height="90" class="bx"/>
 <text x="300.0" y="440" class="ttl" text-anchor="middle">counterN_clr</text>
 <text x="300.0" y="460" class="sub" text-anchor="middle">4 bits</text>
@@ -82,7 +69,7 @@
 <text x="428" y="439" class="pin" text-anchor="start">4</text>
 <polyline points="440,445 540,445 540,340 608,340" class="w" marker-end="url(#ar)"/>
 <text x="450" y="438" class="net" text-anchor="start">C = q(3)</text>
-<text x="695" y="245" class="ttl" text-anchor="middle">uart_tx_fsm</text>
+<text x="695" y="245" class="ttl" text-anchor="middle">project_uartTx_control</text>
 <rect x="610" y="255" width="170" height="230" class="bx"/>
 <text x="695.0" y="370.0" class="ttl" text-anchor="middle"></text>
 <text x="618" y="280" class="pin" text-anchor="start">TDRE</text>
@@ -92,8 +79,6 @@
 <text x="695" y="533" class="net" text-anchor="middle">tick1</text>
 <polyline points="780,280 810,280" class="w" marker-end="url(#ar)"/>
 <text x="772" y="285" class="pin" text-anchor="end">loadTSR</text>
-<polyline points="780,310 810,310" class="w" marker-end="url(#ar)"/>
-<text x="772" y="315" class="pin" text-anchor="end">setTDRE</text>
 <polyline points="780,340 810,340" class="w" marker-end="url(#ar)"/>
 <text x="772" y="345" class="pin" text-anchor="end">shift</text>
 <polyline points="780,370 810,370" class="w" marker-end="url(#ar)"/>
@@ -102,6 +87,9 @@
 <text x="772" y="405" class="pin" text-anchor="end">cntClr</text>
 <polyline points="780,430 810,430" class="w" marker-end="url(#ar)"/>
 <text x="772" y="435" class="pin" text-anchor="end">send</text>
-<text x="40" y="590" class="eq" text-anchor="start">All flip-flops: i_clock = GClock, i_resetBar = resetBar</text>
+<polyline points="780,310 820,310" class="w" marker-end="url(#ar)"/>
+<text x="772" y="315" class="pin" text-anchor="end">setTDRE</text>
+<text x="824" y="315" class="net" text-anchor="start">o_setTDRE</text>
+<text x="40" y="590" class="eq" text-anchor="start">All flip-flops: i_clock = GClock, i_resetBar</text>
 <text x="40" y="618" class="eq" text-anchor="start">TxD = <tspan text-decoration="overline">send</tspan> + TSR(0): the line stays at 1 outside Send, even though TSR resets to 0</text>
 </svg>

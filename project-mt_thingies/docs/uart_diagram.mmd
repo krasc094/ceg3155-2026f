@@ -1,0 +1,17 @@
+flowchart TB
+    BUS(["Select, Address, R/W, Data in"]) --> DEC["Address decoder<br/>table 3"]
+    DEC -->|"tdrLoad"| TX["Transmitter<br/>TDR, TSR, control"]
+    DEC -->|"sccrLoad"| SCCR["SCCR<br/>TIE, RIE, SEL"]
+    DEC -->|"rdrRead"| SCSR["SCSR<br/>TDRE, RDRF, OE, FE"]
+    SCCR -->|"SEL"| BAUD["Baud rate generator"]
+    BAUD -->|"tick1"| TX
+    BAUD -->|"tick8"| RX["Receiver<br/>RSR, RDR, control"]
+    RXD(["RxD"]) --> RX
+    TX --> TXD(["TxD"])
+    RX -->|"set RDRF, OE, FE"| SCSR
+    TX -->|"set TDRE"| SCSR
+    SCSR --> IRQ(["IRQ"])
+    SCCR --> IRQ
+    RX -->|"RDR"| OUT(["Data out"])
+    SCSR -->|"SCSR"| OUT
+    SCCR -->|"SCCR"| OUT

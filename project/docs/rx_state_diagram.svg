@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="265" viewBox="0 0 640 265" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#000"/></marker></defs>
+<rect width="640" height="265" fill="#fff"/>
+<g fill="none" stroke="#000" stroke-width="1.2">
+<circle cx="200" cy="140" r="44"/>
+<circle cx="470" cy="140" r="44"/>
+<line x1="90" y1="140" x2="154.0" y2="140.0" marker-end="url(#a)"/>
+<path d="M185 99 C165 41, 235 41, 215 99" marker-end="url(#a)"/>
+<path d="M455 99 C435 41, 505 41, 485 99" marker-end="url(#a)"/>
+<line x1="244.0" y1="128.0" x2="424.0" y2="128.0" marker-end="url(#a)"/>
+<line x1="426.0" y1="152.0" x2="246.0" y2="152.0" marker-end="url(#a)"/>
+</g>
+<g text-anchor="middle" fill="#000">
+<text x="200" y="136" font-size="14" font-weight="bold">Waiting</text>
+<text x="200" y="155" font-size="14">01</text>
+<text x="200" y="202" font-size="11.5" fill="#333">counter cleared</text>
+<text x="470" y="136" font-size="14" font-weight="bold">Receiving</text>
+<text x="470" y="155" font-size="14">10</text>
+<text x="470" y="202" font-size="11.5" fill="#333">shift RSR: Z·S·<tspan text-decoration="overline">done</tspan></text>
+<text x="470" y="217" font-size="11.5" fill="#333">load RDR: done</text>
+<text x="90" y="134" font-size="12">reset (00)</text>
+<text x="200" y="50" font-size="13">R</text>
+<text x="470" y="50" font-size="13"><tspan text-decoration="overline">done</tspan></text>
+<text x="334.0" y="120.0" font-size="13"><tspan text-decoration="overline">R</tspan></text>
+<text x="336.0" y="168.0" font-size="13">done</text>
+<text x="320" y="255" font-size="12" text-anchor="middle">clocked by BClkx8</text>
+</g>
+</svg>

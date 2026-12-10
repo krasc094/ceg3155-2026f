@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="380" viewBox="0 0 660 380" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#000"/></marker></defs>
+<rect width="660" height="380" fill="#fff"/>
+<g fill="none" stroke="#000" stroke-width="1.2">
+<circle cx="190" cy="110" r="44"/>
+<circle cx="470" cy="110" r="44"/>
+<circle cx="330" cy="270" r="44"/>
+<line x1="80" y1="110" x2="144.0" y2="110.0" marker-end="url(#a)"/>
+<line x1="234.0" y1="110.0" x2="424.0" y2="110.0" marker-end="url(#a)"/>
+<line x1="441.0" y1="143.1" x2="360.3" y2="235.4" marker-end="url(#a)"/>
+<line x1="211.4" y1="149.7" x2="292.2" y2="242.0" marker-end="url(#a)"/>
+<line x1="308.6" y1="230.3" x2="227.8" y2="138.0" marker-end="url(#a)"/>
+<path d="M371 255 C429 235, 429 305, 371 285" marker-end="url(#a)"/>
+</g>
+<g text-anchor="middle" fill="#000">
+<text x="190" y="106" font-size="14" font-weight="bold">Waiting</text>
+<text x="190" y="125" font-size="14">01</text>
+<text x="470" y="106" font-size="14" font-weight="bold">Load</text>
+<text x="470" y="125" font-size="14">11</text>
+<text x="330" y="266" font-size="14" font-weight="bold">Send</text>
+<text x="330" y="285" font-size="14">10</text>
+<text x="330" y="332" font-size="11.5" fill="#333">load TSR at count 0, shift</text>
+<text x="80" y="104" font-size="12">reset (00)</text>
+<text x="329.0" y="126.0" font-size="13"><tspan text-decoration="overline">T</tspan></text>
+<text x="409.6" y="185.3" font-size="13">always</text>
+<text x="242.8" y="207.7" font-size="13">T</text>
+<text x="277.2" y="180.3" font-size="13">C</text>
+<text x="426" y="274" font-size="13" text-anchor="start"><tspan text-decoration="overline">C</tspan></text>
+<text x="330" y="370" font-size="12" text-anchor="middle">clocked by BClk, T = i_tdreRead, C = count ≥ 9</text>
+</g>
+</svg>

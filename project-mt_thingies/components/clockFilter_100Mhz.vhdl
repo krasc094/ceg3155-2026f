@@ -5,7 +5,7 @@ entity clockFilter_100Mhz is
     port (
         i_clk_100mhz : in std_logic;   -- 100 MHz global clock
         i_kbClk : in  std_logic;   -- raw keyboard clock (HC)
-        i_resetBar : in std_logic;   -- global reset, active low
+        i_resetLow : in std_logic;   -- global reset, active low
         o_clkFiltered : out std_logic    -- filtered clock
     );
 end entity clockFilter_100Mhz;
@@ -55,7 +55,7 @@ begin
     generic map( bit_width => 8 )
     port map(
       i_clock => i_clk_100mhz,
-      i_resetLow => i_resetBar,
+      i_resetLow => i_resetLow,
       i_shift => '1',
       i_d => i_kbClk,
       o_d => int_last8
@@ -71,7 +71,7 @@ begin
 
   dClock : enARdFF_2
     port map(
-      i_resetBar => i_resetBar,
+      i_resetBar => i_resetLow,
       i_d => int_clockShould,
       i_enable => '1',
       i_clock => i_clk_100mhz,

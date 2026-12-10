@@ -1,0 +1,156 @@
+v 4
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\lab3_trafficLightController.vhdl" "fa6275acf399368d3bad4d3dbe1d9861b7c88614" "20261210020926.576":
+  entity lab3_trafficlightcontroller at 1( 0) + 0 on 19;
+  architecture structural of lab3_trafficlightcontroller at 22( 618) + 0 on 20;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\project_topLevel.vhdl" "314445ee3ea67fa5d94bb08c39cf782ed674f3d3" "20261210020926.576":
+  entity project_toplevel at 1( 0) + 0 on 13;
+  architecture structural of project_toplevel at 24( 1007) + 0 on 14;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\project_uart.vhdl" "0b984247e885d5403c45d40c37ab24d7cdb29cf3" "20261210020926.576":
+  entity project_uart at 1( 0) + 0 on 25;
+  architecture structural of project_uart at 23( 685) + 0 on 26;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\project_uartRx.vhdl" "4fcf0672a26807d530b5ccf507abd54965fd7af6" "20261210020926.576":
+  entity project_uartrx at 1( 0) + 0 on 51;
+  architecture structural of project_uartrx at 18( 449) + 0 on 52;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\project_uartRx_control.vhdl" "5aefc4fc119c1296939ebd1d9a4a8d0633e709c5" "20261210020926.576":
+  entity project_uartrx_control at 2( 1) + 0 on 61;
+  architecture structural of project_uartrx_control at 16( 336) + 0 on 62;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\project_uartTx.vhdl" "1570abe623125f4b0c2e762a8435ab0ae3ba2006" "20261210020926.576":
+  entity project_uarttx at 1( 0) + 0 on 53;
+  architecture structural of project_uarttx at 19( 461) + 0 on 54;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\project_uartTx_control.vhdl" "66907194acf1096b10040208807d65a4e71b89f7" "20261210020926.576":
+  entity project_uarttx_control at 1( 0) + 0 on 65;
+  architecture structural of project_uarttx_control at 18( 381) + 0 on 66;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\project_uart_control.vhdl" "1667f24d5f58ec3bfc78510809200348e22045f6" "20261210020926.576":
+  entity project_uart_control at 1( 0) + 0 on 23;
+  architecture structural of project_uart_control at 25( 858) + 0 on 24;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\uartAddressDecoder.vhdl" "1220c55eb52228fe69e050864a440ff9666f0ecc" "20261210020926.576":
+  entity uartaddressdecoder at 1( 0) + 0 on 55;
+  architecture structural of uartaddressdecoder at 27( 742) + 0 on 56;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\components\adder_4bit.vhdl" "341be08a65e0dfe20e1bb19f79219e39fc4f1e50" "20261210020926.576":
+  entity adder4 at 1( 0) + 0 on 35;
+  architecture structural of adder4 at 14( 328) + 0 on 36;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\components\allOnes_8bit.vhdl" "9441fea4ab9e89d4f2932b1f86e7ac3e20bd26d8" "20261210020926.144":
+  entity allones_8 at 1( 0) + 0 on 4;
+  architecture structural of allones_8 at 11( 171) + 0 on 4;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\components\allZeroes_8bit.vhdl" "c6fd73581e21468d36a50c40e91348a9407b07e2" "20261210020926.144":
+  entity allzeroes_8 at 1( 0) + 0 on 4;
+  architecture structural of allzeroes_8 at 11( 175) + 0 on 4;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\components\baudRateGen_100Mhz.vhdl" "5889c75b8fee7656c6ea4ed820f82527db798ec2" "20261210020926.576":
+  entity baudrate100mhz at 1( 0) + 0 on 49;
+  architecture structural of baudrate100mhz at 14( 269) + 0 on 50;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\components\binaryCounter_nbit.vhdl" "5c047d3b9c14650d9c42056934567a8dca675a7d" "20261210020926.145":
+  entity binarycounter_nbit at 4( 70) + 0 on 4;
+  architecture structural of binarycounter_nbit at 16( 378) + 0 on 4;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\components\clk_div.vhdl" "067334fd257c144f4a0828b7541745a9c62d4e38" "20261210020926.576":
+  entity clk_div at 29( 1815) + 0 on 15;
+  architecture a of clk_div at 49( 2238) + 0 on 16;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\components\clockDiv_100Mhz.vhdl" "94c758d2697c6dadaee56607708ae9774002ff5c" "20261210020926.146":
+  entity clockdiv_100mhz at 3( 81) + 0 on 4;
+  architecture structural of clockdiv_100mhz at 17( 359) + 0 on 4;
+  entity clockdiv_tb at 47( 1092) + 0 on 4;
+  architecture testbench of clockdiv_tb at 52( 1183) + 0 on 4;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\components\clockFilter_100Mhz.vhdl" "e011534f7c0a24de70ef2000fc1dfdbddede02a1" "20261210020926.146":
+  entity clockfilter_100mhz at 1( 0) + 0 on 4;
+  architecture rtl of clockfilter_100mhz at 13( 384) + 0 on 4;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\components\comparator_nbit.vhdl" "e23edc9bec7d173fd8b6f3c7c23782322809ec54" "20261210020926.576":
+  entity comparator_nbit at 1( 0) + 0 on 31;
+  architecture structural of comparator_nbit at 14( 325) + 0 on 32;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\components\counter3_ld.vhdl" "362fc198acfc2eaeab813b0a300f4e9099b27590" "20261210020926.576":
+  entity counter3_ld at 3( 79) + 0 on 57;
+  architecture structural of counter3_ld at 15( 339) + 0 on 58;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\components\counter4_clr.vhdl" "4937959804a67116f9f4752a1a15bb3b82c62464" "20261210020926.576":
+  entity counter4_clr at 3( 94) + 0 on 59;
+  architecture structural of counter4_clr at 14( 313) + 0 on 60;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\components\counterN_clr.vhdl" "1643abe41f40ff2b9ab453fdf985c773b0778787" "20261210020926.576":
+  entity countern_clr at 1( 0) + 0 on 43;
+  architecture structural of countern_clr at 13( 270) + 0 on 44;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\components\counter_4bit.vhdl" "300d6aac9dd452cfc6cb3d1023851e9a491fb639" "20261210020926.576":
+  entity counter4 at 1( 0) + 0 on 29;
+  architecture structural of counter4 at 13( 280) + 0 on 30;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\components\debouncer.vhdl" "d954914b50859fa0fb1d2887b939530b1b3a1797" "20261210020926.576":
+  entity debouncer at 27( 1672) + 0 on 17;
+  architecture fsm of debouncer at 37( 1843) + 0 on 18;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\components\decoder8_1bit.vhdl" "cc8a6d4dd50f02fbbb53aa1e322c80f556f3fae6" "20261210020926.149":
+  entity decoder8_1bit at 1( 0) + 0 on 4;
+  architecture rtl of decoder8_1bit at 11( 218) + 0 on 4;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\components\decoder8_nBit.vhdl" "ae5685ea0a78f7843f207ea1780cf2896895172b" "20261210020926.149":
+  entity decoder8_nbit at 2( 2) + 0 on 4;
+  architecture rtl of decoder8_nbit at 14( 342) + 0 on 4;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\components\dec_7seg.vhdl" "6770e7cb3704717c727f1e970c7b4ec8979b1432" "20261210020926.576":
+  entity dec_7seg at 27( 1636) + 0 on 41;
+  architecture rtl of dec_7seg at 36( 1888) + 0 on 42;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\components\dFF_2.vhdl" "b74da3c70f3512cf8d7cba4d52b17904f9bbb7e0" "20261210020926.150":
+  entity dff_2 at 28( 1692) + 0 on 4;
+  architecture rtl of dff_2 at 38( 1863) + 0 on 4;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\components\enabledSRLatch.vhdl" "973d2fd0aeb1927b63630e6eb9f0183fc9fcea48" "20261210020926.151":
+  entity enabledsrlatch at 28( 1681) + 0 on 4;
+  architecture behavioural of enabledsrlatch at 38( 1880) + 0 on 4;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\components\enable_nBit.vhdl" "9d5631993be38e8f5aa9e2a7c6f7b627058a0d37" "20261210020926.151":
+  entity enable_nbit at 1( 0) + 0 on 4;
+  architecture rtl of enable_nbit at 12( 274) + 0 on 4;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\components\enARdFF_2.vhdl" "b5eb35208b00027c64c3f181a1108d73af536ed4" "20261210020926.576":
+  entity enardff_2 at 28( 1741) + 0 on 27;
+  architecture rtl of enardff_2 at 40( 1978) + 0 on 28;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\components\hexBcdDecoder.vhdl" "e11dec4a3c174459e56a8eacc7a6388189710fc1" "20261210020926.576":
+  entity hex_bcd_decoder at 1( 0) + 0 on 33;
+  architecture structural of hex_bcd_decoder at 13( 341) + 0 on 34;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\components\mux4_1bit.vhdl" "fd021288f553db2e6d9ca85bc4d4845e22dcd13b" "20261210020926.152":
+  entity mux4_1bit at 9( 181) + 0 on 4;
+  architecture structural of mux4_1bit at 19( 383) + 0 on 4;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\components\mux8_nBit.vhdl" "6ebed4502b2c93909a30d2ccd8e92638ae9efbb2" "20261210020926.576":
+  entity mux8_nbit at 3( 42) + 0 on 45;
+  architecture rtl of mux8_nbit at 15( 357) + 0 on 46;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\components\onebitadder.vhdl" "3ca6ffd07e1d03fa6a8bbb04d7a761dae4512267" "20261210020926.576":
+  entity onebitadder at 28( 1679) + 0 on 37;
+  architecture rtl of onebitadder at 38( 1877) + 0 on 38;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\components\oneBitComparator.vhdl" "455e366807e4294e64e1c97d133ed4fb0f98d3f9" "20261210020926.576":
+  entity onebitcomparator at 28( 1689) + 0 on 39;
+  architecture rtl of onebitcomparator at 38( 1909) + 0 on 40;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\components\parity_nBit.vhdl" "82c54454331000f94278a2dc7af9e210cec22878" "20261210020926.153":
+  entity parity_nbit at 1( 0) + 0 on 4;
+  architecture structural of parity_nbit at 12( 267) + 0 on 4;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\components\registerParallel_nBit.vhdl" "f8b716edd4749691048e917cd6be76f2e6dcba92" "20261210020926.576":
+  entity register_nbit at 11( 227) + 0 on 47;
+  architecture rtl of register_nbit at 25( 558) + 0 on 48;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\components\sevenSeg.vhdl" "b06bfc32997bb59f4d189cbbe3644236b0019093" "20261210020926.576":
+  entity sevenseg at 1( 0) + 0 on 21;
+  architecture structural of sevenseg at 15( 495) + 0 on 22;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\components\shiftRegisterParallel_nbit.vhdl" "d9c115ebde368909f6cb2698a07a5408beacaa88" "20261210020926.154":
+  entity shiftregister at 19( 652) + 0 on 4;
+  architecture structural of shiftregister at 34( 1005) + 0 on 4;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\components\shiftRegisterSerial_nbit.vhdl" "1a3a64dc4b2f107db5c627b38b27c8f511ee54ed" "20261210020926.576":
+  entity shiftregisterserial at 12( 302) + 0 on 63;
+  architecture structural of shiftregisterserial at 25( 611) + 0 on 64;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\components\tFF.vhdl" "2f360afa925ed4fb81764de737ea288bcf59fd86" "20261210020926.155":
+  entity tff at 28( 1690) + 0 on 4;
+  architecture rtl of tff at 38( 1857) + 0 on 4;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\testbench\tb_baudRate.vhdl" "9eb49f2b7bf374bed1505fad634c8aa9ca6350fa" "20261210020926.155":
+  entity tb_baudrate at 1( 0) + 0 on 4;
+  architecture testbench of tb_baudrate at 8( 110) + 0 on 4;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\testbench\tb_clockFilter.vhdl" "e55a4c7db20b1d5a73d96061f6965f95c3a2ca71" "20261210020926.156":
+  entity tb_clockfilter at 3( 57) + 0 on 4;
+  architecture testbench of tb_clockfilter at 8( 151) + 0 on 4;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\testbench\tb_lib.vhdl" "e39fd5da64ccf5ed26f33a3aa3cf674eca7ccde2" "20261210020926.156":
+  package tb_lib at 1( 0) + 0 on 4;
+  package body tb_lib at 27( 583) + 0 on 4;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\testbench\tb_parity8.vhdl" "e62ab9488e47543ac2e42fc65011bad91c99fe96" "20261210020926.157":
+  entity tb_parity8 at 2( 24) + 0 on 4;
+  architecture testbench of tb_parity8 at 8( 151) + 0 on 4;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\testbench\tb_project_topLevel.vhdl" "90ea1aba6a9388e67e21cd43236ebcfca520fefb" "20261210020926.575":
+  entity tb_project_toplevel at 1( 0) + 0 on 11;
+  architecture testbench of tb_project_toplevel at 9( 221) + 0 on 12;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\testbench\tb_project_uart.vhdl" "11db9f079b89254454897962abaa3bb285059d39" "20261210020926.158":
+  entity tb_project_uart at 1( 0) + 0 on 4;
+  architecture testbench of tb_project_uart at 8( 141) + 0 on 4;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\testbench\tb_project_uart_control.vhdl" "7a08c9cb45b79e1d1dc9967175d3070ebc6d75e0" "20261210020926.158":
+  entity tb_project_uart_control at 1( 0) + 0 on 4;
+  architecture testbench of tb_project_uart_control at 9( 256) + 0 on 4;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\testbench\tb_registerParallel.vhdl" "c12f0aaf514b86cb93023b03ddafe19d3549cdd9" "20261210020926.159":
+  entity tb_registerparallel at 2( 35) + 0 on 4;
+  architecture testbench of tb_registerparallel at 8( 182) + 0 on 4;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\testbench\tb_shiftRegister.vhdl" "25e6e1074eaef487ab03a192cb50a5b9f00f822e" "20261210020926.159":
+  entity tb_shiftregister at 3( 109) + 0 on 4;
+  architecture testbench of tb_shiftregister at 9( 242) + 0 on 4;
+file / "C:\Desktop\MyNotes\uOttawa\Year_4\Digital_System_II\Labs\ceg3155-2026f\project-mt_thingies\testbench\tb_shiftRegisterSerial.vhdl" "7a6e57eb67ebbef5c6fe246aa2702d8288727f9d" "20261210020926.160":
+  entity tb_shiftregisterserial at 4( 82) + 0 on 4;
+  architecture testbench of tb_shiftregisterserial at 11( 217) + 0 on 4;

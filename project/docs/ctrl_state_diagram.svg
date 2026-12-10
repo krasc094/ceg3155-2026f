@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#000"/></marker></defs>
+<rect width="760" height="520" fill="#fff"/>
+<g fill="none" stroke="#000" stroke-width="1.2">
+<circle cx="330" cy="80" r="44"/>
+<circle cx="110" cy="260" r="44"/>
+<circle cx="330" cy="260" r="44"/>
+<circle cx="560" cy="260" r="44"/>
+<circle cx="330" cy="430" r="44"/>
+<circle cx="560" cy="430" r="44"/>
+<line x1="110" y1="150" x2="110.0" y2="214.0" marker-end="url(#a)"/>
+<line x1="154.0" y1="250.0" x2="284.0" y2="250.0" marker-end="url(#a)"/>
+<line x1="286.0" y1="270.0" x2="156.0" y2="270.0" marker-end="url(#a)"/>
+<line x1="330.0" y1="216.0" x2="330.0" y2="126.0" marker-end="url(#a)"/>
+<line x1="295.9" y1="107.9" x2="145.6" y2="230.9" marker-end="url(#a)"/>
+<line x1="374.0" y1="260.0" x2="514.0" y2="260.0" marker-end="url(#a)"/>
+<line x1="560.0" y1="304.0" x2="560.0" y2="384.0" marker-end="url(#a)"/>
+<path d="M601 415 C659 395, 659 465, 601 445" marker-end="url(#a)"/>
+<line x1="516.0" y1="440.0" x2="376.0" y2="440.0" marker-end="url(#a)"/>
+<line x1="374.0" y1="420.0" x2="514.0" y2="420.0" marker-end="url(#a)"/>
+<line x1="295.2" y1="403.1" x2="146.4" y2="288.1" marker-end="url(#a)"/>
+</g>
+<g text-anchor="middle" fill="#000">
+<text x="330" y="76" font-size="14" font-weight="bold">S5</text>
+<text x="330" y="95" font-size="14">Read RDR</text>
+<text x="110" y="256" font-size="14" font-weight="bold">S0</text>
+<text x="110" y="275" font-size="14">Idle</text>
+<text x="330" y="256" font-size="14" font-weight="bold">S1</text>
+<text x="330" y="275" font-size="14">Polling</text>
+<text x="560" y="256" font-size="14" font-weight="bold">S2</text>
+<text x="560" y="275" font-size="14">Init</text>
+<text x="330" y="426" font-size="14" font-weight="bold">S4</text>
+<text x="330" y="445" font-size="14">Load TDR</text>
+<text x="560" y="426" font-size="14" font-weight="bold">S3</text>
+<text x="560" y="445" font-size="14">Wait TDRE</text>
+<text x="110" y="144" font-size="12">reset</text>
+<text x="219.0" y="242.0" font-size="13">always</text>
+<text x="221.0" y="286.0" font-size="13"><tspan text-decoration="overline">RDRF</tspan>·<tspan text-decoration="overline">change</tspan></text>
+<text x="320.0" y="175.0" font-size="13">RDRF</text>
+<text x="193.2" y="164.1" font-size="13">always</text>
+<text x="444.0" y="276.0" font-size="13"><tspan text-decoration="overline">RDRF</tspan>·change</text>
+<text x="578.0" y="348.0" font-size="13">always</text>
+<text x="656" y="434" font-size="13" text-anchor="start"><tspan text-decoration="overline">TDRE</tspan></text>
+<text x="446.0" y="456.0" font-size="13">TDRE</text>
+<text x="444.0" y="412.0" font-size="13"><tspan text-decoration="overline">last</tspan></text>
+<text x="238.1" y="350.1" font-size="13">last</text>
+</g>
+</svg>

@@ -1,0 +1,19 @@
+# usage:  make -f Makefile.check check          (all 4 testbenches)
+#         make -f Makefile.check run TB=tb_project_uart
+GHDL = ghdl
+A_FLAGS = --std=08 -fsynopsys
+DEPS = ./*.vhdl ./components/*.vhdl ./testbench/*.vhdl
+TB ?= tb_project_topLevel
+
+run:
+	$(GHDL) compile $(A_FLAGS) $(DEPS) -r $(TB)
+
+wave:
+	$(GHDL) compile $(A_FLAGS) $(DEPS) -r $(TB) --wave=$(TB).ghw
+	gtkwave $(TB).ghw
+
+check:
+	$(GHDL) compile $(A_FLAGS) $(DEPS) -r tb_baudRate
+	$(GHDL) compile $(A_FLAGS) $(DEPS) -r tb_project_uart
+	$(GHDL) compile $(A_FLAGS) $(DEPS) -r tb_project_uart_control
+	$(GHDL) compile $(A_FLAGS) $(DEPS) -r tb_project_topLevel

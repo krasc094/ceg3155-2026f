@@ -1,0 +1,14 @@
+flowchart TB
+    R([Reset]) --> S0[S0: idle, read SCSR]
+    S0 --> S1{S1: RDRF = 1?}
+    S1 -->|yes| S5[S5: read RDR]
+    S5 --> S0
+    S1 -->|no| Q{Light state changed?}
+    Q -->|no| S0
+    Q -->|yes| S2[S2: save light state, clear counter]
+    S2 --> S3{S3: TDRE = 1?}
+    S3 -->|no| S3
+    S3 -->|yes| S4[S4: write next byte into TDR, count + 1]
+    S4 --> L{Last byte?}
+    L -->|no| S3
+    L -->|yes| S0

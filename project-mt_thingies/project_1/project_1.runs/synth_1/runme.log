@@ -1,0 +1,437 @@
+
+*** Running vivado
+    with args -log project_topLevel.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source project_topLevel.tcl
+
+
+
+****** Vivado v2022.1 (64-bit)
+  **** SW Build 3526262 on Mon Apr 18 15:48:16 MDT 2022
+  **** IP Build 3524634 on Mon Apr 18 20:55:01 MDT 2022
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+source project_topLevel.tcl -notrace
+create_project: Time (s): cpu = 00:00:14 ; elapsed = 00:00:21 . Memory (MB): peak = 1366.082 ; gain = 0.000
+Command: synth_design -top project_topLevel -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 5940
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:16 ; elapsed = 00:00:18 . Memory (MB): peak = 1366.082 ; gain = 0.000
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'project_topLevel' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_topLevel.vhdl:24]
+INFO: [Synth 8-3491] module 'clk_div' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/clk_div.vhdl:34' bound to instance 'clkDiv' of component 'clk_div' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_topLevel.vhdl:105]
+INFO: [Synth 8-638] synthesizing module 'clk_div' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/clk_div.vhdl:49]
+INFO: [Synth 8-256] done synthesizing module 'clk_div' (0#1) [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/clk_div.vhdl:49]
+INFO: [Synth 8-3491] module 'debouncer' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/debouncer.vhdl:30' bound to instance 'deb' of component 'debouncer' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_topLevel.vhdl:114]
+INFO: [Synth 8-638] synthesizing module 'debouncer' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/debouncer.vhdl:37]
+INFO: [Synth 8-256] done synthesizing module 'debouncer' (0#1) [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/debouncer.vhdl:37]
+INFO: [Synth 8-3491] module 'lab3_trafficLightController' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/lab3_trafficLightController.vhdl:4' bound to instance 'lab3' of component 'lab3_trafficLightController' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_topLevel.vhdl:117]
+INFO: [Synth 8-638] synthesizing module 'lab3_trafficLightController' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/lab3_trafficLightController.vhdl:22]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'FF0' of component 'enardFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/lab3_trafficLightController.vhdl:95]
+INFO: [Synth 8-638] synthesizing module 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:40]
+INFO: [Synth 8-256] done synthesizing module 'enARdFF_2' (0#1) [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:40]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'FF1' of component 'enardFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/lab3_trafficLightController.vhdl:104]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'FF2' of component 'enardFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/lab3_trafficLightController.vhdl:113]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'FF3' of component 'enardFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/lab3_trafficLightController.vhdl:122]
+INFO: [Synth 8-3491] module 'counter4' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counter_4bit.vhdl:4' bound to instance 'C_MG' of component 'counter4' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/lab3_trafficLightController.vhdl:155]
+INFO: [Synth 8-638] synthesizing module 'counter4' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counter_4bit.vhdl:13]
+INFO: [Synth 8-3491] module 'adder4' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/adder_4bit.vhdl:4' bound to instance 'ADDER_INST' of component 'adder4' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counter_4bit.vhdl:41]
+INFO: [Synth 8-638] synthesizing module 'adder4' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/adder_4bit.vhdl:14]
+INFO: [Synth 8-3491] module 'oneBitAdder' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/onebitadder.vhdl:31' bound to instance 'FA0' of component 'onebitadder' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/adder_4bit.vhdl:27]
+INFO: [Synth 8-638] synthesizing module 'oneBitAdder' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/onebitadder.vhdl:38]
+INFO: [Synth 8-256] done synthesizing module 'oneBitAdder' (0#1) [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/onebitadder.vhdl:38]
+INFO: [Synth 8-3491] module 'oneBitAdder' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/onebitadder.vhdl:31' bound to instance 'FA1' of component 'onebitadder' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/adder_4bit.vhdl:28]
+INFO: [Synth 8-3491] module 'oneBitAdder' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/onebitadder.vhdl:31' bound to instance 'FA2' of component 'onebitadder' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/adder_4bit.vhdl:29]
+INFO: [Synth 8-3491] module 'oneBitAdder' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/onebitadder.vhdl:31' bound to instance 'FA3' of component 'onebitadder' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/adder_4bit.vhdl:30]
+INFO: [Synth 8-256] done synthesizing module 'adder4' (0#1) [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/adder_4bit.vhdl:14]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'FF_i' of component 'enardFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counter_4bit.vhdl:46]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'FF_i' of component 'enardFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counter_4bit.vhdl:46]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'FF_i' of component 'enardFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counter_4bit.vhdl:46]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'FF_i' of component 'enardFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counter_4bit.vhdl:46]
+INFO: [Synth 8-256] done synthesizing module 'counter4' (0#1) [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counter_4bit.vhdl:13]
+INFO: [Synth 8-3491] module 'counter4' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counter_4bit.vhdl:4' bound to instance 'C_MY' of component 'counter4' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/lab3_trafficLightController.vhdl:163]
+INFO: [Synth 8-3491] module 'counter4' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counter_4bit.vhdl:4' bound to instance 'C_SG' of component 'counter4' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/lab3_trafficLightController.vhdl:171]
+INFO: [Synth 8-3491] module 'counter4' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counter_4bit.vhdl:4' bound to instance 'C_SY' of component 'counter4' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/lab3_trafficLightController.vhdl:179]
+	Parameter bit_width bound to: 4 - type: integer 
+INFO: [Synth 8-3491] module 'comparator_nbit' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/comparator_nbit.vhdl:4' bound to instance 'CMP_MG' of component 'comparator_nbit' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/lab3_trafficLightController.vhdl:188]
+INFO: [Synth 8-638] synthesizing module 'comparator_nbit' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/comparator_nbit.vhdl:14]
+	Parameter bit_width bound to: 4 - type: integer 
+INFO: [Synth 8-3491] module 'oneBitComparator' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/oneBitComparator.vhdl:31' bound to instance 'comp_i' of component 'oneBitComparator' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/comparator_nbit.vhdl:35]
+INFO: [Synth 8-638] synthesizing module 'oneBitComparator' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/oneBitComparator.vhdl:38]
+INFO: [Synth 8-256] done synthesizing module 'oneBitComparator' (0#1) [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/oneBitComparator.vhdl:38]
+INFO: [Synth 8-3491] module 'oneBitComparator' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/oneBitComparator.vhdl:31' bound to instance 'comp_i' of component 'oneBitComparator' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/comparator_nbit.vhdl:35]
+INFO: [Synth 8-3491] module 'oneBitComparator' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/oneBitComparator.vhdl:31' bound to instance 'comp_i' of component 'oneBitComparator' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/comparator_nbit.vhdl:35]
+INFO: [Synth 8-3491] module 'oneBitComparator' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/oneBitComparator.vhdl:31' bound to instance 'comp_i' of component 'oneBitComparator' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/comparator_nbit.vhdl:35]
+INFO: [Synth 8-256] done synthesizing module 'comparator_nbit' (0#1) [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/comparator_nbit.vhdl:14]
+	Parameter bit_width bound to: 4 - type: integer 
+INFO: [Synth 8-3491] module 'comparator_nbit' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/comparator_nbit.vhdl:4' bound to instance 'CMP_MY' of component 'comparator_nbit' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/lab3_trafficLightController.vhdl:196]
+	Parameter bit_width bound to: 4 - type: integer 
+INFO: [Synth 8-3491] module 'comparator_nbit' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/comparator_nbit.vhdl:4' bound to instance 'CMP_SG' of component 'comparator_nbit' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/lab3_trafficLightController.vhdl:204]
+	Parameter bit_width bound to: 4 - type: integer 
+INFO: [Synth 8-3491] module 'comparator_nbit' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/comparator_nbit.vhdl:4' bound to instance 'CMP_SY' of component 'comparator_nbit' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/lab3_trafficLightController.vhdl:212]
+INFO: [Synth 8-3491] module 'hex_bcd_decoder' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/hexBcdDecoder.vhdl:5' bound to instance 'BCD_DEC' of component 'hex_bcd_decoder' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/lab3_trafficLightController.vhdl:223]
+INFO: [Synth 8-638] synthesizing module 'hex_bcd_decoder' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/hexBcdDecoder.vhdl:13]
+INFO: [Synth 8-256] done synthesizing module 'hex_bcd_decoder' (0#1) [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/hexBcdDecoder.vhdl:13]
+INFO: [Synth 8-256] done synthesizing module 'lab3_trafficLightController' (0#1) [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/lab3_trafficLightController.vhdl:22]
+INFO: [Synth 8-3491] module 'sevenSeg' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/sevenSeg.vhdl:4' bound to instance 'display' of component 'sevenSeg' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_topLevel.vhdl:131]
+INFO: [Synth 8-638] synthesizing module 'sevenSeg' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/sevenSeg.vhdl:15]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'FF' of component 'enardFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/sevenSeg.vhdl:43]
+INFO: [Synth 8-3491] module 'dec_7seg' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/dec_7seg.vhdl:30' bound to instance 'DEC' of component 'dec_7seg' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/sevenSeg.vhdl:62]
+INFO: [Synth 8-638] synthesizing module 'dec_7seg' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/dec_7seg.vhdl:36]
+INFO: [Synth 8-226] default block is never used [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/dec_7seg.vhdl:41]
+INFO: [Synth 8-256] done synthesizing module 'dec_7seg' (0#1) [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/dec_7seg.vhdl:36]
+INFO: [Synth 8-256] done synthesizing module 'sevenSeg' (0#1) [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/sevenSeg.vhdl:15]
+INFO: [Synth 8-3491] module 'project_uart_control' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_uart_control.vhdl:11' bound to instance 'uartFsm' of component 'project_uart_control' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_topLevel.vhdl:142]
+INFO: [Synth 8-638] synthesizing module 'project_uart_control' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_uart_control.vhdl:25]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'syncA_ff' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_uart_control.vhdl:82]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'syncB_ff' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_uart_control.vhdl:85]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'syncA_ff' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_uart_control.vhdl:82]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'syncB_ff' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_uart_control.vhdl:85]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'saved_ff' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_uart_control.vhdl:94]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'saved_ff' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_uart_control.vhdl:94]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'ff_s0' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_uart_control.vhdl:116]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'ff_s' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_uart_control.vhdl:122]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'ff_s' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_uart_control.vhdl:122]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'ff_s' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_uart_control.vhdl:122]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'ff_s' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_uart_control.vhdl:122]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'ff_s' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_uart_control.vhdl:122]
+	Parameter bit_width bound to: 3 - type: integer 
+INFO: [Synth 8-3491] module 'counterN_clr' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counterN_clr.vhdl:4' bound to instance 'idxCounter' of component 'counterN_clr' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_uart_control.vhdl:128]
+INFO: [Synth 8-638] synthesizing module 'counterN_clr' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counterN_clr.vhdl:13]
+	Parameter bit_width bound to: 3 - type: integer 
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'ff_i' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counterN_clr.vhdl:39]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'ff_i' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counterN_clr.vhdl:39]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'ff_i' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counterN_clr.vhdl:39]
+INFO: [Synth 8-256] done synthesizing module 'counterN_clr' (0#1) [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counterN_clr.vhdl:13]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'invert_ff' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_uart_control.vhdl:139]
+INFO: [Synth 8-3491] module 'mux8_nBit' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/mux8_nBit.vhdl:5' bound to instance 'mainMux' of component 'mux8_nBit' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_uart_control.vhdl:146]
+INFO: [Synth 8-638] synthesizing module 'mux8_nBit' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/mux8_nBit.vhdl:15]
+	Parameter bit_width bound to: 8 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'mux8_nBit' (0#1) [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/mux8_nBit.vhdl:15]
+INFO: [Synth 8-3491] module 'mux8_nBit' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/mux8_nBit.vhdl:5' bound to instance 'sideMux' of component 'mux8_nBit' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_uart_control.vhdl:153]
+INFO: [Synth 8-3491] module 'mux8_nBit' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/mux8_nBit.vhdl:5' bound to instance 'byteMux' of component 'mux8_nBit' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_uart_control.vhdl:160]
+INFO: [Synth 8-256] done synthesizing module 'project_uart_control' (0#1) [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_uart_control.vhdl:25]
+INFO: [Synth 8-3491] module 'project_uart' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_uart.vhdl:8' bound to instance 'uart' of component 'project_uart' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_topLevel.vhdl:155]
+INFO: [Synth 8-638] synthesizing module 'project_uart' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_uart.vhdl:23]
+	Parameter bit_width bound to: 8 - type: integer 
+INFO: [Synth 8-3491] module 'register_nBit' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/registerParallel_nBit.vhdl:14' bound to instance 'sccr' of component 'register_nBit' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_uart.vhdl:102]
+INFO: [Synth 8-638] synthesizing module 'register_nBit' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/registerParallel_nBit.vhdl:25]
+	Parameter bit_width bound to: 8 - type: integer 
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'b_i' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/registerParallel_nBit.vhdl:37]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'b_i' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/registerParallel_nBit.vhdl:37]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'b_i' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/registerParallel_nBit.vhdl:37]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'b_i' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/registerParallel_nBit.vhdl:37]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'b_i' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/registerParallel_nBit.vhdl:37]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'b_i' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/registerParallel_nBit.vhdl:37]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'b_i' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/registerParallel_nBit.vhdl:37]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'b_i' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/registerParallel_nBit.vhdl:37]
+INFO: [Synth 8-256] done synthesizing module 'register_nBit' (0#1) [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/registerParallel_nBit.vhdl:25]
+INFO: [Synth 8-3491] module 'baudRate100Mhz' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/baudRateGen_100Mhz.vhdl:4' bound to instance 'baud' of component 'baudRate100Mhz' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_uart.vhdl:112]
+INFO: [Synth 8-638] synthesizing module 'baudRate100Mhz' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/baudRateGen_100Mhz.vhdl:14]
+	Parameter bit_width bound to: 16 - type: integer 
+INFO: [Synth 8-3491] module 'mux8_nBit' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/mux8_nBit.vhdl:5' bound to instance 'm' of component 'mux8_nBit' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/baudRateGen_100Mhz.vhdl:60]
+INFO: [Synth 8-638] synthesizing module 'mux8_nBit__parameterized2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/mux8_nBit.vhdl:15]
+	Parameter bit_width bound to: 16 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'mux8_nBit__parameterized2' (0#1) [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/mux8_nBit.vhdl:15]
+	Parameter bit_width bound to: 16 - type: integer 
+INFO: [Synth 8-3491] module 'comparator_nbit' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/comparator_nbit.vhdl:4' bound to instance 'comp8' of component 'comparator_nBit' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/baudRateGen_100Mhz.vhdl:75]
+INFO: [Synth 8-638] synthesizing module 'comparator_nbit__parameterized1' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/comparator_nbit.vhdl:14]
+	Parameter bit_width bound to: 16 - type: integer 
+INFO: [Synth 8-3491] module 'oneBitComparator' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/oneBitComparator.vhdl:31' bound to instance 'comp_i' of component 'oneBitComparator' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/comparator_nbit.vhdl:35]
+INFO: [Synth 8-3491] module 'oneBitComparator' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/oneBitComparator.vhdl:31' bound to instance 'comp_i' of component 'oneBitComparator' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/comparator_nbit.vhdl:35]
+INFO: [Synth 8-3491] module 'oneBitComparator' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/oneBitComparator.vhdl:31' bound to instance 'comp_i' of component 'oneBitComparator' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/comparator_nbit.vhdl:35]
+INFO: [Synth 8-3491] module 'oneBitComparator' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/oneBitComparator.vhdl:31' bound to instance 'comp_i' of component 'oneBitComparator' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/comparator_nbit.vhdl:35]
+INFO: [Synth 8-3491] module 'oneBitComparator' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/oneBitComparator.vhdl:31' bound to instance 'comp_i' of component 'oneBitComparator' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/comparator_nbit.vhdl:35]
+INFO: [Synth 8-3491] module 'oneBitComparator' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/oneBitComparator.vhdl:31' bound to instance 'comp_i' of component 'oneBitComparator' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/comparator_nbit.vhdl:35]
+INFO: [Synth 8-3491] module 'oneBitComparator' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/oneBitComparator.vhdl:31' bound to instance 'comp_i' of component 'oneBitComparator' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/comparator_nbit.vhdl:35]
+INFO: [Synth 8-3491] module 'oneBitComparator' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/oneBitComparator.vhdl:31' bound to instance 'comp_i' of component 'oneBitComparator' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/comparator_nbit.vhdl:35]
+INFO: [Synth 8-3491] module 'oneBitComparator' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/oneBitComparator.vhdl:31' bound to instance 'comp_i' of component 'oneBitComparator' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/comparator_nbit.vhdl:35]
+INFO: [Synth 8-3491] module 'oneBitComparator' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/oneBitComparator.vhdl:31' bound to instance 'comp_i' of component 'oneBitComparator' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/comparator_nbit.vhdl:35]
+INFO: [Synth 8-3491] module 'oneBitComparator' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/oneBitComparator.vhdl:31' bound to instance 'comp_i' of component 'oneBitComparator' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/comparator_nbit.vhdl:35]
+INFO: [Synth 8-3491] module 'oneBitComparator' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/oneBitComparator.vhdl:31' bound to instance 'comp_i' of component 'oneBitComparator' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/comparator_nbit.vhdl:35]
+INFO: [Synth 8-3491] module 'oneBitComparator' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/oneBitComparator.vhdl:31' bound to instance 'comp_i' of component 'oneBitComparator' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/comparator_nbit.vhdl:35]
+INFO: [Synth 8-3491] module 'oneBitComparator' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/oneBitComparator.vhdl:31' bound to instance 'comp_i' of component 'oneBitComparator' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/comparator_nbit.vhdl:35]
+INFO: [Synth 8-3491] module 'oneBitComparator' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/oneBitComparator.vhdl:31' bound to instance 'comp_i' of component 'oneBitComparator' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/comparator_nbit.vhdl:35]
+INFO: [Synth 8-3491] module 'oneBitComparator' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/oneBitComparator.vhdl:31' bound to instance 'comp_i' of component 'oneBitComparator' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/comparator_nbit.vhdl:35]
+INFO: [Synth 8-256] done synthesizing module 'comparator_nbit__parameterized1' (0#1) [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/comparator_nbit.vhdl:14]
+	Parameter bit_width bound to: 16 - type: integer 
+INFO: [Synth 8-3491] module 'counterN_clr' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counterN_clr.vhdl:4' bound to instance 'count8' of component 'counterN_clr' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/baudRateGen_100Mhz.vhdl:85]
+INFO: [Synth 8-638] synthesizing module 'counterN_clr__parameterized1' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counterN_clr.vhdl:13]
+	Parameter bit_width bound to: 16 - type: integer 
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'ff_i' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counterN_clr.vhdl:39]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'ff_i' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counterN_clr.vhdl:39]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'ff_i' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counterN_clr.vhdl:39]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'ff_i' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counterN_clr.vhdl:39]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'ff_i' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counterN_clr.vhdl:39]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'ff_i' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counterN_clr.vhdl:39]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'ff_i' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counterN_clr.vhdl:39]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'ff_i' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counterN_clr.vhdl:39]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'ff_i' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counterN_clr.vhdl:39]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'ff_i' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counterN_clr.vhdl:39]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'ff_i' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counterN_clr.vhdl:39]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'ff_i' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counterN_clr.vhdl:39]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'ff_i' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counterN_clr.vhdl:39]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'ff_i' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counterN_clr.vhdl:39]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'ff_i' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counterN_clr.vhdl:39]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'ff_i' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counterN_clr.vhdl:39]
+INFO: [Synth 8-256] done synthesizing module 'counterN_clr__parameterized1' (0#1) [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counterN_clr.vhdl:13]
+INFO: [Synth 8-3491] module 'enARdFF_2' declared at 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/enARdFF_2.vhdl:31' bound to instance 'tickFF' of component 'enARdFF_2' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/baudRateGen_100Mhz.vhdl:95]
+INFO: [Common 17-14] Message 'Synth 8-3491' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+	Parameter bit_width bound to: 3 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'baudRate100Mhz' (0#1) [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/baudRateGen_100Mhz.vhdl:14]
+INFO: [Synth 8-638] synthesizing module 'project_uartRx' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_uartRx.vhdl:18]
+INFO: [Synth 8-638] synthesizing module 'counter3_ld' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counter3_ld.vhdl:15]
+INFO: [Synth 8-256] done synthesizing module 'counter3_ld' (0#1) [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counter3_ld.vhdl:15]
+INFO: [Synth 8-638] synthesizing module 'counter4_clr' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counter4_clr.vhdl:14]
+INFO: [Synth 8-256] done synthesizing module 'counter4_clr' (0#1) [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counter4_clr.vhdl:14]
+	Parameter bit_width bound to: 4 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'project_uartRx_control' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_uartRx_control.vhdl:16]
+INFO: [Synth 8-256] done synthesizing module 'project_uartRx_control' (0#1) [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_uartRx_control.vhdl:16]
+	Parameter bit_width bound to: 8 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'shiftRegisterSerial' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/shiftRegisterSerial_nbit.vhdl:25]
+	Parameter bit_width bound to: 8 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'shiftRegisterSerial' (0#1) [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/shiftRegisterSerial_nbit.vhdl:25]
+	Parameter bit_width bound to: 8 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'project_uartRx' (0#1) [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_uartRx.vhdl:18]
+INFO: [Synth 8-638] synthesizing module 'project_uartTx' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_uartTx.vhdl:19]
+	Parameter bit_width bound to: 8 - type: integer 
+	Parameter bit_width bound to: 4 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'counterN_clr__parameterized4' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counterN_clr.vhdl:13]
+	Parameter bit_width bound to: 4 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'counterN_clr__parameterized4' (0#1) [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/components/counterN_clr.vhdl:13]
+INFO: [Synth 8-638] synthesizing module 'project_uartTx_control' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_uartTx_control.vhdl:18]
+INFO: [Synth 8-256] done synthesizing module 'project_uartTx_control' (0#1) [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_uartTx_control.vhdl:18]
+INFO: [Synth 8-256] done synthesizing module 'project_uartTx' (0#1) [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_uartTx.vhdl:19]
+INFO: [Synth 8-638] synthesizing module 'uartAddressDecoder' [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/uartAddressDecoder.vhdl:27]
+	Parameter bit_width bound to: 8 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'uartAddressDecoder' (0#1) [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/uartAddressDecoder.vhdl:27]
+INFO: [Synth 8-256] done synthesizing module 'project_uart' (0#1) [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_uart.vhdl:23]
+INFO: [Synth 8-256] done synthesizing module 'project_topLevel' (0#1) [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_topLevel.vhdl:24]
+WARNING: [Synth 8-7129] Port i_state[0] in module project_uart_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port i_IRQ in module project_uart_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port i_data[5] in module project_uart_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port i_data[4] in module project_uart_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port i_data[3] in module project_uart_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port i_data[2] in module project_uart_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port i_data[1] in module project_uart_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port i_data[0] in module project_uart_control is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:22 ; elapsed = 00:00:25 . Memory (MB): peak = 1400.836 ; gain = 34.754
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:23 ; elapsed = 00:00:26 . Memory (MB): peak = 1400.836 ; gain = 34.754
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:23 ; elapsed = 00:00:26 . Memory (MB): peak = 1400.836 ; gain = 34.754
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.046 . Memory (MB): peak = 1400.836 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/pin_map.xdc]
+Finished Parsing XDC File [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/pin_map.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/pin_map.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/project_topLevel_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/project_topLevel_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1485.320 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.023 . Memory (MB): peak = 1485.320 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:44 ; elapsed = 00:00:50 . Memory (MB): peak = 1485.320 ; gain = 119.238
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:45 ; elapsed = 00:00:50 . Memory (MB): peak = 1485.320 ; gain = 119.238
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:45 ; elapsed = 00:00:50 . Memory (MB): peak = 1485.320 ; gain = 119.238
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'int_currentState_reg' in module 'debouncer'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 iSTATE1 |                              001 |                               00
+                 iSTATE0 |                              010 |                               01
+*
+                  iSTATE |                              100 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'int_currentState_reg' using encoding 'one-hot' in module 'debouncer'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:47 ; elapsed = 00:00:54 . Memory (MB): peak = 1485.320 ; gain = 119.238
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input    7 Bit       Adders := 1     
+	   2 Input    3 Bit       Adders := 6     
++---XORs : 
+	   2 Input      1 Bit         XORs := 69    
++---Registers : 
+	                7 Bit    Registers := 1     
+	                3 Bit    Registers := 6     
+	                1 Bit    Registers := 133   
++---Muxes : 
+	   2 Input    8 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 4     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7129] Port i_state[0] in module project_uart_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port i_IRQ in module project_uart_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port i_data[5] in module project_uart_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port i_data[4] in module project_uart_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port i_data[3] in module project_uart_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port i_data[2] in module project_uart_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port i_data[1] in module project_uart_control is either unconnected or has no load
+WARNING: [Synth 8-7129] Port i_data[0] in module project_uart_control is either unconnected or has no load
+WARNING: [Synth 8-3332] Sequential element (deb/FSM_onehot_int_currentState_reg[1]) is unused and will be removed from module project_topLevel.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:57 ; elapsed = 00:01:06 . Memory (MB): peak = 1485.320 ; gain = 119.238
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:12 ; elapsed = 00:01:21 . Memory (MB): peak = 1485.320 ; gain = 119.238
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:13 ; elapsed = 00:01:22 . Memory (MB): peak = 1485.320 ; gain = 119.238
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:13 ; elapsed = 00:01:22 . Memory (MB): peak = 1485.320 ; gain = 119.238
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:25 ; elapsed = 00:01:34 . Memory (MB): peak = 1485.320 ; gain = 119.238
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:25 ; elapsed = 00:01:34 . Memory (MB): peak = 1485.320 ; gain = 119.238
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:25 ; elapsed = 00:01:34 . Memory (MB): peak = 1485.320 ; gain = 119.238
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:25 ; elapsed = 00:01:34 . Memory (MB): peak = 1485.320 ; gain = 119.238
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:25 ; elapsed = 00:01:34 . Memory (MB): peak = 1485.320 ; gain = 119.238
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:25 ; elapsed = 00:01:34 . Memory (MB): peak = 1485.320 ; gain = 119.238
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-----+------+
+|      |Cell |Count |
++------+-----+------+
+|1     |BUFG |     1|
+|2     |LUT1 |    12|
+|3     |LUT2 |    33|
+|4     |LUT3 |    38|
+|5     |LUT4 |    35|
+|6     |LUT5 |    25|
+|7     |LUT6 |    20|
+|8     |FDCE |    85|
+|9     |FDRE |    36|
+|10    |IBUF |    12|
+|11    |OBUF |    22|
++------+-----+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:25 ; elapsed = 00:01:34 . Memory (MB): peak = 1485.320 ; gain = 119.238
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 10 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:56 ; elapsed = 00:01:26 . Memory (MB): peak = 1485.320 ; gain = 34.754
+Synthesis Optimization Complete : Time (s): cpu = 00:01:25 ; elapsed = 00:01:34 . Memory (MB): peak = 1485.320 ; gain = 119.238
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 1485.320 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1485.320 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete, checksum: 5979c953
+INFO: [Common 17-83] Releasing license: Synthesis
+179 Infos, 18 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:36 ; elapsed = 00:01:59 . Memory (MB): peak = 1485.320 ; gain = 119.238
+INFO: [Common 17-1381] The checkpoint 'C:/Desktop/MyNotes/uOttawa/Year_4/Digital_System_II/Labs/ceg3155-2026f/project-mt_thingies/project_1/project_1.runs/synth_1/project_topLevel.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file project_topLevel_utilization_synth.rpt -pb project_topLevel_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Wed Dec  9 21:04:37 2026...

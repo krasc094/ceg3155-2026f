@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 990 670" width="990" height="670" font-family="Arial, Helvetica, sans-serif" font-size="14">
+<defs>
+<style>
+.w { fill: none; stroke: black; stroke-width: 1.4; }
+.b { fill: none; stroke: black; stroke-width: 3; }
+.g { fill: white; stroke: black; stroke-width: 1.4; }
+.bx { fill: #f3f4f8; stroke: black; stroke-width: 1.4; }
+.net { font-size: 16px; fill: #1f4fbf; font-style: italic; }
+.io { font-weight: bold; font-size: 17px; }
+.ttl { font-weight: bold; font-size: 18px; }
+.sub { font-size: 14px; fill: #555; }
+.pin { font-size: 14px; }
+.eq { font-size: 16px; }
+</style>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#000"/></marker>
+</defs>
+<rect width="990" height="670" fill="white"/>
+<polyline points="85,35 138,35" class="w"/>
+<text x="81" y="40" class="net" text-anchor="end">y₁</text>
+<polyline points="85,65 138,65" class="w"/>
+<text x="81" y="70" class="net" text-anchor="end">y₀</text>
+<path d="M130,20 Q150,50 130,80 Q180,80 205,50 Q180,20 130,20 Z" class="g"/>
+<circle cx="209" cy="50" r="4" class="g"/>
+<polyline points="213,50 260,50" class="w" marker-end="url(#ar)"/>
+<text x="264" y="56" class="io" text-anchor="start">poll</text>
+<polyline points="515,32 560,32" class="w"/>
+<text x="511" y="37" class="net" text-anchor="end">poll</text>
+<polyline points="515,50 560,50" class="w"/>
+<text x="511" y="55" class="net" text-anchor="end"><tspan text-decoration="overline">sending</tspan></text>
+<polyline points="515,68 560,68" class="w"/>
+<text x="511" y="73" class="net" text-anchor="end">change</text>
+<path d="M560,20 H580 A30,30 0 0 1 580,80 H560 Z" class="g"/>
+<polyline points="610,50 660,50" class="w" marker-end="url(#ar)"/>
+<text x="664" y="56" class="io" text-anchor="start">start</text>
+<polyline points="85,165 138,165" class="w"/>
+<text x="81" y="170" class="net" text-anchor="end">poll</text>
+<polyline points="85,195 138,195" class="w"/>
+<text x="81" y="200" class="net" text-anchor="end">RDRF</text>
+<path d="M130,150 H150 A30,30 0 0 1 150,210 H130 Z" class="g"/>
+<rect x="290" y="155" width="110" height="110" class="bx"/>
+<text x="345.0" y="147" class="ttl" text-anchor="middle">enARdFF_2</text>
+<text x="298" y="185" class="pin" text-anchor="start">D</text>
+<text x="298" y="215" class="pin" text-anchor="start">en</text>
+<polyline points="290,233 300,240 290,247" class="w"/>
+<text x="304" y="245" class="pin" text-anchor="start">clk</text>
+<text x="392" y="185" class="pin" text-anchor="end">Q</text>
+<text x="392" y="245" class="pin" text-anchor="end">Q&#772;</text>
+<polyline points="250,210 290,210" class="w" marker-end="url(#ar)"/>
+<text x="246" y="215" class="net" text-anchor="end">1</text>
+<polyline points="250,240 290,240" class="w" marker-end="url(#ar)"/>
+<text x="246" y="245" class="net" text-anchor="end">GClock</text>
+<polyline points="180,180 230,180 230,180 290,180" class="w" marker-end="url(#ar)"/>
+<text x="240" y="172" class="net" text-anchor="start">Y₁</text>
+<polyline points="400,180 440,180" class="w" marker-end="url(#ar)"/>
+<text x="444" y="186" class="io" text-anchor="start">y₁</text>
+<text x="444" y="204" class="sub" text-anchor="start">(Read)</text>
+<polyline points="610,150 640,150" class="w"/>
+<text x="606" y="155" class="net" text-anchor="end">poll</text>
+<polyline points="610,170 640,170" class="w"/>
+<text x="606" y="175" class="net" text-anchor="end"><tspan text-decoration="overline">RDRF</tspan></text>
+<polyline points="610,190 640,190" class="w"/>
+<text x="606" y="195" class="net" text-anchor="end">sending</text>
+<polyline points="610,210 640,210" class="w"/>
+<text x="606" y="215" class="net" text-anchor="end">TDRE</text>
+<path d="M640,140 H665 A40,40 0 0 1 665,220 H640 Z" class="g"/>
+<rect x="790" y="155" width="110" height="110" class="bx"/>
+<text x="845.0" y="147" class="ttl" text-anchor="middle">enARdFF_2</text>
+<text x="798" y="185" class="pin" text-anchor="start">D</text>
+<text x="798" y="215" class="pin" text-anchor="start">en</text>
+<polyline points="790,233 800,240 790,247" class="w"/>
+<text x="804" y="245" class="pin" text-anchor="start">clk</text>
+<text x="892" y="185" class="pin" text-anchor="end">Q</text>
+<text x="892" y="245" class="pin" text-anchor="end">Q&#772;</text>
+<polyline points="750,210 790,210" class="w" marker-end="url(#ar)"/>
+<text x="746" y="215" class="net" text-anchor="end">1</text>
+<polyline points="750,240 790,240" class="w" marker-end="url(#ar)"/>
+<text x="746" y="245" class="net" text-anchor="end">GClock</text>
+<polyline points="705,180 790,180" class="w" marker-end="url(#ar)"/>
+<text x="722" y="172" class="net" text-anchor="start">Y₀</text>
+<polyline points="900,180 930,180" class="w" marker-end="url(#ar)"/>
+<text x="934" y="186" class="io" text-anchor="start">y₀</text>
+<text x="934" y="204" class="sub" text-anchor="start">(Write)</text>
+<polyline points="85,345 138,345" class="w"/>
+<text x="81" y="350" class="net" text-anchor="end">y₀</text>
+<polyline points="85,375 138,375" class="w"/>
+<text x="81" y="380" class="net" text-anchor="end">last</text>
+<path d="M130,330 H150 A30,30 0 0 1 150,390 H130 Z" class="g"/>
+<circle cx="184" cy="360" r="4" class="g"/>
+<polyline points="188,360 240,360 240,375 268,375" class="w"/>
+<polyline points="215,405 268,405" class="w"/>
+<text x="211" y="410" class="net" text-anchor="end">sending</text>
+<path d="M260,360 H280 A30,30 0 0 1 280,420 H260 Z" class="g"/>
+<polyline points="310,390 345,390 345,390 378,390" class="w"/>
+<polyline points="325,350 345,350 345,360 378,360" class="w"/>
+<text x="321" y="355" class="net" text-anchor="end">start</text>
+<path d="M370,345 Q390,375 370,405 Q420,405 445,375 Q420,345 370,345 Z" class="g"/>
+<rect x="510" y="350" width="110" height="110" class="bx"/>
+<text x="565.0" y="342" class="ttl" text-anchor="middle">enARdFF_2</text>
+<text x="518" y="380" class="pin" text-anchor="start">D</text>
+<text x="518" y="410" class="pin" text-anchor="start">en</text>
+<polyline points="510,428 520,435 510,442" class="w"/>
+<text x="524" y="440" class="pin" text-anchor="start">clk</text>
+<text x="612" y="380" class="pin" text-anchor="end">Q</text>
+<text x="612" y="440" class="pin" text-anchor="end">Q&#772;</text>
+<polyline points="470,405 510,405" class="w" marker-end="url(#ar)"/>
+<text x="466" y="410" class="net" text-anchor="end">1</text>
+<polyline points="470,435 510,435" class="w" marker-end="url(#ar)"/>
+<text x="466" y="440" class="net" text-anchor="end">GClock</text>
+<polyline points="445,375 480,375 510,375" class="w" marker-end="url(#ar)"/>
+<polyline points="620,375 660,375" class="w" marker-end="url(#ar)"/>
+<text x="664" y="381" class="io" text-anchor="start">sending</text>
+<rect x="510" y="505" width="110" height="110" class="bx"/>
+<text x="565.0" y="497" class="ttl" text-anchor="middle">enARdFF_2</text>
+<text x="518" y="535" class="pin" text-anchor="start">D</text>
+<text x="518" y="565" class="pin" text-anchor="start">en</text>
+<polyline points="510,583 520,590 510,597" class="w"/>
+<text x="524" y="595" class="pin" text-anchor="start">clk</text>
+<text x="612" y="535" class="pin" text-anchor="end">Q</text>
+<text x="612" y="595" class="pin" text-anchor="end">Q&#772;</text>
+<polyline points="470,560 510,560" class="w" marker-end="url(#ar)"/>
+<text x="466" y="565" class="net" text-anchor="end">y₁</text>
+<polyline points="470,590 510,590" class="w" marker-end="url(#ar)"/>
+<text x="466" y="595" class="net" text-anchor="end">GClock</text>
+<polyline points="430,530 510,530" class="w" marker-end="url(#ar)"/>
+<text x="426" y="535" class="net" text-anchor="end"><tspan text-decoration="overline">invert</tspan></text>
+<polyline points="620,530 660,530" class="w" marker-end="url(#ar)"/>
+<text x="664" y="536" class="io" text-anchor="start">invert</text>
+<text x="20" y="655" class="eq" text-anchor="start">Y₁ = poll·RDRF&#160;&#160;&#160;Y₀ = poll·<tspan text-decoration="overline">RDRF</tspan>·sending·TDRE&#160;&#160;&#160;sending⁺ = start + sending·<tspan text-decoration="overline">y₀·last</tspan>&#160;&#160;&#160;poll = <tspan text-decoration="overline">y₁ + y₀</tspan></text>
+</svg>

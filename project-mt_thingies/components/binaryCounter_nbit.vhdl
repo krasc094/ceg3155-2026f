@@ -1,8 +1,9 @@
 -- == PARAMETRIC BINARY COUNTER
+-- asynchronous reset
 -- deps: tFF
 library ieee;
 use ieee.std_logic_1164.all;
-entity binaryCounter_nbit is
+entity binaryCounter_nBit is
 generic ( bit_width : integer := 16 ) ;
   port(
     i_clock : in std_logic; 
@@ -10,9 +11,9 @@ generic ( bit_width : integer := 16 ) ;
     i_resetLow : in std_logic;
     o_count : out std_logic_vector(bit_width-1 downto 0)
   );
-end binaryCounter_nbit;
+end binaryCounter_nBit;
 
-architecture structural of binaryCounter_nbit is
+architecture structural of binaryCounter_nBit is
   component tFF IS
     port (
       i_t		: in	std_logic;
