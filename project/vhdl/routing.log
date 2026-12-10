@@ -59,6 +59,18 @@ Info:     Constraining 'BCD2[2]' to site 'IOB_X0Y66'
 Info:     Tile 'LIOB33_X0Y65'
 Info:     Constraining 'BCD2[3]' to site 'IOB_X0Y64'
 Info:     Tile 'LIOB33_X0Y63'
+Info:     Constraining 'MSTL[0]' to site 'IOB_X0Y80'
+Info:     Tile 'LIOB33_X0Y79'
+Info:     Constraining 'MSTL[1]' to site 'IOB_X0Y119'
+Info:     Tile 'LIOB33_X0Y119'
+Info:     Constraining 'MSTL[2]' to site 'IOB_X0Y78'
+Info:     Tile 'LIOB33_X0Y77'
+Info:     Constraining 'SSTL[0]' to site 'IOB_X0Y99'
+Info:     Tile 'LIOB33_SING_X0Y99'
+Info:     Constraining 'SSTL[1]' to site 'IOB_X0Y90'
+Info:     Tile 'LIOB33_X0Y89'
+Info:     Constraining 'SSTL[2]' to site 'IOB_X0Y77'
+Info:     Tile 'LIOB33_X0Y77'
 Info:     Constraining 'SW1[0]' to site 'IOB_X0Y101'
 Info:     Tile 'LIOB33_X0Y101'
 Info:     Constraining 'SW1[1]' to site 'IOB_X0Y93'
@@ -106,4 +118,431 @@ Info: Generating input buffer for '$iopadmap$project_topLevel.SW2_2'
 Info: Generating input buffer for '$iopadmap$project_topLevel.SW2_3'
 Info:     Created 29 PAD cells from:
 Info:             29x PAD
-ERROR: port MSTL[0] of type PAD has no IOSTANDARD property0 warnings, 1 error
+Info: Preparing clocking...
+Info: Packing constants..
+Info: Packing cfg...
+Info: Packing PLLs...
+Info: Packing Gigabit Transceivers..
+Info: Packing global buffers...
+Info:     Constrained BUFGCTRL '$auto$clkbufmap.cc:261:execute$4475' to bel 'BUFGCTRL_X0Y16/BUFGCTRL' based on dedicated routing
+Info: Packing MUX[789]s..
+Info: Packing carries..
+Info:    Grouped 0 MUXCYs and 0 XORCYs into 0 chains.
+Info:    Blasted 0 non-chain MUXCYs and 0 non-chain XORCYs to soft logic
+Info: Packing LUTs..
+Info:     Created 90 SLICE_LUTX cells from:
+Info:             21x LUT1
+Info:             24x LUT2
+Info:             15x LUT3
+Info:              7x LUT4
+Info:              8x LUT5
+Info:             15x LUT6
+Info: Packing DRAM..
+Info:    Transformed 0 tied-low DRAM address inputs to be tied-high
+Info: Packing BRAM..
+Info: Packing DSPs..
+Info: Packing flipflops..
+Info:     Created 47 SLICE_FFX cells from:
+Info:             20x FDCE
+Info:             27x FDRE
+Info:     Created 7 SELMUX2_1 cells from:
+Info:              5x MUXF7
+Info:              2x MUXF8
+Info: Constrained 47 LUTFF pairs.
+
+Info: Annotating ports with timing budgets for target frequency 100.00 MHz
+Info: Checksum: 0x06c6851a
+
+Info: Device utilisation:
+Info: 	          SLICE_LUTX:    90/126800     0%
+Info: 	           SLICE_FFX:    47/126800     0%
+Info: 	              CARRY4:     0/15850     0%
+Info: 	          PSEUDO_GND:     1/30932     0%
+Info: 	          PSEUDO_VCC:     1/30932     0%
+Info: 	               HARD0:     0/ 2376     0%
+Info: 	            RAMB18E1:     0/  270     0%
+Info: 	            FIFO18E1:     0/  135     0%
+Info: 	        RAMBFIFO36E1:     0/  135     0%
+Info: 	            RAMB36E1:     0/  135     0%
+Info: 	             DSP48E1:     0/  240     0%
+Info: 	                 PAD:    29/  630     4%
+Info: 	       IOB33M_OUTBUF:     0/  144     0%
+Info: 	       IOB33S_OUTBUF:     0/  144     0%
+Info: 	        IOB33_OUTBUF:    15/  300     5%
+Info: 	     IOB33M_INBUF_EN:     0/  144     0%
+Info: 	     IOB33S_INBUF_EN:     0/  144     0%
+Info: 	      IOB33_INBUF_EN:    14/  300     4%
+Info: 	IOB33M_TERM_OVERRIDE:     0/  144     0%
+Info: 	IOB33S_TERM_OVERRIDE:     0/  144     0%
+Info: 	 IOB33_TERM_OVERRIDE:     0/  300     0%
+Info: 	       PULL_OR_KEEP1:     0/  588     0%
+Info: 	            IDELAYE2:     0/  300     0%
+Info: 	        OLOGICE3_TFF:     0/  300     0%
+Info: 	      OLOGICE3_OUTFF:     0/  300     0%
+Info: 	       OLOGICE3_MISR:     0/  300     0%
+Info: 	           OSERDESE2:     0/  300     0%
+Info: 	        ILOGICE3_IFF:     0/  300     0%
+Info: 	ILOGICE3_ZHOLD_DELAY:     0/  300     0%
+Info: 	           ISERDESE2:     0/  300     0%
+Info: 	                BUFR:     0/   24     0%
+Info: 	               BUFIO:     0/   24     0%
+Info: 	          IDELAYCTRL:     0/    6     0%
+Info: 	            BUFGCTRL:     2/   32     6%
+Info: 	            PCIE_2_1:     0/    1     0%
+Info: 	               BSCAN:     0/    4     0%
+Info: 	                BUFG:     0/   32     0%
+Info: 	              BUFHCE:     0/   96     0%
+Info: 	            DCIRESET:     0/    1     0%
+Info: 	            DNA_PORT:     0/    1     0%
+Info: 	           EFUSE_USR:     0/    1     0%
+Info: 	           FRAME_ECC:     0/    1     0%
+Info: 	       GTPE2_CHANNEL:     0/    8     0%
+Info: 	        GTPE2_COMMON:     0/    2     0%
+Info: 	         IBUFDS_GTE2:     0/    4     0%
+Info: 	                ICAP:     0/    2     0%
+Info: 	            INVERTER:     0/  144     0%
+Info: 	          MMCME2_ADV:     0/    6     0%
+Info: 	        OLOGICE2_TFF:     0/  300     0%
+Info: 	      OLOGICE2_OUTFF:     0/  300     0%
+Info: 	           PLLE2_ADV:     0/    6     0%
+Info: 	           SELMUX2_1:     7/48750     0%
+Info: 	             STARTUP:     0/    1     0%
+Info: 	          USR_ACCESS:     0/    1     0%
+Info: 	              BUFFER:     0/   42     0%
+Info: 	        ILOGICE2_IFF:     0/  300     0%
+Info: 	       OLOGICE2_MISR:     0/  300     0%
+
+Info: Placed 59 cells based on constraints.
+Info: Creating initial analytic placement for 84 cells, random placement wirelen = 25051.
+Info:     at initial placer iter 0, wirelen = 933
+Info:     at initial placer iter 1, wirelen = 755
+Info:     at initial placer iter 2, wirelen = 753
+Info:     at initial placer iter 3, wirelen = 733
+Info: Running main analytical placer.
+Info:     at iteration #1, type ALL: wirelen solved = 733, spread = 1233, legal = 3027; time = 0.01s
+Info:     at iteration #2, type ALL: wirelen solved = 767, spread = 1197, legal = 2298; time = 0.01s
+Info:     at iteration #3, type ALL: wirelen solved = 773, spread = 1548, legal = 2498; time = 0.01s
+Info:     at iteration #4, type ALL: wirelen solved = 792, spread = 1099, legal = 2147; time = 0.01s
+Info:     at iteration #5, type ALL: wirelen solved = 811, spread = 1195, legal = 2157; time = 0.01s
+Info:     at iteration #6, type ALL: wirelen solved = 860, spread = 1232, legal = 1985; time = 0.01s
+Info:     at iteration #7, type ALL: wirelen solved = 899, spread = 1231, legal = 1739; time = 0.01s
+Info:     at iteration #8, type ALL: wirelen solved = 883, spread = 1166, legal = 1686; time = 0.01s
+Info:     at iteration #9, type ALL: wirelen solved = 918, spread = 1170, legal = 1625; time = 0.01s
+Info:     at iteration #10, type ALL: wirelen solved = 970, spread = 1114, legal = 1483; time = 0.01s
+Info:     at iteration #11, type ALL: wirelen solved = 959, spread = 1267, legal = 1597; time = 0.01s
+Info:     at iteration #12, type ALL: wirelen solved = 1035, spread = 1236, legal = 1574; time = 0.01s
+Info:     at iteration #13, type ALL: wirelen solved = 1070, spread = 1245, legal = 1495; time = 0.01s
+Info:     at iteration #14, type ALL: wirelen solved = 1111, spread = 1257, legal = 1478; time = 0.00s
+Info:     at iteration #15, type ALL: wirelen solved = 1111, spread = 1249, legal = 1496; time = 0.01s
+Info:     at iteration #16, type ALL: wirelen solved = 1106, spread = 1228, legal = 1471; time = 0.01s
+Info:     at iteration #17, type ALL: wirelen solved = 1142, spread = 1270, legal = 1485; time = 0.01s
+Info:     at iteration #18, type ALL: wirelen solved = 1180, spread = 1273, legal = 1459; time = 0.01s
+Info: HeAP Placer Time: 0.14s
+Info:   of which solving equations: 0.02s
+Info:   of which spreading cells: 0.05s
+Info:   of which strict legalisation: 0.01s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 15, wirelen = 1459
+Info:   at iteration #3: temp = 0.000000, timing cost = 14, wirelen = 1423 
+Info: SA placement time 0.01s
+
+Info: Max frequency for clock          'clkdiv_n14': 392.62 MHz (PASS at 100.00 MHz)
+Info: Max frequency for clock 'clkdiv.i_clk_100mhz': 130.01 MHz (PASS at 100.00 MHz)
+
+Info: Slack histogram:
+Info:  legend: * represents 1 endpoint(s)
+Info:          + represents [1,1) endpoint(s)
+Info: [  2308,   2677) |* 
+Info: [  2677,   3046) | 
+Info: [  3046,   3415) | 
+Info: [  3415,   3784) | 
+Info: [  3784,   4153) | 
+Info: [  4153,   4522) | 
+Info: [  4522,   4891) |* 
+Info: [  4891,   5260) | 
+Info: [  5260,   5629) |***** 
+Info: [  5629,   5998) |**** 
+Info: [  5998,   6367) |* 
+Info: [  6367,   6736) |* 
+Info: [  6736,   7105) |* 
+Info: [  7105,   7474) |******* 
+Info: [  7474,   7843) |******** 
+Info: [  7843,   8212) |******** 
+Info: [  8212,   8581) |************* 
+Info: [  8581,   8950) |**** 
+Info: [  8950,   9319) |****** 
+Info: [  9319,   9688) |********* 
+Info: Checksum: 0x1a596139
+Info: Running post-placement legalisation...
+Info: Routing global clocks...
+Info:     routing clock 'clkdiv_n14'
+Info:     routing clock 'clkdiv.i_clk_100mhz'
+Info: Running router2...
+Info: Setting up routing resources...
+Info: Running main router loop...
+Info:     iter=1 wires=2387 overused=50 overuse=50 archfail=NA
+Info:     iter=2 wires=2417 overused=0 overuse=0 archfail=0
+Info: 1000 slowest nets by runtime:
+                                                                            lab3_bcd2[2]      1 39.0ms
+                                                                            lab3_bcd2[3]      1 18.0ms
+                                                                             int_mstl[1]      5 18.0ms
+                                                                             int_mstl[0]      1 16.6ms
+                                                                            lab3_bcd2[1]      1 15.5ms
+                                                                             int_sstl[2]      5 14.4ms
+                                                                            lab3_bcd2[0]      1 10.1ms
+                                                                             int_sstl[1]      5 9.7ms
+                                                                             int_sstl[0]      1 7.0ms
+                                                                             int_mstl[2]      1 7.0ms
+                                               $abc$4163$auto$rtlil.cc:2976:NotGate$4140      4 5.6ms
+                                               $abc$4163$auto$rtlil.cc:2976:NotGate$4124      4 4.9ms
+                                                                       lab3.c_sg_n143[0]      5 4.8ms
+                                                                       lab3.c_sg_n143[1]      4 4.6ms
+                                               $abc$4163$auto$rtlil.cc:2976:NotGate$4132      4 4.3ms
+                                                                             lab3.greset      8 2.4ms
+                        $techmap4353$abc$4163$auto$blifparse.cc:535:parse_blif$4222.A[1]      4 2.4ms
+                                                                             lab3.msc[2]      5 2.4ms
+                                                                   clkdiv.counter_n70[1]      5 2.3ms
+                                                                   clkdiv.counter_n70[6]      3 2.3ms
+                                                     $auto$clkbufmap.cc:262:execute$4478      1 2.2ms
+                                                                             lab3.msc[3]      4 2.2ms
+                                                                         $PACKER_GND_NET     38 2.1ms
+                                                                   clkdiv.counter_n70[0]      5 2.0ms
+                                               $abc$4163$auto$rtlil.cc:2976:NotGate$4156      1 2.0ms
+                                                                       lab3.c_mg_n135[0]      5 1.9ms
+                                                                             lab3.ssc[2]      2 1.9ms
+                                                                              lab3.en_mg      5 1.9ms
+                                                                         $PACKER_VCC_NET     65 1.8ms
+                                                                 clkdiv.counter.int_t[8]      4 1.8ms
+                                                                            lab3.ff0_n85      5 1.7ms
+                                                                       lab3.c_mg_n135[2]      6 1.7ms
+                                                                   clkdiv.counter_n70[9]      5 1.7ms
+                                                                  clkdiv.counter_n70[16]      6 1.6ms
+                                                                       lab3.c_sg_n143[2]      5 1.6ms
+                                                                       lab3.c_mg_n135[1]      4 1.5ms
+                                                                clkdiv.counter.int_t[16]      4 1.5ms
+                                                                   clkdiv.counter_n70[3]      6 1.4ms
+                                                                   clkdiv.counter_n70[5]      4 1.4ms
+                                                                       lab3.c_sy_n147[3]      2 1.4ms
+                        $techmap4353$abc$4163$auto$blifparse.cc:535:parse_blif$4222.A[3]      4 1.4ms
+                                               $abc$4163$auto$rtlil.cc:2976:NotGate$4148      4 1.3ms
+                                                                       lab3.c_mg_n135[3]      5 1.3ms
+                                                                   clkdiv.counter_n70[4]      5 1.3ms
+                                               $abc$4163$auto$rtlil.cc:2976:NotGate$4160      1 1.3ms
+                                               $abc$4163$auto$rtlil.cc:2976:NotGate$4158      1 1.2ms
+                                                                       lab3.c_my_n139[2]      4 1.2ms
+                                                                  clkdiv.counter_n70[15]      4 1.1ms
+                                                                       lab3.c_sy_n147[2]      4 1.1ms
+                                                                  clkdiv.counter_n70[19]      3 1.1ms
+                                                                       lab3.c_my_n139[1]      4 1.1ms
+                                                                 clkdiv.counter.int_t[3]      4 1.0ms
+                                                                   clkdiv.counter_n70[8]      4 1.0ms
+                                                                  clkdiv.counter_n70[12]      4 0.9ms
+                        $techmap4350$abc$4163$auto$blifparse.cc:535:parse_blif$4173.A[4]      3 0.9ms
+                                                                       lab3.c_my_n139[0]      5 0.9ms
+                                                                               lab3.sscs      2 0.9ms
+                                                                clkdiv.counter.int_t[10]      4 0.9ms
+                                               $abc$4163$auto$rtlil.cc:2976:NotGate$4154      1 0.9ms
+                                                                   clkdiv.counter_n70[2]      4 0.9ms
+                                                                clkdiv.counter.int_t[21]      6 0.8ms
+                                                                       lab3.c_sg_n143[3]      3 0.8ms
+                                                                  clkdiv.counter_n70[11]      5 0.8ms
+                                                                             lab3.ssc[1]      1 0.8ms
+                                                                       lab3.c_sy_n147[0]      4 0.8ms
+                                                                  clkdiv.counter_n70[21]      6 0.8ms
+                                                                             lab3.msc[0]      1 0.7ms
+                                                                             lab3.ssc[0]      1 0.7ms
+                        $techmap4348$abc$4163$auto$blifparse.cc:535:parse_blif$4171.A[0]      1 0.7ms
+                                                     $auto$clkbufmap.cc:262:execute$4476      1 0.7ms
+                                                                clkdiv.counter.int_t[26]      1 0.7ms
+                                                                  clkdiv.counter_n70[18]      4 0.7ms
+                                                                clkdiv.counter.int_t[15]      4 0.7ms
+                                                                  clkdiv.counter_n70[24]      3 0.6ms
+                                                                  clkdiv.counter_n70[10]      6 0.6ms
+                                                                  clkdiv.counter_n70[20]      2 0.6ms
+                                                                  clkdiv.counter_n70[25]      2 0.6ms
+                        $techmap4352$abc$4163$auto$blifparse.cc:535:parse_blif$4168.A[4]      4 0.6ms
+                        $techmap4344$abc$4163$auto$blifparse.cc:535:parse_blif$4219.A[2]      2 0.6ms
+                                                      clkdiv.counter.bits_n3_bit.n1655_o      1 0.6ms
+                                                                 clkdiv.counter.int_t[4]      1 0.6ms
+                        $techmap4338$abc$4163$auto$blifparse.cc:535:parse_blif$4214.A[0]      2 0.5ms
+                                                                 clkdiv.counter.int_t[9]      2 0.5ms
+                        $techmap4366$abc$4163$auto$blifparse.cc:535:parse_blif$4204.A[0]      2 0.5ms
+                                                                  clkdiv.counter_n70[14]      2 0.5ms
+                                                                       lab3.c_sy_n147[1]      3 0.5ms
+                        $techmap4370$abc$4163$auto$blifparse.cc:535:parse_blif$4208.A[0]      2 0.5ms
+                                                                             lab3.msc[1]      1 0.5ms
+                                                 $auto$xilinx_dffopt.cc:347:execute$4442      1 0.5ms
+                                                                             lab3.ssc[3]      1 0.4ms
+                                                 $auto$xilinx_dffopt.cc:347:execute$4444      1 0.4ms
+                                                                  clkdiv.counter_n70[13]      3 0.4ms
+                                                                  clkdiv.counter_n70[17]      5 0.3ms
+                                                 $auto$xilinx_dffopt.cc:347:execute$4436      1 0.3ms
+                                                                  clkdiv.counter_n70[22]      5 0.3ms
+                                                            lab3.c_sg.adder_inst_n995[3]      1 0.3ms
+                                                            lab3.c_sg.adder_inst_n995[0]      1 0.3ms
+                                                                 clkdiv.counter.int_t[2]      2 0.3ms
+                                                            lab3.c_sg.adder_inst_n995[1]      1 0.3ms
+                                                                             lab3.n118_o      1 0.3ms
+                                                 $auto$xilinx_dffopt.cc:347:execute$4428      1 0.3ms
+                                                            lab3.c_my.adder_inst_n995[0]      1 0.3ms
+                                                                              lab3.d_ff0      1 0.3ms
+                                                            lab3.c_sy.adder_inst_n995[1]      1 0.2ms
+                                                            lab3.c_sy.adder_inst_n995[3]      1 0.2ms
+                                                            lab3.c_sy.adder_inst_n995[0]      1 0.2ms
+                                                            lab3.c_mg.adder_inst_n995[1]      1 0.2ms
+                                                            lab3.c_sg.adder_inst_n995[2]      1 0.2ms
+                                                                   clkdiv.counter_n70[7]      2 0.2ms
+                                                     clkdiv.counter.bits_n21_bit.n1655_o      1 0.2ms
+                                                 $auto$xilinx_dffopt.cc:347:execute$4432      1 0.2ms
+                                                 $auto$xilinx_dffopt.cc:347:execute$4464      1 0.2ms
+                                                                  clkdiv.counter_n70[23]      4 0.2ms
+                                                                 clkdiv.counter.int_t[6]      1 0.2ms
+                                                 $auto$xilinx_dffopt.cc:347:execute$4468      1 0.2ms
+                                                 $auto$xilinx_dffopt.cc:347:execute$4462      1 0.2ms
+                                                                       lab3.c_my_n139[3]      2 0.2ms
+                                                 $auto$xilinx_dffopt.cc:347:execute$4440      1 0.2ms
+                                                     clkdiv.counter.bits_n28_bit.n1655_o      1 0.2ms
+                                                     clkdiv.counter.bits_n14_bit.n1655_o      1 0.2ms
+                                                            lab3.c_sy.adder_inst_n995[2]      1 0.2ms
+                                                                             lab3.n122_o      1 0.2ms
+                                                 $auto$xilinx_dffopt.cc:347:execute$4466      1 0.2ms
+                                                                             lab3.n126_o      1 0.2ms
+                                                      clkdiv.counter.bits_n8_bit.n1655_o      1 0.2ms
+                                                 $auto$xilinx_dffopt.cc:347:execute$4460      1 0.2ms
+                                                            lab3.c_my.adder_inst_n995[2]      1 0.2ms
+                                                 $auto$xilinx_dffopt.cc:347:execute$4456      1 0.2ms
+                                                 $auto$xilinx_dffopt.cc:347:execute$4450      1 0.2ms
+                                                            lab3.c_my.adder_inst_n995[1]      1 0.2ms
+                                                 $auto$xilinx_dffopt.cc:347:execute$4458      1 0.2ms
+                                                     clkdiv.counter.bits_n29_bit.n1655_o      1 0.2ms
+                                                 $auto$xilinx_dffopt.cc:347:execute$4430      1 0.2ms
+                                                 $auto$xilinx_dffopt.cc:347:execute$4446      1 0.2ms
+                                                 $auto$xilinx_dffopt.cc:347:execute$4454      1 0.2ms
+                                                 $auto$xilinx_dffopt.cc:347:execute$4470      1 0.1ms
+                                                 $auto$xilinx_dffopt.cc:347:execute$4438      1 0.1ms
+                                                 $auto$xilinx_dffopt.cc:347:execute$4434      1 0.1ms
+                                                                     clkdiv.i_clk_100mhz     27 0.1ms
+                                                                              clkdiv_n14     21 0.0ms
+                                                 $auto$xilinx_dffopt.cc:347:execute$4472      1 0.0ms
+                                                 $auto$xilinx_dffopt.cc:347:execute$4474      1 0.0ms
+                                                            lab3.c_my.adder_inst_n995[3]      1 0.0ms
+                                                                                 MSTL[2]      1 0.0ms
+                                                                                 MSTL[1]      1 0.0ms
+                                                 $auto$xilinx_dffopt.cc:347:execute$4452      1 0.0ms
+                                                                                     TxD      1 0.0ms
+                                                                $PACKER_GND_NET$legal$13      1 0.0ms
+                                                                $PACKER_GND_NET$legal$11      1 0.0ms
+                                                                 $PACKER_GND_NET$legal$9      1 0.0ms
+                                                                 $PACKER_GND_NET$legal$7      1 0.0ms
+                                                                 $PACKER_GND_NET$legal$5      1 0.0ms
+                                                                 $PACKER_GND_NET$legal$3      1 0.0ms
+                                                                 $PACKER_GND_NET$legal$1      1 0.0ms
+                                                                                  SW2[3]      2 0.0ms
+                                                                                  SW2[2]      2 0.0ms
+                                                                                  SW2[1]      2 0.0ms
+                                                                                  SW2[0]      2 0.0ms
+                                                                                  SW1[3]      2 0.0ms
+                                                                                  SW1[2]      2 0.0ms
+                                                                                  SW1[1]      2 0.0ms
+                                                                                  SW1[0]      2 0.0ms
+                                                                                 SSTL[2]      1 0.0ms
+                                                                                 SSTL[1]      1 0.0ms
+                                                                                 SSTL[0]      1 0.0ms
+                                                                              uart.i_rxd      0 0.0ms
+                                                                                 MSTL[0]      1 0.0ms
+                                                                             lab4.kbinfo      0 0.0ms
+                                                                            lab4.kbclock      0 0.0ms
+                                                                                 BCD2[3]      1 0.0ms
+                                                                                 BCD2[2]      1 0.0ms
+                                                                                 BCD2[1]      1 0.0ms
+                                                                                 BCD2[0]      1 0.0ms
+                                                                                 BCD1[3]      1 0.0ms
+                                                                                 BCD1[2]      1 0.0ms
+                                                                                 BCD1[1]      1 0.0ms
+                                                                                 BCD1[0]      1 0.0ms
+                                                 $auto$xilinx_dffopt.cc:347:execute$4448      1 0.0ms
+        $abc$4163$auto$blifparse.cc:535:parse_blif$4179.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f1      1 0.0ms
+        $abc$4163$auto$blifparse.cc:535:parse_blif$4179.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f1      1 0.0ms
+        $abc$4163$auto$blifparse.cc:535:parse_blif$4179.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f0      1 0.0ms
+        $abc$4163$auto$blifparse.cc:535:parse_blif$4178.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f1      1 0.0ms
+        $abc$4163$auto$blifparse.cc:535:parse_blif$4178.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f1      1 0.0ms
+        $abc$4163$auto$blifparse.cc:535:parse_blif$4178.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f0      1 0.0ms
+        $abc$4163$auto$blifparse.cc:535:parse_blif$4177.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f1      1 0.0ms
+                                                                                    SSCS      2 0.0ms
+                                                                                     RxD      2 0.0ms
+                                                                                  KbInfo      2 0.0ms
+                                                                                 KbClock      2 0.0ms
+                                                                                  GReset      2 0.0ms
+                                                                                  GClock      2 0.0ms
+Info: Router2 time 1.22s
+Info: Running router1 to check that route is legal...
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 0 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:          0 |        0          0 |    0     0 |         0|       0.00       0.00|
+Info: Routing complete.
+Info: Router1 time 0.00s
+Info: Checksum: 0xb9400f94
+
+Info: Critical path report for clock 'clkdiv_n14' (posedge -> posedge):
+Info: curr total
+Info:  0.1  0.1  Source $auto$ff.cc:266:slice$3975.Q
+Info:  0.7  0.8    Net lab3.c_sg_n143[0] budget 2.345000 ns (10,119) -> (10,115)
+Info:                Sink $abc$4163$auto$blifparse.cc:535:parse_blif$4172.A4
+Info:  0.1  0.9  Source $abc$4163$auto$blifparse.cc:535:parse_blif$4172.O6
+Info:  0.3  1.2    Net $techmap4348$abc$4163$auto$blifparse.cc:535:parse_blif$4171.A[0] budget 2.013000 ns (10,115) -> (10,115)
+Info:                Sink $abc$4163$auto$blifparse.cc:535:parse_blif$4171.A1
+Info:  0.1  1.4  Source $abc$4163$auto$blifparse.cc:535:parse_blif$4171.O5
+Info:  0.8  2.2    Net $techmap4353$abc$4163$auto$blifparse.cc:535:parse_blif$4222.A[1] budget 2.344000 ns (10,115) -> (10,111)
+Info:                Sink $abc$4163$auto$blifparse.cc:535:parse_blif$4222.A4
+Info:  0.2  2.3  Source $abc$4163$auto$blifparse.cc:535:parse_blif$4222.O5
+Info:  0.0  2.3    Net lab3.n126_o budget 1.878000 ns (10,111) -> (10,111)
+Info:                Sink $auto$ff.cc:266:slice$3999.D
+Info:  0.1  2.4  Setup $auto$ff.cc:266:slice$3999.D
+Info: 0.6 ns logic, 1.8 ns routing
+
+Info: Critical path report for clock 'clkdiv.i_clk_100mhz' (posedge -> posedge):
+Info: curr total
+Info:  0.1  0.1  Source $auto$ff.cc:266:slice$3830.Q
+Info:  2.9  3.0    Net $auto$clkbufmap.cc:262:execute$4478 budget 3.150000 ns (10,63) -> (78,103)
+Info:                Sink $auto$clkbufmap.cc:261:execute$4477.I0
+Info:  0.2  3.2  Source $auto$clkbufmap.cc:261:execute$4477.O
+Info:  1.2  4.5    Net clkdiv_n14 budget 2.771000 ns (78,103) -> (10,63)
+Info:                Sink $abc$4163$auto$blifparse.cc:535:parse_blif$4226.A1
+Info:  0.2  4.6  Source $abc$4163$auto$blifparse.cc:535:parse_blif$4226.O5
+Info:  0.0  4.6    Net clkdiv.counter.bits_n3_bit.n1655_o budget 1.553000 ns (10,63) -> (10,63)
+Info:                Sink $auto$ff.cc:266:slice$3830.D
+Info:  0.1  4.7  Setup $auto$ff.cc:266:slice$3830.D
+Info: 0.6 ns logic, 4.2 ns routing
+
+Info: Max frequency for clock          'clkdiv_n14': 411.52 MHz (PASS at 100.00 MHz)
+Info: Max frequency for clock 'clkdiv.i_clk_100mhz': 211.24 MHz (PASS at 100.00 MHz)
+
+Info: Slack histogram:
+Info:  legend: * represents 1 endpoint(s)
+Info:          + represents [1,1) endpoint(s)
+Info: [  5266,   5464) |* 
+Info: [  5464,   5662) |* 
+Info: [  5662,   5860) | 
+Info: [  5860,   6058) |******* 
+Info: [  6058,   6256) |** 
+Info: [  6256,   6454) |** 
+Info: [  6454,   6652) |** 
+Info: [  6652,   6850) |** 
+Info: [  6850,   7048) | 
+Info: [  7048,   7246) |*** 
+Info: [  7246,   7444) | 
+Info: [  7444,   7642) |* 
+Info: [  7642,   7840) |***** 
+Info: [  7840,   8038) |**** 
+Info: [  8038,   8236) |****** 
+Info: [  8236,   8434) |************** 
+Info: [  8434,   8632) |** 
+Info: [  8632,   8830) |**** 
+Info: [  8830,   9028) |*** 
+Info: [  9028,   9226) |********** 
+Info: Running post-routing legalisation...

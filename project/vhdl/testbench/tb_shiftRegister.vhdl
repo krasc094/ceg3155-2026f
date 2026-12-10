@@ -3,26 +3,26 @@
 library ieee;
 use ieee.std_logic_1164.all;
 entity tb_shiftRegister is
-  generic ( n : integer := 4 );
+  generic ( bit_width : integer := 4 );
   end tb_shiftRegister;
 
 architecture testbench of tb_shiftRegister is 
   signal clock_tb : std_logic := '0';
   signal resetLow_tb : std_logic := '1';
-  signal d_tb, o_tb: std_logic_vector(n-1 downto 0) := (others => '0');
+  signal d_tb, o_tb: std_logic_vector(bit_width-1 downto 0) := (others => '0');
   signal load_TB, shiftL_TB, shiftR_TB, shiftExtension_TB: std_logic := '0'; 
   signal sim_end : BOOLEAN := false;
   constant CLOCK_PERIOD : time := 20 ns;
 
   component shiftRegister is   
-    generic ( n : integer := 4 );
+    generic ( bit_width : integer := 4 );
     port ( 
     i_clock, i_resetLow : in std_logic;
     i_load, i_shiftL, i_shiftR : in std_logic;
     i_shiftExtension : in std_logic;
 
-    i_d : in std_logic_vector(n-1 downto 0);
-    o_q : out std_logic_vector(n-1 downto 0)
+    i_d : in std_logic_vector(bit_width-1 downto 0);
+    o_q : out std_logic_vector(bit_width-1 downto 0)
   );
   end component;
 begin

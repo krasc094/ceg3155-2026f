@@ -49,7 +49,8 @@ architecture structural of project_uart is
   
   component uartAddressDecoder is
     port (
-      data : inout std_logic_vector(7 downto 0);
+      i_data : in std_logic_vector(7 downto 0);
+      o_data : out std_logic_vector(7 downto 0);
       i_address : in std_logic_vector(1 downto 0);
       i_readWrite : in std_logic;
 
@@ -91,6 +92,8 @@ architecture structural of project_uart is
 
   signal int_tdreSet, int_rdrfSet, int_oeSet, int_feSet : std_logic;
 
+  signal int_tdreRead, int_rdrfRead: std_logic;
+
 begin 
   baud: baudRate100Mhz
     port map(
@@ -120,11 +123,13 @@ begin
     others => '0'
   );
 
+  int_tdreRead <= int_sccrOut(7);
+
   tx: project_uartTx
     port map(
       i_baud => int_baud,
       i_resetBar => i_resetBar,
-      i_tdreRead => int_scsrOut(7),
+      i_tdreRead => int_tdreRead,
       i_tdrDataIn => int_tdrIn,
       i_tdrLoad => int_tdrLoad,
       o_TxD => o_TxD,
@@ -153,10 +158,10 @@ begin
 
   int_scsrLoad <= '1';
 
-  io_data <= int_data;
   addrDec: uartAddressDecoder
     port map(
-      data => int_data,
+      i_data => io_data,
+      o_data => io_data,
       i_address => i_address,
       i_readWrite => i_readWrite,
       i_rdrIn => int_rdrOut,

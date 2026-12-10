@@ -50,6 +50,7 @@ architecture structural of project_uartTx is
     port (
     i_baud, i_resetBar : in std_logic;
     i_tdreRead : in std_logic;
+    i_tdrLoad: in std_logic;
 
     o_tsrLoad, o_tsrShift, 
     o_tdreSet, o_isSending : out std_logic
@@ -81,6 +82,7 @@ ctrl: project_uartTx_control
     i_baud => i_baud,
     i_resetBar => i_resetBar,
     i_tdreRead => i_tdreRead,
+    i_tdrLoad => i_tdrLoad,
     o_tsrLoad => int_tsrLoad,
     o_tsrShift => int_tsrShift,
     o_tdreSet => o_tdreSet,

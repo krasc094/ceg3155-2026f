@@ -11,6 +11,8 @@ architecture testbench of tb_uartTxControl is
     port (
     i_baud, i_resetBar : in std_logic;
     i_tdreRead : in std_logic;
+    i_tdrLoad: in std_logic;
+    
 
     o_tsrLoad, o_tsrShift, 
     o_tdreSet, o_isSending : out std_logic
@@ -36,6 +38,7 @@ begin
     port map(
       i_baud => clock_tb,
       i_resetBar => resetLow_tb,
+      i_tdrLoad => '0',
       i_tdreRead => tdreIn_tb,
       o_tsrLoad => loadTSR_tb,
       o_tsrShift => shiftTSR_tb,

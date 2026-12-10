@@ -63,6 +63,7 @@ begin
   -- 1x0 bus to sccr
   -- 1x1 sccr to bus
 
+int_sel <= ( 2 downto 1 => i_address, 0 => i_readWrite);
 enDec: decoder8_1bit
   port map(
     sel => int_sel,

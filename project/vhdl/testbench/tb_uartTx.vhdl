@@ -80,21 +80,19 @@ begin
     wait for clock_period;
 
     --transmits right to left
-    resetTdre_tb <= '1';
     tdrDataIn_tb <= "10101010"; tdrLoad_tb <= '1';
     shouldBe_tb <= '0';
 
     wait for clock_period;
-    shouldBe_tb <= '1'; resetTdre_tb <= '0'; tdrLoad_tb <= '0'; 
+    shouldBe_tb <= '1'; tdrLoad_tb <= '0'; 
 
     check_stream("10101010", d_tb, clock_period, shouldBe_tb);
     wait for clock_period;
 
-    resetTdre_tb <= '1';
     tdrDataIn_tb <= "10011001"; tdrLoad_tb <= '1';
 
     wait for clock_period;
-    shouldBe_tb <= '0'; resetTdre_tb <= '0'; tdrLoad_tb <= '0';
+    shouldBe_tb <= '0'; tdrLoad_tb <= '0';
 
     wait for clock_period;
     check_stream("10011001", d_tb, clock_period, shouldBe_tb);

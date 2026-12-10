@@ -17,6 +17,8 @@ entity project_topLevel is
     SSTL: out std_logic_vector(2 downto 0);
     BCD1: out std_logic_vector(3 downto 0);
     BCD2: out std_logic_vector(3 downto 0)
+
+    -- sevenSeg1, sevenSeg2: out std_logic_vector(6 downto 0)
   );
 end project_topLevel;
 
@@ -75,6 +77,7 @@ end component;
   component project_uart_control is
     port (
       i_clock, i_resetLow : in std_logic;
+      i_trafficLight : in std_logic_vector(5 downto 0);
       i_trafficLightState : in std_logic_vector(3 downto 0);
       i_IRQ : in std_logic;
       io_data : inout std_logic_vector(7 downto 0);
@@ -93,21 +96,31 @@ end component;
       o_clk_5hz : out std_logic
     );
   end component;
+  
+  component dec_7seg IS
+    PORT(i_hexDigit	: IN STD_LOGIC_VECTOR(3 downto 0);
+      o_segment_a, o_segment_b, o_segment_c, o_segment_d, o_segment_e, 
+      o_segment_f, o_segment_g : OUT STD_LOGIC);
+  end component;
 
   signal int_clock : std_logic := '0';
   signal int_trafficLightState : std_logic_vector(3 downto 0) := (others => '0');
+  signal int_MSTL, int_SSTL : std_logic_vector(2 downto 0) := (others => '0');
+  signal int_trafficLight : std_logic_vector(5 downto 0) := (others => '0');
   signal int_scancode : std_logic_vector(7 downto 0) := (others => '0');
 
   signal int_uartBusData : std_logic_vector(7 downto 0) := (others => '0');
   signal int_uartSelect, int_uartRW : std_logic;
   signal int_uartAddress : std_logic_vector (1 downto 0) := (others => '0');
   signal int_uartIRQ : std_logic;
+  
 
 begin
   clkDiv : clockDiv_100mhz
     port map (
     i_clk_100mhz => GClock,
-    o_clk_25Mhz => int_clock
+    -- o_clk_25Mhz => int_clock
+    o_clk_20hz => int_clock
   );
 
   lab3: lab3_trafficLightController
@@ -117,12 +130,15 @@ begin
       SSCS => SSCS,
       MSC => SW1,
       SSC => SW2,
-      MSTL => MSTL,
-      SSTL => SSTL,
+      MSTL => int_MSTL,
+      SSTL => int_SSTL,
       BCD1 => BCD1,
       BCD2 => BCD2,
       o_state => int_trafficLightState
   );
+
+  MSTL <= int_MSTL;
+  SSTL <= int_SSTL;
 
   lab4: lab4_keyboard
     port map(
@@ -147,10 +163,16 @@ begin
       o_IRQ => int_uartIRQ
   );
 
+  int_trafficLight <= (
+    5 downto 3 => int_MSTL,
+    2 downto 0 => int_SSTL
+  );
+
   uartControl: project_uart_control
     port map(
       i_clock => int_clock,
       i_resetLow => GReset,
+      i_trafficLight => int_trafficLight,
       i_trafficLightState => int_trafficLightState,
       i_IRQ => int_uartIRQ,
       io_data => int_uartBusData,
@@ -158,4 +180,5 @@ begin
       o_readWrite => int_uartRW,
       o_select => int_uartSelect
   );
+
 end architecture structural;

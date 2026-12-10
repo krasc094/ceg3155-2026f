@@ -55,6 +55,16 @@ architecture structural of lab3_trafficLightController is
       );
   end component;
 
+    component comparator4 is
+        port (
+            i_a    : in  std_logic_vector(3 downto 0);
+            i_b    : in  std_logic_vector(3 downto 0);
+            o_gt   : out std_logic;
+            o_lt   : out std_logic;
+            o_gteq : out std_logic
+        );
+    end component;
+
     component hex_bcd_decoder is
         port (
             i_hex  : in  std_logic_vector(3 downto 0);
@@ -87,8 +97,6 @@ architecture structural of lab3_trafficLightController is
     signal int_state : std_logic_vector(3 downto 0);
 
 begin
-
-
     y0    <= not q0;
     D_FF0 <= not Y0_in;
 
@@ -185,32 +193,28 @@ begin
         );
 
 
-    CMP_MG: comparator_nbit
-        generic map (bit_width => 4)
+    CMP_MG: comparator4
         port map (
             i_a    => count_MG,
             i_b    => MSC,
             o_gteq => gteq_MG
         );
 
-    CMP_MY: comparator_nbit
-        generic map (bit_width => 4)
+    CMP_MY: comparator4
         port map (
             i_a    => count_MY,
             i_b    => MT,
             o_gteq => gteq_MY
         );
 
-    CMP_SG: comparator_nbit
-        generic map (bit_width => 4)
+    CMP_SG: comparator4
         port map (
             i_a    => count_SG,
             i_b    => SSC,
             o_gteq => gteq_SG
         );
 
-    CMP_SY: comparator_nbit
-        generic map (bit_width => 4)
+    CMP_SY: comparator4
         port map (
             i_a    => count_SY,
             i_b    => SST,
@@ -220,13 +224,17 @@ begin
     g <= gteq_MG or gteq_MY or gteq_SG or gteq_SY;
     activeCount <= count_MG or count_MY or count_SG or count_SY;
 
+    -- BCD1 <= activeCount(7 downto 4);
+    BCD1 <= "0000";
+    BCD2 <= activeCount(3 downto 0);
+    
+    /*
     BCD_DEC: hex_bcd_decoder
         port map (
             i_hex  => activeCount,
             o_bcd1 => BCD1,
             o_bcd2 => BCD2
         );
-
-
+    */
 
 end architecture structural;

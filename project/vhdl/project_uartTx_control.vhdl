@@ -5,6 +5,7 @@ entity project_uartTx_control is
   port (
     i_baud, i_resetBar : in std_logic;
     i_tdreRead : in std_logic;
+    i_tdrLoad: in std_logic;
 
     o_tsrLoad, o_tsrShift, 
     o_tdreSet, o_isSending : out std_logic
@@ -56,6 +57,7 @@ architecture structural of project_uartTx_control is
   signal int_countAtLeast8 : std_logic := '0';
 
   signal int_tdreSet : std_logic := '0';
+  signal int_tsrLoad : std_logic;
 begin
   state: for i in 1 downto 0 generate
   begin
@@ -90,6 +92,7 @@ begin
   int_enableCounter <= s1;
   int_clearCounterLow <= i_resetBar and (not (s1 and s0)) and not(not s1 and s0);
   int_countGt0 <= int_count(0) or int_count(1) or int_count(2) or int_count(3);
+
    
   s1_next <= (s0) or (s1 and not int_countAtLeast8);
 
@@ -97,11 +100,12 @@ begin
 or not s1_next
 ;
   
-  o_tsrLoad <= (s1 and not int_countGt0) or (not i_resetBar);
+  int_tsrLoad <= (s1 and not int_countGt0) or (not i_resetBar);
+  o_tsrLoad <= int_tsrLoad;
   --o_tsrLoad <= (not s1 and s0) or (not i_resetBar);
   o_tsrShift <= s1;
 
-  int_tdreSet <= (s0 and i_tdreRead) or (s1) or (not s0 and not s1);    
+  int_tdreSet <= (i_tdreRead and not i_tdrLoad) or int_tsrLoad;    
   o_tdreSet <= int_tdreSet;
   o_isSending <= s1;
 
